@@ -1,210 +1,110 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "articles": [
     {
-      "notionPageId": "42e6c3d3-6a7f-8117-a1aa-d7d56de01d43",
-      "titleZh": "Hadjar 在阿布達比奪得桿位「狀態火熱」— Verstappen",
-      "summaryZh": "Max Verstappen 承認紅牛車隊的隊友 Isack Hadjar 在排位賽中「狀態火熱」，這位法國車手在阿布達比大獎賽前奪得了他的首個桿位。",
-      "titleOrig": "Hadjar 'was on fire' to grab pole in Abu Dhabi – Verstappen",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/he-was-on-fire-verstappen-praises-hadjar-after-maiden-pole-position-ahead-of-abu-dhabi-grand-prix.2f9uYYg4ZtvvrFJuRzo7hu",
+      "notionPageId": "42f6c3d3-6a7f-8116-a6ef-ec58a47554ea",
+      "titleZh": "阿布達比GP結果對2026年來說是「苦樂參半的結局」– Antonelli",
+      "summaryZh": "世界冠軍Kimi Antonelli形容阿布達比大獎賽是本賽季的「苦樂參半的結局」，因為這位Mercedes車手差點又一次奪冠。",
+      "titleOrig": "Abu Dhabi GP result 'a bittersweet end' to 2026 – Antonelli",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8149-86eb-f54b1ed5fe94",
-      "titleZh": "McLaren 在阿布達比「速度就是不夠」－Norris",
-      "summaryZh": "Lando Norris 認為 McLaren 在阿布達比大獎賽的排位賽中「速度就是不夠」，他和隊友 Oscar Piastri 將從前兩排之外的起跑位置出發。",
-      "titleOrig": "McLaren 'just not quick enough' in Abu Dhabi – Norris",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
+      "notionPageId": "42f6c3d3-6a7f-81f3-b9f1-c3b8ae9dc887",
+      "titleZh": "勒克萊爾解釋在阿布達比與漢密爾頓的位次交換",
+      "summaryZh": "查爾斯·勒克萊爾分享了他為何願意在阿布達比大獎賽中讓路給路易斯·漢密爾頓，讓他取得第六名的原因。",
+      "titleOrig": "Leclerc explains position swap with Hamilton in Abu Dhabi",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/leclerc-explains-late-position-swap-with-hamilton-as-ferrari-gave-it-everything-in-abu-dhabi-grand-prix.74n3v5ZGFC9ADNIt9bg3Ns",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-810d-a37a-e1272c79352d",
-      "titleZh": "法拉利車手對阿布達比排位賽的看法迥異",
-      "summaryZh": "Lewis Hamilton 和 Charles Leclerc 在阿布達比的排位賽中有著截然不同的經歷，最終分別獲得 P6 和 P8 的成績。",
-      "titleOrig": "Ferrari drivers offer contrasting Abu Dhabi Qualifying views",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/it-just-couldnt-go-any-quicker-ferrari-drivers-offer-contrasting-abu-dhabi-qualifying-views.27s1fECsk0lRhScMDrp1Zj",
+      "notionPageId": "42f6c3d3-6a7f-81df-a4a6-ee7c373c26cb",
+      "titleZh": "P7 排名是最好的告別方式 – Bearman",
+      "summaryZh": "Ollie Bearman 表示他對 Haas 團隊的每一位成員感到「非常驕傲」，因為這支美國車隊在阿布達比大獎賽賽季總決賽中獲得了車隊錦標賽的 P7 排名。",
+      "titleOrig": "P7 in standings 'best possible way to sign off' – Bearman",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/best-possible-way-to-sign-off-bearman-proud-of-haas-after-finishing-p7-in-teams-standings.30e1iIol41luGgXZoEtmEQ",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8128-9939-d8dfd296c920",
-      "titleZh": "阿布達比大獎賽觀賽重點",
-      "summaryZh": "Chris Medland 選出五個關鍵事項，讓你在雅斯瑪麗娜賽道的比賽日燈號熄滅時可以特別留意。",
-      "titleOrig": "What To Watch For in the Abu Dhabi Grand Prix",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-abu-dhabi-grand-prix.2vxmhQHVPoK8Y86OCqux4D",
+      "notionPageId": "42f6c3d3-6a7f-81c1-b3f6-dfec9c0319f8",
+      "titleZh": "諾里斯在阿布達比大獎賽後遭罰",
+      "summaryZh": "在麥克拉倫的蘭多·諾里斯被處以賽後罰款後，阿布達比大獎賽的結果發生了變化。",
+      "titleOrig": "Norris handed post-race penalty at Abu Dhabi Grand Prix",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8118-a159-c606cf48e882",
-      "titleZh": "Bortoleto 對於阿布達比排位賽的‘挫折’問題作出回應",
-      "summaryZh": "在阿布達比大獎賽的排位賽中，Gabriel Bortoleto 感到失望，因為這位 Audi 車手在 Q2 階段遇到了車輛問題。",
-      "titleOrig": "Bortoleto reacts to ‘frustrating’ Abu Dhabi Qualifying issue",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN",
+      "notionPageId": "42f6c3d3-6a7f-819c-b872-cb2f98f89d87",
+      "titleZh": "維斯塔潘在阿布達比獲勝後的五個投注教訓",
+      "summaryZh": "2026 賽季已經結束，但投注者可以從雅斯瑪麗娜賽道的賽季總決賽中學到什麼。",
+      "titleOrig": "5 betting lessons after Verstappen wins in Abu Dhabi",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/5-key-betting-lessons-after-max-verstappen-wins-the-2026-season-finale-in-abu-dhabi.6t0ZO5q3GlgtRx4cUnoy7f",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81fc-88f1-de8a021ab022",
-      "titleZh": "F1 競爭對手讚揚 Hadjar 在阿布達比的首個桿位",
-      "summaryZh": "Isack Hadjar 在阿布達比大獎賽前奪得首個桿位，這一成就受到整個 F1 車隊的熱烈歡迎，尤其是他的同場車手們。",
-      "titleOrig": "F1 rivals applaud Hadjar’s maiden pole position in Abu Dhabi",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/a-great-reward-for-him-f1-rivals-applaud-hadjars-maiden-pole-position-in-abu-dhabi.ccK1Wciu5vL49ySMmoZu0",
+      "notionPageId": "42f6c3d3-6a7f-81cc-af7a-dd827eb10f4a",
+      "titleZh": "2026 年阿布達比大獎賽的所有關鍵時刻",
+      "summaryZh": "阿布達比大獎賽為 2026 賽季畫下了刺激的句點，Max Verstappen 在最後時刻取得勝利，而 McLaren 則失去了車隊錦標賽的第三名。",
+      "titleOrig": "All the key moments from the 2026 Abu Dhabi Grand Prix",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/abu-dhabi-lowdown-all-the-key-moments-as-verstappen-seals-sublime-victory-and-mclaren-lose-teams-p3.7CvenqkACoQ1P8XXZoxWhE",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8174-8241-f8b8286b36a9",
-      "titleZh": "各隊賽後報告 – 阿布達比排位賽",
-      "summaryZh": "在阿布達比大獎賽之前，車手和車隊回顧了在亞斯碼頭賽道進行的最後一次練習和本賽季最後一場排位賽的所有精彩瞬間。",
-      "titleOrig": "What the teams said – Qualifying in Abu Dhabi",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX",
+      "notionPageId": "42f6c3d3-6a7f-81ae-b78d-fb66df8b084a",
+      "titleZh": "各隊賽後回應 – 阿布達比賽日",
+      "summaryZh": "車手和車隊回顧在亞斯碼頭賽道舉行的賽季最後一場比賽，阿布達比大獎賽的所有精彩瞬間。",
+      "titleOrig": "What the teams said – Race day in Abu Dhabi",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-abu-dhabi-2026.5eoImw0Keg2swcK80RduQ8",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81c3-98a6-d09b51868aa5",
-      "titleZh": "阿布達比大獎賽的輪胎策略選擇有哪些？",
-      "summaryZh": "Matt Youson 探討了在雅斯瑪麗娜賽道比賽日，各車隊可選擇的不同進站和輪胎策略。",
-      "titleOrig": "What are the tyre strategy options for the Abu Dhabi Grand Prix?",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
+      "notionPageId": "42f6c3d3-6a7f-819b-aa2e-de2871fd357f",
+      "titleZh": "阿布達比告訴我們2027年車隊機率的啟示",
+      "summaryZh": "隨著2026賽季的結束，投注者已經開始詢問下賽季車隊競爭的預期。",
+      "titleOrig": "What Abu Dhabi tells us about 2027 team odds",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/what-the-abu-dhabi-grand-prix-tells-us-about-the-2027-constructors-championship-odds.3AdSB2XCgHzVnTFWlhID1Z",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8168-87ec-de7f737a470a",
-      "titleZh": "哈賈爾奪得桿位後，我們的阿布達比GP投注建議",
-      "summaryZh": "我們為週日的雅斯瑪麗娜賽道比賽選擇了四個投注項目，包括頒獎台和積分完賽的選擇。",
-      "titleOrig": "Our Abu Dhabi GP Bet Builder after Hadjar takes pole",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/our-abu-dhabi-grand-prix-bet-builder-selections-after-isack-hadjar-secures-his-first-ever-f1-pole.4CIne9lM4RDIwjfoz8AzSV",
+      "notionPageId": "42f6c3d3-6a7f-81b7-a685-ef8da06c9cd6",
+      "titleZh": "McLaren 對處罰決定表示不同意 – Stella",
+      "summaryZh": "Andrea Stella 表示，'車隊對裁判所做出的決定表示不同意'，因為在阿布達比大獎賽中，Lando Norris 的賽後時間處罰使 McLaren 失去了車隊錦標賽的第三名。",
+      "titleOrig": "McLaren 'disagrees with the decision' – Stella on penalty",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81ff-8d9c-d4e144fb0541",
-      "titleZh": "我們對阿布達比大獎賽的最後投注預測",
-      "summaryZh": "我們的專業投注作家在阿布達比大獎賽前為您帶來最後的預測和最新的賠率。",
-      "titleOrig": "Our final Abu Dhabi Grand Prix betting predictions",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/our-final-abu-dhabi-grand-prix-betting-predictions-before-lights-out.7rpaFBHwsBpkHZgMjaMmHQ",
+      "notionPageId": "42f6c3d3-6a7f-81ca-b958-d6fe297c64f7",
+      "titleZh": "Mekies 評估阿布達比勝利，Red Bull 獲得車隊第三名",
+      "summaryZh": "Laurent Mekies 在 Max Verstappen 在阿布達比的精彩勝利後做出回應，這場勝利加上 Isack Hadjar 的第八名，足以讓 Red Bull 在車隊錦標賽中獲得第三名。",
+      "titleOrig": "Mekies evaluates Abu Dhabi win as Red Bull seize teams’ P3",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/a-win-is-a-win-mekies-evaluates-verstappens-abu-dhabi-triumph-as-red-bull-seize-p3-in-teams-standings.5U2Y6EEm5xP1U5PdqAVNPK",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-06T08:00:00.000+08:00"
+      "publishedAt": "2026-12-07T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8113-a8fe-d027c16818ea",
-      "titleZh": "Russell 堅持對 Verstappen 的評論 - 儘管反應「有趣」",
-      "summaryZh": "在兩年前的這個時候，George Russell 和 Max Verstappen 之間發生了最後一次重大衝突，這週他們在拉斯維加斯又因為自由練習中的阻擋事件再次交鋒。這讓英國車手非常生氣，因為 Verstappen 在最後一個彎道超越了 Mercedes 車手，破壞了他的圈速 - 這是荷蘭車手不太在意打破的潛規則。Russell 隨後回應說...繼續閱讀",
-      "titleOrig": "Russell stands by Verstappen comments at Las Vegas GP - despite \"amusing\" reaction",
-      "sourceUrl": "https://www.autosport.com/f1/news/russell-defends-las-vegas-f1-comments/10877940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-26T23:56:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8104-a0f6-e59a1690d782",
-      "titleZh": "勒克萊爾對於誠信受到質疑感到憤怒，因為與漢密爾頓的衝突",
-      "summaryZh": "查爾斯·勒克萊爾對於那些「質疑他的誠信和對法拉利的熱愛」感到憤怒，這是在與F1隊友路易斯·漢密爾頓再次發生衝突之後，他曾呼籲尋找「解決方案」。這對法拉利車手在2026年F1賽季的下半段多次發生衝突，包括在蒙扎、贊德沃特和墨西哥，直到最近在拉斯維加斯的爭執。",
-      "titleOrig": "Leclerc furious with integrity being questioned after Hamilton clashes",
-      "sourceUrl": "https://www.autosport.com/f1/news/leclerc-furious-with-integrity-being-questioned-after-hamilton-clashes/10877960/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T00:26:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8169-856f-ea2f4c08c352",
-      "titleZh": "漢密爾頓相信法拉利會在勒克萊爾衝突後找到解決辦法",
-      "summaryZh": "法拉利車手Lewis Hamilton表示，他對自己和隊友Charles Leclerc在上週拉斯維加斯大獎賽的最新賽道衝突後能夠找到解決辦法充滿信心。在墨西哥爭奪領先位置時發生的昂貴賽道事件後，隊隊長Fred Vasseur對此感到不滿，歷史重演，當勒克萊爾被認定對接觸負有責任時...",
-      "titleOrig": "Hamilton convinced Ferrari will \"figure it out\" following Leclerc skirmish",
-      "sourceUrl": "https://www.autosport.com/f1/news/hamilton-convinced-ferrari-will-figure-it-out/10877979/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T01:07:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81c2-a781-fa12a954e0e3",
-      "titleZh": "Verstappen 將在卡塔爾大獎賽再次與新賽車工程師 Tom Hart 合作",
-      "summaryZh": "Max Verstappen 本週末將在盧賽爾國際賽道缺少他常用的右手人員 Gianpiero Lambiase。Red Bull 已經選擇在本賽季的後半段實行輪換制度，主要是為了讓 Tom Hart 在 Lambiase 仍在團隊的情況下，能夠適應這個角色，為他預期的永久任命做準備。最初的計劃是讓 Lambiase ...繼續閱讀",
-      "titleOrig": "Verstappen to work with new race engineer Tom Hart again at Qatar GP",
-      "sourceUrl": "https://www.autosport.com/f1/news/verstappen-to-work-with-new-race-engineer-tom-hart-again-at-qatar-gp/10878044/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T04:02:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81cb-b655-f3bafab9e911",
-      "titleZh": "羅斯堡如何擊敗漢密爾頓及他的心魔，奪得 F1 世界冠軍",
-      "summaryZh": "「我的超能力是準備。」這或許不是一個引人入勝的故事情節，但完美地概括了尼科·羅斯堡如何在2016年 F1 世界冠軍之路上超越路易斯·漢密爾頓。你不會經常聽到車手貶低自己的天賦，但在與梅賽德斯的勝利十年後，羅斯堡在最新的 Beyond The Grid 播客中非常坦率地談到了這一點。他無法...繼續閱讀",
-      "titleOrig": "How Rosberg beat Hamilton – and his demons – to clinch F1 world title",
-      "sourceUrl": "https://www.autosport.com/f1/news/how-nico-rosberg-beat-lewis-hamilton-and-his-demon-to-clinch-f1-world-title/10878126/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T17:35:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8151-8f37-fd5709e66e8f",
-      "titleZh": "F1 車手在裁判爭論中進行有趣的測驗",
-      "summaryZh": "在 F1 週末的日常事務中，裁判決策的問題往往引發極大的分歧，尤其是其一致性。少數聲音較大的車手通常主導這場辯論，而其他車手則明顯避免參與。國際汽車聯盟在與車手的年度峰會中利用在線測驗平台 Kahoot! 來徵求廣泛的意見。這是...繼續閱讀",
-      "titleOrig": "F1 drivers go through quizzical exercise in stewarding debate",
-      "sourceUrl": "https://www.autosport.com/f1/news/f1-drivers-go-through-quizzical-exercise-in-stewarding-debate/10878073/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T18:30:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-810d-8889-ee0e849dc4c8",
-      "titleZh": "本田無法找到費爾南多·阿隆索引人注目的「引擎故障」無線電訊息問題",
-      "summaryZh": "在F1拉斯維加斯大獎賽的最後一圈，費爾南多·阿隆索決定退賽。這位兩屆世界冠軍在長直道的末端鎖死輪胎，隨後透過無線電告訴團隊：「進站，進站，引擎故障。」在賽後的媒體區，這位西班牙車手重申他在阿斯頓·馬丁的動力單元出現了問題：「引擎從一開始就有問題...繼續閱讀",
-      "titleOrig": "Honda can't find an issue after Fernando Alonso's intriguing \"broken engine\" radio message",
-      "sourceUrl": "https://www.autosport.com/f1/news/why-fernando-alonso-reported-a-broken-engine-in-las-vegas-but-honda-cant-find-an-issue/10878121/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T19:03:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-814f-bbb0-f56baad29a24",
-      "titleZh": "Sainz 提出引人注目的 DRS 解決方案以迎接 F1 2030",
-      "summaryZh": "隨著 F1 接近簽署其 2030 年回歸 V8 動力單元的基本原則，一些頂尖車手已經提出了如何將這些理念變成吸引人的產品的想法。F1 預計在 2030 年轉向全新的渦輪 V8 引擎，搭配最高 200kW 的小型電動單元和可持續燃料。這應該使引擎變得更簡單、更便宜且更輕，從而減少...",
-      "titleOrig": "Sainz proposes intriguing DRS solution for F1 2030",
-      "sourceUrl": "https://www.autosport.com/f1/news/carlos-sainz-explains-his-intriguing-drs-proposal-for-f1-2030/10878170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T19:48:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-813a-9c5c-f697872046eb",
-      "titleZh": "F1 卡塔爾大獎賽：Antonelli 在首場練習中領先 Russell",
-      "summaryZh": "新任世界冠軍 Kimi Antonelli 在 F1 卡塔爾大獎賽的首場練習中輕鬆奪冠，成功壓制了梅賽德斯隊友 George Russell，車手們在挑戰艱難的盧薩伊爾賽道。距離在拉斯維加斯街道上的高速競速賽僅一週，車手和車隊面臨著完全不同的挑戰，體驗高下壓力的賽車...",
-      "titleOrig": "F1 Qatar GP: Antonelli leads Russell in opening practice",
-      "sourceUrl": "https://www.autosport.com/f1/news/f1-qatar-gp-fp1-report-10878259/10878259/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-27T22:39:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81bd-b787-e51dea70e80f",
-      "titleZh": "FIA 詳細說明 F1 引擎凍結並在 V8 回歸前實施測試限制",
-      "summaryZh": "FIA 的單座賽車總監 Nikolas Tombazis 在接受 Autosport 獨家專訪時透露，從 2028 年中旬開始，F1 製造商將不再被允許對目前世代的動力單元進行改進。這項措施最早在拉斯維加斯大獎賽週末由 Autosport 揭露，旨在防止製造商同時進行兩個項目的工作，並且...繼續閱讀",
-      "titleOrig": "FIA details F1 engine freeze and imposes testing restrictions ahead of V8 return",
-      "sourceUrl": "https://www.autosport.com/f1/news/fia-details-f1-engine-freeze-and-imposes-testing-restrictions-ahead-of-v8-return/10878336/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-11-28T01:14:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8171-9fea-d8d3674a7e55",
+      "notionPageId": "42f6c3d3-6a7f-8112-8d84-d24058b27286",
       "titleZh": "Audi 失去對 Tsunoda 意大利大獎賽重啟的上訴 – 原因在這裡",
-      "summaryZh": "在蒙扎舉行的 F1 比賽過去兩個多月後，意大利大獎賽的結果終於得到確認。Audi 認為 Racing Bulls 車手 Tsunoda 由於 Isack Hadjar 的手腕受傷和 Liam Lawson 隨後的晉升而獲得的替補機會，應該因潛在的重啟違規而受到處罰。在 Charles Leclerc 的重撞之後...",
+      "summaryZh": "在蒙扎舉行的 F1 比賽過了兩個多月後，意大利大獎賽的結果終於得到確認。Audi 認為 Racing Bulls 車手 Tsunoda 優樹 – 在 Isack Hadjar 手腕受傷和 Liam Lawson 隨後晉升後被給予替補機會 – 應該因潛在的重啟違規而受到處罰。隨著 Charles Leclerc 的重撞...繼續閱讀",
       "titleOrig": "Audi loses F1 appeal over Tsunoda’s Italian GP restart – here’s why",
       "sourceUrl": "https://www.autosport.com/f1/news/audi-appeal-against-yuki-tsunoda-dismissed-heres-why/10878359/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -212,9 +112,9 @@
       "publishedAt": "2026-11-28T01:58:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8185-b7e4-c6e87b866405",
-      "titleZh": "F1 卡塔爾大獎賽：Antonelli 在 FP2 中保持領先，兩次紅旗暫停",
-      "summaryZh": "Kimi Antonelli 在卡塔爾多哈舉行的 F1 大獎賽中，主宰了星期五的練習賽，並在第二次練習中以兩次紅旗的中斷下取得最佳成績。第二次練習在較涼爽的晚間條件下進行，為星期六的排位賽提供了更具參考價值的條件，賽道溫度比下午炎熱的 FP1 低約 10 度。",
+      "notionPageId": "42f6c3d3-6a7f-814e-ba8b-d4b02107edf6",
+      "titleZh": "F1 卡塔爾大獎賽：Antonelli 在 FP2 中保持領先，兩次紅旗中斷",
+      "summaryZh": "Kimi Antonelli 在多哈舉行的 F1 卡塔爾大獎賽中，主導了星期五的練習賽，並在第二次練習中以兩次紅旗中斷的情況下取得最佳成績。第二次練習在較涼爽的晚間條件下進行，為星期六的排位賽提供了更具參考價值的條件，賽道溫度比下午炎熱的 FP1 低約 10 度。",
       "titleOrig": "F1 Qatar GP: Antonelli remains on top in FP2 stalled by two red flags",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-qatar-gp-fp2-report/10878347/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -222,9 +122,9 @@
       "publishedAt": "2026-11-28T02:20:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-816d-9ede-d67589d6dc91",
-      "titleZh": "Hankook 準備參加 F1 輪胎供應合約競標",
-      "summaryZh": "這再次生動地展示了 F1 不斷擴大的全球影響力和人氣，另一位嚴肅的競爭者出現，準備競標其獨家輪胎供應合約。Pirelli 自 2011 年起接替 Bridgestone 成為 F1 唯一的輪胎供應商，在其首個十年中，面對的挑戰並不多。然而，這種情況在最近發生了變化...",
+      "notionPageId": "42f6c3d3-6a7f-81b3-ab7c-e9887b25c50a",
+      "titleZh": "Hankook 準備參與 F1 輪胎供應合約競標",
+      "summaryZh": "這再次生動展示了 F1 不斷增長的全球影響力和人氣，另一個認真的競爭者出現，準備競標其獨家輪胎供應合約。Pirelli 自 2011 年起接替 Bridgestone 成為 F1 唯一的輪胎供應商，在其首個十年中，當合約續約時幾乎沒有遇到過有組織的挑戰。但這種情況在最近發生了變化...",
       "titleOrig": "Hankook poised to enter race for F1 tyre supply contract",
       "sourceUrl": "https://www.autosport.com/f1/news/hankook-poised-to-enter-race-for-f1-tyre-supply-contract/10878399/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -232,9 +132,9 @@
       "publishedAt": "2026-11-28T16:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8107-a1b5-d31f657643ad",
-      "titleZh": "15圈內100%磨損 – F1在卡塔爾的輪胎挑戰遠比Pirelli預期的極端",
-      "summaryZh": "每年，盧賽爾國際賽道對於其唯一的輪胎供應商Pirelli來說，都是F1賽程中最大的挑戰。正因如此，本賽季再次設置了最大停賽長度，這次的限制為每組輪胎27圈。這一限制是基於Pirelli賽前的模擬，但實際情況證明...持續關注。",
+      "notionPageId": "42f6c3d3-6a7f-816e-994d-f35dd78e80fe",
+      "titleZh": "15圈內100%磨損 – F1在卡塔爾的輪胎挑戰遠超Pirelli預期",
+      "summaryZh": "每年，盧賽爾國際賽道對於F1唯一的輪胎供應商Pirelli來說都是最大的挑戰。正因如此，本賽季再次設置了最大停賽長度，這次的限制為每組輪胎27圈。這一限制是基於Pirelli賽前的模擬，但實際情況證明...繼續閱讀",
       "titleOrig": "100% wear in 15 laps – F1’s tyre challenges in Qatar far more extreme than Pirelli expected",
       "sourceUrl": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -242,9 +142,9 @@
       "publishedAt": "2026-11-28T17:11:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-814b-a948-d4cb7ac35f2e",
+      "notionPageId": "42f6c3d3-6a7f-815b-b84c-f2df0f5200c1",
       "titleZh": "為何 Williams 違反 2025 F1 成本上限",
-      "summaryZh": "Williams 在 2025 賽季違反 F1 成本上限規定的原因在於其財務團隊與 FIA 裁判之間對於公司重組的解釋存在差異，該團隊將資產轉移至新的有限責任合夥企業。Grove 車隊被發現違反了 2025 年成本上限，超支金額為 627,000 英鎊，儘管...",
+      "summaryZh": "Williams 違反 2025 賽季 F1 成本上限規定的原因在於其財務團隊與 FIA 裁判之間對於公司重組的解釋存在差異，該重組涉及將資產轉移至新的有限責任合夥企業。這支來自 Grove 的車隊被發現違反了 2025 年成本上限，超支金額為 627,000 英鎊，雖然...",
       "titleOrig": "Why Williams breached the 2025 F1 cost cap",
       "sourceUrl": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -252,9 +152,9 @@
       "publishedAt": "2026-11-28T18:41:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8133-af23-c2285b6ca9f3",
-      "titleZh": "FIA 探討 DRS 回歸與 F1 V8 引擎的推進超車系統",
-      "summaryZh": "儘管上週宣布的框架確立了 F1 下一代動力單元規範的關鍵要素——一具 2.1 升的渦輪增壓 V8 引擎，並大幅減少電氣元件，但許多細節仍需在接下來的幾個月內進一步完善。剩下的一個關鍵問題是如何促進超車。對於 2026 年，FIA 引入了超車模式，但這仍然是...",
+      "notionPageId": "42f6c3d3-6a7f-81d0-b5fb-de2d943f7d0e",
+      "titleZh": "FIA 探討在 F1 V8 引擎中恢復 DRS 及推進超車系統",
+      "summaryZh": "儘管上週宣布的框架確立了 F1 下一代動力單元規範的關鍵要素——一具 2.1 升的渦輪增壓 V8 引擎，並顯著減少電氣元件，但許多細節仍需在接下來的幾個月內進一步完善。其中一個關鍵問題是如何促進超車。對於 2026 年，FIA 引入了超車模式，但這仍然是...",
       "titleOrig": "FIA explores DRS return alongside push-to-pass system for F1’s V8 engines",
       "sourceUrl": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -262,9 +162,9 @@
       "publishedAt": "2026-11-28T20:04:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-811b-b0b3-cb81747f7ad1",
-      "titleZh": "F1 卡塔爾大獎賽：Antonelli 在練習賽中全取第一",
-      "summaryZh": "Kimi Antonelli 為 Mercedes 在卡塔爾大獎賽的練習賽中全取第一，Silver Arrows 帶著巨大的優勢進入 F1 排位賽。George Russell 在中途前的軟胎圈速最快，隨著各隊開始進行軟胎測試，Mercedes 在高下壓摩托車賽道 Lusail 上持續展現出不尋常的狀態，然而 Antonelli 在此時又進一步縮短了圈速...",
+      "notionPageId": "42f6c3d3-6a7f-810d-8e52-ed7e99ff9962",
+      "titleZh": "F1 卡塔爾大獎賽：Antonelli 在練習賽中獨佔鰲頭",
+      "summaryZh": "Kimi Antonelli 為 Mercedes 在卡塔爾大獎賽的練習賽中獨佔鰲頭，讓銀箭車隊以巨大的優勢進入 F1 排位賽。George Russell 在中途前以最快圈速領先，當各隊開始進行軟胎計時時，Mercedes 在高下壓的盧賽爾摩托車賽道上持續展現出不祥的狀態，然而 Antonelli 在此時又縮短了他的圈速...",
       "titleOrig": "F1 Qatar GP: Antonelli takes clean sweep of top spot in practice",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-qatar-gp-fp3-report/10878646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -272,9 +172,9 @@
       "publishedAt": "2026-11-28T23:36:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-816c-8c84-e78059a9e5ae",
+      "notionPageId": "42f6c3d3-6a7f-8162-9921-e90dec306c64",
       "titleZh": "F1 卡塔爾大獎賽：Russell 擊敗 Antonelli 獲得桿位",
-      "summaryZh": "George Russell 在 F1 卡塔爾大獎賽中強勢奪得桿位，擊敗隊友 Kimi Antonelli，Mercedes 在多哈的比賽中壓倒性地超越了競爭對手。在要求高下壓力的盧賽爾賽道上，Mercedes 在週末的每一場練習中都展現出領先於對手的實力，銀箭車隊利用其過彎優勢鎖定了前排 ...持續閱讀",
+      "summaryZh": "George Russell 在 F1 卡塔爾大獎賽中強勢奪得桿位，擊敗隊友 Kimi Antonelli，Mercedes 在多哈的比賽中大幅領先對手。在高下壓力的 Lusail 賽道上，Mercedes 在整個週末的每個賽段中都展現出優於競爭對手的實力，銀箭車隊利用其轉彎優勢鎖定了前排位置。",
       "titleOrig": "F1 Qatar GP: Russell beats Antonelli to pole",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -282,9 +182,9 @@
       "publishedAt": "2026-11-29T03:15:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81f5-b075-ce5dd39c365f",
-      "titleZh": "為何梅賽德斯在 F1 卡塔爾 GP 排位賽 Q3 讓不滿的 Antonelli 感到失望",
-      "summaryZh": "梅賽德斯車隊負責人 Toto Wolff 解釋了為什麼他的團隊在 F1 卡塔爾大獎賽的排位賽中違背了不滿的 Kimi Antonelli 的意願。銀箭車隊在週日的發車格中取得了 1-2，George Russell 以桿位領先 Antonelli，後者落後隊友 0.128 秒，而 McLaren 的 Lando Norris 則獲得第三名。儘管梅賽德斯的表現相當強勁...",
+      "notionPageId": "42f6c3d3-6a7f-81ba-b0c4-c9d10b2d9282",
+      "titleZh": "為何梅賽德斯在 F1 卡塔爾大獎賽 Q3 讓不滿的 Antonelli 感到不快",
+      "summaryZh": "梅賽德斯車隊負責人 Toto Wolff 解釋了為何在 F1 卡塔爾大獎賽的排位賽中，他的團隊違背了不滿的 Kimi Antonelli 的意願。銀箭車隊在週日的發車格上取得了 1-2 的佳績，George Russell 以桿位領先 Antonelli，後者落後隊友 0.128 秒，而 McLaren 的 Lando Norris 則獲得第三名。儘管梅賽德斯的表現相當強勁...",
       "titleOrig": "Why Mercedes caused an unhappy Antonelli in Q3 at F1's Qatar GP",
       "sourceUrl": "https://www.autosport.com/f1/news/why-mercedes-caused-an-unhappy-kimi-antonelli-in-q3-at-f1s-qatar-gp/10878769/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -292,9 +192,9 @@
       "publishedAt": "2026-11-29T03:59:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8165-8b3c-dbc9ee373b3b",
-      "titleZh": "Verstappen 指出為何 Mercedes 在卡塔爾佔據主導地位",
-      "summaryZh": "Max Verstappen 感覺 Red Bull 在 Lusail 國際賽道的表現上根本無法與 Mercedes 匹敵，最終在 F1 卡塔爾大獎賽中取得第六名的排位。經過過去六場大獎賽中的四場勝利後，Mercedes 再次成為卡塔爾的主導力量。其優勢的程度有些讓人想起本賽季的開端……繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-816c-9b3d-d12c2e19a1a0",
+      "titleZh": "Verstappen 指出為何梅賽德斯在卡塔爾佔據主導地位",
+      "summaryZh": "Max Verstappen 感覺 Red Bull 在 Lusail 國際賽道的表現上根本無法與梅賽德斯匹敵，他在 F1 卡塔爾大獎賽中僅獲得第六名的排位。經歷了過去六場大獎賽中的四場勝利後，梅賽德斯再次成為卡塔爾的主導力量。其優勢的程度讓人想起本賽季初的情況……持續關注。",
       "titleOrig": "Verstappen points out why Mercedes has dominated in Qatar",
       "sourceUrl": "https://www.autosport.com/f1/news/verstappen-points-out-why-mercedes-has-dominated-in-qatar/10878841/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -302,9 +202,9 @@
       "publishedAt": "2026-11-29T05:16:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81a4-be59-cdf7d7bb32dc",
-      "titleZh": "McLaren 要求 Pirelli 提供「明確指導」，因為 Pirelli 維持卡塔爾 GP 輪胎使用限制",
-      "summaryZh": "McLaren 總裁 Andrea Stella 呼籲 F1 輪胎供應商 Pirelli 提供「明確指導」，因為 Pirelli 確認不會降低卡塔爾大獎賽的輪胎使用限制。在週日於盧賽爾國際賽道的比賽中，車手的最大使用圈數限制為 27 圈，這比 2025 年 57 圈比賽的限制多出兩圈。這是因為輪胎磨損的原因...繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-814b-a87d-c75a8031e9cc",
+      "titleZh": "McLaren要求Pirelli提供「明確指導」，因為Pirelli維持卡塔爾GP的輪胎使用限制",
+      "summaryZh": "McLaren車隊負責人Andrea Stella呼籲F1輪胎供應商Pirelli提供「明確指導」，因為Pirelli已確認不會降低卡塔爾大獎賽的輪胎使用限制。在週日於盧賽爾國際賽道的比賽中，車手在每次出賽中最多可使用27圈的輪胎，這比2025年57圈比賽的限制多出兩圈。這是由於輪胎磨損的原因...持續閱讀",
       "titleOrig": "McLaren asks for \"clear guidance\" as Pirelli maintains Qatar GP stint limit",
       "sourceUrl": "https://www.autosport.com/f1/news/mclaren-asks-for-clear-guidance-as-pirelli-maintains-qatar-gp-stint-limit/10878983/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -312,9 +212,9 @@
       "publishedAt": "2026-11-29T19:29:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-817a-9158-da1558fa2d8a",
+      "notionPageId": "42f6c3d3-6a7f-816f-b167-ea48114c8fd6",
       "titleZh": "為什麼 Verstappen 認為卡塔爾大獎賽的現實檢驗對 Red Bull 實際上是正面的",
-      "summaryZh": "在過去幾個 F1 賽事中，Max Verstappen 和 Red Bull 的表現大致上都是向上的趨勢。事實上，自從在馬德里舉行的西班牙大獎賽以來，Verstappen 單獨獲得的積分已經超過了兩位 Mercedes 車手的總和，與 Ferrari 和 McLaren 的比較也是如此。在卡塔爾大獎賽之前，Verstappen 已經表示事情...",
+      "summaryZh": "在過去幾個 F1 賽季中，Max Verstappen 和 Red Bull 的表現大致上呈上升趨勢。事實上，自從在馬德里舉行的西班牙大獎賽以來，Verstappen 單獨獲得的積分已超過兩位 Mercedes 車手的總和，與 Ferrari 和 McLaren 的比較也是如此。在卡塔爾大獎賽之前，Verstappen 已經表示...",
       "titleOrig": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
       "sourceUrl": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -322,9 +222,9 @@
       "publishedAt": "2026-11-29T20:35:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-810c-9d95-fc6e3cb01960",
-      "titleZh": "F1 卡塔爾大獎賽：Antonelli 獲勝，Russell 的 Mercedes 車輛受損",
-      "summaryZh": "Kimi Antonelli 在卡塔爾大獎賽中獲得了本賽季的第十場勝利，擊敗了受損的 Mercedes 車隊隊友 George Russell，而 Max Verstappen 則在冠軍爭奪中獲得第二名。Antonelli 在最後一輪進站時超越了長期領跑的 Russell，因為 Russell 早期遭遇了車輛損傷，McLaren 的 Oscar Piastri 則獲得了頒獎台的最後一個位置。桿位選手...繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-8165-9a1f-ca5fa0f9ae18",
+      "titleZh": "F1 卡塔爾大獎賽：Antonelli 在 Russell 車輛受損後奪冠",
+      "summaryZh": "Kimi Antonelli 在卡塔爾大獎賽中獲得了本賽季的第十場勝利，擊敗了狀況不佳的梅賽德斯隊友 George Russell，Max Verstappen 則在冠軍爭奪中獲得第二名。Antonelli 在最後一輪進站時超越了長期領跑的 Russell，因為 Russell 早期遭遇了車輛損傷，麥克拉倫的 Oscar Piastri 則獲得了頒獎台的最後一個位置。桿位選手...持續關注",
       "titleOrig": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -332,9 +232,9 @@
       "publishedAt": "2026-11-30T01:44:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81d4-8d9a-c80e04648eca",
-      "titleZh": "梅賽德斯在卡塔爾遇到的羅素損傷問題",
-      "summaryZh": "Racing Bulls 車手 Liam Lawson 和 Arvid Lindblad 在首圈的碰撞意外地影響了卡塔爾大獎賽的結果。George Russell 將桿位轉化為比賽領先，但在第二圈開始時，遇到了包含 Lindblad 前翼端板和各種聚苯乙烯廣告牌碎片的殘骸區域...繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-8157-b8ae-c0c3fd1d0e6a",
+      "titleZh": "梅賽德斯在卡塔爾遭遇拉塞爾損傷問題的原因",
+      "summaryZh": "Racing Bulls 車手 Liam Lawson 和 Arvid Lindblad 在首圈的碰撞意外地影響了卡塔爾大獎賽的結果。George Russell 將桿位轉化為比賽領先，但在第二圈開始時，遇到了包括 Lindblad 前翼端板和各種聚苯乙烯廣告牌碎片的碎片場。...繼續閱讀",
       "titleOrig": "What caught Mercedes out with Russell’s damage issue in Qatar",
       "sourceUrl": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -342,9 +242,9 @@
       "publishedAt": "2026-11-30T04:49:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-814d-aced-c22a8a088476",
+      "notionPageId": "42f6c3d3-6a7f-81c6-8e3a-f78a7d40ba1a",
       "titleZh": "漢密爾頓揭露在卡塔爾大獎賽中造成他損失多達八秒的「瘋狂」方向盤問題",
-      "summaryZh": "法拉利在今年的F1車隊錦標賽中獲得第二名，但這場比賽並未給予這支位於馬拉內羅的車隊太多滿意的理由。漢密爾頓和勒克萊爾在盧賽爾國際賽道的終點線上分別以第六和第七名完賽，後者在比賽的最後階段被要求保持位置，主要是為了防止再次發生激烈的競爭。",
+      "summaryZh": "法拉利在今年的F1車隊錦標賽中於卡塔爾奪得第二名，但這場比賽並未給予位於馬拉內羅的車隊太多滿意的理由。漢密爾頓和勒克萊爾在盧賽爾國際賽道的終點線上分別以第六和第七名完賽，後者在比賽的最後階段被要求保持位置，主要是為了防止再次發生激烈的競爭。",
       "titleOrig": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
       "sourceUrl": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -352,9 +252,9 @@
       "publishedAt": "2026-11-30T06:12:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-811f-b8ce-fbb8e6d4e41e",
-      "titleZh": "Stroll 因背痛成為 F1 阿布達比大獎賽的疑問人選",
-      "summaryZh": "Aston Martin F1 車手 Lance Stroll 在卡塔爾大獎賽因背痛退賽，讓他在本週末的阿布達比賽季總決賽中成為健身疑問人選。這位 28 歲的車手在週日的盧賽爾國際賽道僅完成預定 57 圈中的 25 圈，背痛的問題據悉自週五以來就一直困擾著他。因此，Stroll 需要耐心等待這麼快的情況...持續關注。",
+      "notionPageId": "42f6c3d3-6a7f-810c-9251-c6b900b6b233",
+      "titleZh": "Stroll 因背痛成為 F1 阿布達比 GP 的疑慮",
+      "summaryZh": "Aston Martin F1 車手 Lance Stroll 在卡塔爾大獎賽因背痛退賽後，對於本週末的阿布達比賽季總決賽的參賽狀況成為疑慮。這位 28 歲的車手在週日的盧薩伊爾國際賽道上僅完成了原定 57 圈中的 25 圈，背痛的問題自週五以來就一直困擾著他。因此，Stroll 需要耐心等待這麼快的情況發展。",
       "titleOrig": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
       "sourceUrl": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -362,9 +262,9 @@
       "publishedAt": "2026-11-30T18:36:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81fa-bcd6-dfdedc19fa56",
-      "titleZh": "Wolff 批評「全是表面，沒有實質」的 Cadillac TWG 出售提案",
-      "summaryZh": "梅賽德斯 F1 執行長 Toto Wolff 表示，TWG Global 的 Cadillac 股份在其 F1 任期一年後迅速出售是「我們在擴大賽車陣容時最不希望看到的」，並稱該車隊「全是表面，沒有實質」。Cadillac 今年終於在經歷漫長的參賽過程後，實現了其期待已久的 F1 首秀，Toto Wolff 和其他利益相關者對這支潛在車隊持懷疑態度。",
+      "notionPageId": "42f6c3d3-6a7f-81c2-a858-da6316312411",
+      "titleZh": "Wolff 批評「全是表面，沒有實質」的 Cadillac TWG 賣盤",
+      "summaryZh": "梅賽德斯 F1 執行長 Toto Wolff 表示，TWG Global 在其 F1 任期滿一年後迅速出售 Cadillac 股份是「我們在擴大賽車陣容時所不希望的」，並稱該車隊「全是表面，沒有實質」。Cadillac 在經歷漫長的入場過程後，終於在今年迎來了期待已久的 F1 首秀，當時 Toto Wolff 和其他利益相關者對這支潛在車隊持懷疑態度。",
       "titleOrig": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
       "sourceUrl": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -372,9 +272,9 @@
       "publishedAt": "2026-11-30T22:56:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8180-8f7c-ebdb1177c24b",
+      "notionPageId": "42f6c3d3-6a7f-819f-bfef-c4baafebc2c8",
       "titleZh": "你想問 Juan Pablo Montoya 什麼問題？",
-      "summaryZh": "隨著 2026 年 F1 賽季在阿布達比大獎賽落幕，You Ask The Questions 的首季也將結束，我們的最後一位嘉賓將是 Juan Pablo Montoya。本托亞在 F1 的五年半期間一直是前方競爭者，期間他獲得了 13 次桿位、七場大獎賽勝利，並在賽道上展現了不妥協的駕駛風格。",
+      "summaryZh": "隨著 2026 年 F1 賽季在阿布達比大獎賽落幕，You Ask The Questions 的首季也將結束，本週末的最後一位嘉賓將是 Juan Pablo Montoya。Montoya 在 F1 的五年半期間一直是前鋒，他贏得了 13 次桿位、七場大獎賽勝利，並在賽道上以不妥協的駕駛風格留下深刻印象。",
       "titleOrig": "What would you like to ask Juan Pablo Montoya?",
       "sourceUrl": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -382,9 +282,9 @@
       "publishedAt": "2026-12-01T18:07:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-812a-8255-f3e4546b2163",
+      "notionPageId": "42f6c3d3-6a7f-8175-b314-c481eaf5aa0b",
       "titleZh": "漢密爾頓在卡塔爾的方向盤到底出了什麼問題",
-      "summaryZh": "一個數字揭示了法拉利在F1卡塔爾大獎賽中的掙扎程度：基米·安東內利比路易斯·漢密爾頓和查爾斯·勒克萊爾快了一分鐘。然而，這個差距並不能完全說明問題。儘管法拉利在將SF-26調整到最佳運行狀態上面臨許多挑戰，但結果也受到了一些事件的影響，與紅牛的馬克斯·維斯塔潘之間的表現差距...繼續閱讀",
+      "summaryZh": "一個數字凸顯了法拉利在F1卡塔爾大獎賽中的掙扎：基米·安東內利比路易斯·漢密爾頓和查爾斯·勒克萊爾快了一分鐘。然而，這個差距並不能完全說明問題。儘管法拉利在將SF-26調整至最佳運行狀態上面臨困難，但結果也受到了一些事件的影響，與紅牛的馬克斯·維斯塔潘之間的表現差距...繼續閱讀",
       "titleOrig": "What actually went wrong with Hamilton’s steering wheel in Qatar",
       "sourceUrl": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -392,9 +292,9 @@
       "publishedAt": "2026-12-01T19:50:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81f3-96af-dd4229d5fc51",
-      "titleZh": "Antonelli-Russell 在卡塔爾大獎賽的對決讓 Wolff 回想起 2016 年",
-      "summaryZh": "梅賽德斯 F1 總裁 Toto Wolff 阻止 Kimi Antonelli 攻擊隊友 George Russell，因為這讓他想起了臭名昭著的 Lewis Hamilton 和 Nico Rosberg 競爭。銀箭在週日的比賽中表現出色，Russell 從桿位起跑，Antonelli 排在第二；在盧賽爾的前 11 輪中，兩人至少領先了七秒。",
+      "notionPageId": "42f6c3d3-6a7f-819d-8719-db1d83436045",
+      "titleZh": "安東內利與拉塞爾在卡塔爾大獎賽的對決讓沃夫回想起2016年",
+      "summaryZh": "梅賽德斯 F1 總負責人托托·沃夫在卡塔爾大獎賽中制止了基米·安東內利對隊友喬治·拉塞爾的攻擊，因為這讓他想起了著名的路易斯·漢密爾頓與尼科·羅斯堡的競爭。銀箭在週日的比賽中表現出色，拉塞爾從桿位起步，安東內利則排在第二；在盧賽爾的前11圈中，兩人至少拉開了七秒的距離。",
       "titleOrig": "Antonelli-Russell fight at Qatar GP gave Wolff flashbacks to 2016",
       "sourceUrl": "https://www.autosport.com/f1/news/antonelli-russell-qatar-gp-fight-gave-wolff-flashbacks-to-2016/10879725/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -402,9 +302,9 @@
       "publishedAt": "2026-12-02T01:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8132-9f68-c1df3d6dedb7",
+      "notionPageId": "42f6c3d3-6a7f-8192-b5b7-d5b85c6db0e6",
       "titleZh": "Antonelli 與 Verstappen 開放未來共同征戰紐柏林24小時賽",
-      "summaryZh": "梅賽德斯 F1 車隊負責人 Toto Wolff 已經同意 Kimi Antonelli 與 Max Verstappen 在明年的紐柏林24小時賽中合作。Antonelli 揭露他與 Verstappen 一直在討論共同參加這項耐力經典賽的計劃，這位四屆世界冠軍將於五月首次駕駛梅賽德斯 GT3 參賽。2026 年的 F1 冠軍也擁有一些跑車經驗。",
+      "summaryZh": "梅賽德斯 F1 車隊負責人 Toto Wolff 已經同意 Kimi Antonelli 與 Max Verstappen 在明年的紐柏林24小時賽中合作。Antonelli 揭露他與 Verstappen 一直在討論共同參加這場耐力賽的計畫，這位四屆世界冠軍將於五月首次駕駛梅賽德斯 GT3 參賽。2026 F1 冠軍也擁有一些跑車經驗。",
       "titleOrig": "Antonelli and Verstappen open to future conquest of Nurburgring 24 Hours together",
       "sourceUrl": "https://www.autosport.com/f1/news/antonelli-and-verstappen-open-to-future-nurburgring-conquest/10879877/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -412,9 +312,9 @@
       "publishedAt": "2026-12-02T21:02:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8186-8f8b-f4cb9fbbbf3d",
+      "notionPageId": "42f6c3d3-6a7f-818c-8114-e9fd1e402d3c",
       "titleZh": "Verstappen 將與 Mercedes 參加 2027 年 Daytona 24 小時賽",
-      "summaryZh": "這個消息已經醞釀了一段時間，但現在已經正式確認：Max Verstappen 將在 2027 年 1 月 28 日至 31 日的週末參加 Daytona 24 小時賽。這位四屆 Formula 1 世界冠軍在 Las Vegas 的車隊休息區已經暗示過此事，當時 Autosport 問他有關在該場大獎賽前造訪 Daytona 的計畫。Verstappen 表示他正在探索增加這項賽事的可能性。",
+      "summaryZh": "這已經醞釀了一段時間，但現在已經正式確認：Max Verstappen 將於 2027 年 1 月 28 日至 31 日的週末參加 Daytona 24 小時賽。這位四屆 Formula 1 世界冠軍在 Las Vegas 的 paddock 中已經暗示過此事，當時 Autosport 問他關於在該場大獎賽前造訪 Daytona 的可能性。Verstappen 表示他正在探索增加這項賽事的可能性。",
       "titleOrig": "Verstappen to contest 2027 Daytona 24 Hours with Mercedes",
       "sourceUrl": "https://www.autosport.com/imsa/news/verstappen-to-contest-daytona-24-hours-with-mercedes/10879912/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -422,9 +322,9 @@
       "publishedAt": "2026-12-02T23:05:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-812f-8584-cd246a8ef0f5",
-      "titleZh": "阿布達比能給紅牛的教訓，幫助其評估 F1 2027 發展",
-      "summaryZh": "紅牛車隊負責人 Laurent Mekies 認為，阿布達比大獎賽將為他的團隊提供一個「重要」的指標，以指引 2027 年 F1 賽季的車輛發展。本賽季的 2026 賽季將於本週末結束，對紅牛來說相當正面，該隊在九月的巴庫升級後已經從慢熱中恢復，預計將以第三名完賽。紅牛已經贏得四場比賽……繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-8109-9657-d57aa4a3db1b",
+      "titleZh": "阿布達比能給紅牛的教訓，助其評估 F1 2027 發展",
+      "summaryZh": "紅牛老闆 Laurent Mekies 認為，阿布達比大獎賽將為他的團隊提供一個「重要」的指標，以指引 2027 年 F1 賽季的車輛發展方向。2026 賽季將在本週末結束，對紅牛來說相當正面，該隊在九月的巴庫升級後已經從慢熱中恢復，預計將以第三名結束賽季。紅牛已經贏得了四場比賽……繼續閱讀",
       "titleOrig": "The lessons Abu Dhabi can give Red Bull as it assesses F1 2027 development",
       "sourceUrl": "https://www.autosport.com/f1/news/the-lessons-abu-dhabi-can-give-red-bull-as-it-assesses-f1-2027-development/10879946/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -432,9 +332,9 @@
       "publishedAt": "2026-12-03T01:00:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81e1-bccd-c23a883df1b3",
-      "titleZh": "梅賽德斯在阿布達比大獎賽中將使用不同規格的F1賽車以評估吉隆坡升級",
-      "summaryZh": "隨著兩項F1世界冠軍頭銜已經確定，梅賽德斯可以在阿布達比的週末中專注於2027年的準備。Kimi Antonelli和George Russell將在雅斯瑪麗娜使用不同的空氣動力學配置，因為布拉克利車隊希望更清楚地了解在馬來西亞大獎賽中引入的升級套件。Russell將駕駛相同的賽車...繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-8169-864d-c83084900e13",
+      "titleZh": "梅賽德斯在阿布達比大獎賽中使用不同規格的F1賽車以評估吉隆坡升級",
+      "summaryZh": "隨著兩項F1世界冠軍頭銜已經確定，梅賽德斯可以在阿布達比的週末中專注於2027年的準備工作。Kimi Antonelli和George Russell將在雅斯瑪麗娜賽道上使用不同的空氣動力學配置，因為布拉克利車隊希望更清楚地了解在馬來西亞大獎賽中引入的升級套件。Russell將駕駛相同的賽車...繼續閱讀",
       "titleOrig": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
       "sourceUrl": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -442,9 +342,9 @@
       "publishedAt": "2026-12-03T18:06:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-813c-a5f5-c4abd8a36a15",
+      "notionPageId": "42f6c3d3-6a7f-815f-9011-c7cf82252144",
       "titleZh": "Cadillac：Wolff 對潛在 F1 車隊出售的猜測是「不必要的噪音」",
-      "summaryZh": "Cadillac F1 車隊負責人 Marcin Budkowski 表示，梅賽德斯首席 Toto Wolff 對其車隊所有權狀況的批評是「不必要的噪音」。這支美國車隊的主要股東 TWG Global 已知正在考慮出售其在車隊中的部分股份，因為美國對擁有者 Mark Walter 的商業交易展開了法律調查。Cadillac 今年才以第 11 支車隊的身份加入 F1 ...繼續閱讀",
+      "summaryZh": "Cadillac F1 車隊負責人 Marcin Budkowski 表示，梅賽德斯首席 Toto Wolff 對其車隊所有權狀況的批評是「不必要的噪音」。美國車隊的主要所有者 TWG Global 目前正在考慮出售其在車隊中的部分股份，這是因為美國對所有者 Mark Walter 的商業交易展開了法律調查。Cadillac 今年才作為第十一支車隊加入 F1...持續關注。",
       "titleOrig": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
       "sourceUrl": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -452,9 +352,9 @@
       "publishedAt": "2026-12-03T19:58:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81e0-8772-f029e4d9b3f3",
+      "notionPageId": "42f6c3d3-6a7f-811a-ac35-e6b97c2901ea",
       "titleZh": "漢密爾頓給予法拉利管理他與勒克萊爾對決的計畫",
-      "summaryZh": "路易斯·漢密爾頓在意大利大獎賽後透露，他向法拉利「提出了一個計畫」，以便他和F1隊友查爾斯·勒克萊爾能夠公平地競爭。自八月夏季休息以來，這對法拉利組合因為在賽道上的多次衝突而成為頭條新聞，因為兩位車手都受到平等待遇，缺乏車隊指令。贊德沃特、蒙扎、墨西哥和拉斯維加斯等賽事都...",
+      "summaryZh": "路易斯·漢密爾頓透露，他在義大利大獎賽後向法拉利“提出了一個計畫”，以便他和F1隊友查爾斯·勒克萊爾能夠公平地互相競爭。自八月夏季休息以來，這對法拉利雙雄因缺乏車隊指令而屢次在賽道上發生衝突，兩位車手都受到平等對待。贊德沃特、蒙札、墨西哥和拉斯維加斯等賽事都...",
       "titleOrig": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
       "sourceUrl": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -462,9 +362,9 @@
       "publishedAt": "2026-12-03T20:16:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8185-ab6c-f73afdc81217",
+      "notionPageId": "42f6c3d3-6a7f-8198-82a5-f34bdd50a909",
       "titleZh": "Verstappen 說明在 Daytona 24 小時賽的主要挑戰",
-      "summaryZh": "Max Verstappen 開始談論他在明年一月首次參加 Daytona 24 小時賽時預期會面臨的一些挑戰，儘管他認為最大的挑戰將是適應有一位觀察員透過無線電進行呼叫。在 Verstappen Racing 的名義下，與 Lone Star Racing 合作，Verstappen 將駕駛 Mercedes-AMG GT3 參加 Daytona 耐力賽的 GTD 級別，與...繼續閱讀",
+      "summaryZh": "Max Verstappen 開始談論他在明年一月首次參加 Daytona 24 小時賽時預期面臨的一些挑戰，儘管他認為最大的挑戰將是適應有一名觀察員透過無線電進行呼叫。在 Verstappen Racing 的名義下，並與 Lone Star Racing 合作，Verstappen 將駕駛一輛 Mercedes-AMG GT3 參加 Daytona 耐力賽的 GTD 級別，與...繼續閱讀",
       "titleOrig": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
       "sourceUrl": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -472,9 +372,9 @@
       "publishedAt": "2026-12-03T20:31:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81fd-ad96-c836a7d129d1",
-      "titleZh": "Herta 將不會成為 Cadillac 2027 年 F1 的預備車手",
-      "summaryZh": "Cadillac 宣布 Colton Herta 將不會在 2027 年的 F1 賽季擔任預備車手，他的計畫仍待決定，因為他拒絕了這個角色。這位美國車手在結束七年的 IndyCar 生涯後，於 2026 年成為該系列新人的預備車手，這是他獲得 FIA 超級執照以參加 F1 的計畫之一。儘管他已經獲得了超級執照，這得益於 ...",
+      "notionPageId": "42f6c3d3-6a7f-8158-96c7-e48f2f6dc790",
+      "titleZh": "Herta 不會成為 Cadillac 2027 年 F1 的預備車手",
+      "summaryZh": "Cadillac 宣布 Colton Herta 不會成為 2027 年 F1 賽季的預備車手，他在拒絕這個角色後，未來的計劃仍待決定。這位美國車手在結束七年的 IndyCar 生涯後，於 2026 年成為該系列的新進車手的預備車手，這是他獲得 FIA 超級執照以參加 F1 的計劃的一部分。儘管他已經獲得了超級執照，但仍然有其他因素影響...",
       "titleOrig": "Herta will not be Cadillac reserve driver in F1 2027",
       "sourceUrl": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -482,9 +382,9 @@
       "publishedAt": "2026-12-03T21:03:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81c9-bce1-f51cb43311f3",
+      "notionPageId": "42f6c3d3-6a7f-81d0-a42e-dc69e2dad809",
       "titleZh": "為什麼 Norris 甚至不需要模擬器就知道 F1 2027 會更好",
-      "summaryZh": "在 FIA 所稱的邁阿密大獎賽「精煉」之後，賽車變得稍微自然一些，但 F1 車手們仍然迫不及待地期待 2027 年的進一步變化。F1 正在朝著內燃機與電力之間 60/40 的比例邁進，這將分兩步驟實現，第一步將在明年進行。這將通過將燃油流量提高 5% 來達成……繼續閱讀",
+      "summaryZh": "在 FIA 所稱的邁阿密大獎賽「精煉」之後，賽車變得稍微自然一些，但 F1 車手們仍然熱切期待 2027 年的進一步變化。F1 正在朝著內燃機與電力之間 60/40 的比例邁進，這將分兩步實現，第一步將在明年進行。這將通過將燃料流量提高 5% 來達成……持續關注。",
       "titleOrig": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
       "sourceUrl": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -492,9 +392,9 @@
       "publishedAt": "2026-12-04T00:34:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-818d-a34d-fd4c26c574f8",
-      "titleZh": "學校放假了：F1 疲憊的車隊在反思中的阿布達比大獎賽結束 2026 賽季",
-      "summaryZh": "隨著奢華的賽事和圓形賽道式的超車盛宴，拉斯維加斯似乎成為了 2026 賽季的自然結尾。大獎賽的主要獎項早已決定，卡塔爾和阿布達比的賽事感覺像是賽季過於冗長——就像凌晨 6 點在夜店裡開亮燈光，催促人們離開。隨著每個人都因為忙碌的賽季而感到疲憊，幾句尖銳的話語...繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-818f-b29e-fb7313e77227",
+      "titleZh": "學校放假：F1疲憊的賽道在反思的阿布達比GP中宣告2026賽季結束",
+      "summaryZh": "隨著華麗的場面和圓形賽道式的超車盛宴，拉斯維加斯感覺像是2026賽季的自然結尾。大獎項目早已決定，卡塔爾和阿布達比的賽事讓人感覺賽季已經拖得太久——就像凌晨六點俱樂部的明亮燈光亮起，催促人們離開。隨著每個人都因為繁忙的賽季而感到疲憊，幾句尖銳的話語...繼續閱讀",
       "titleOrig": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
       "sourceUrl": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -502,9 +402,9 @@
       "publishedAt": "2026-12-04T17:40:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81f2-b0fd-fe8018626338",
+      "notionPageId": "42f6c3d3-6a7f-8108-afa1-c0f459a54124",
       "titleZh": "F1 阿布達比大獎賽：Verstappen 在首場練習中輕鬆最快",
-      "summaryZh": "Max Verstappen 再次在車隊無線電中表達不滿，但仍比 Charles Leclerc 快出兩個半十秒，成為 F1 阿布達比大獎賽首場練習的最快車手。在經歷了 Lusail 國際賽道的一系列高速彎道後，車手們在阿布達比面對了一個更為平衡的賽道挑戰。首場練習...持續閱讀",
+      "summaryZh": "Max Verstappen 再次在車隊無線電中表達不滿，但仍比 Charles Leclerc 快出兩個半十秒，成為 F1 阿布達比大獎賽首場練習的最快車手。在挑戰了盧薩伊爾國際賽道的一系列高速彎道後，車手們在阿布達比面對了一個不同的挑戰，這裡的賽道更加平衡。首場練習...持續關注",
       "titleOrig": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -512,9 +412,9 @@
       "publishedAt": "2026-12-04T18:38:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81e9-94de-f1170bfa9cc9",
+      "notionPageId": "42f6c3d3-6a7f-8130-9dd6-eb0906c2438c",
       "titleZh": "F1 阿布達比大獎賽：Norris 在第二次練習中領先 Verstappen",
-      "summaryZh": "Lando Norris 在 F1 阿布達比大獎賽的第二次練習中，比 Max Verstappen 快了將近一個半十秒，兩支爭奪車隊錦標賽第三名的隊伍 – McLaren 和 Red Bull – 領先其他車隊。開場的練習賽並不具代表性，這一點在第三次練習中也大致適用。",
+      "summaryZh": "在阿布達比大獎賽的第二次練習中，Lando Norris 的速度比 Max Verstappen 快了將近一個半秒，兩支車隊 McLaren 和 Red Bull 目前在車隊錦標賽中爭奪第三名，並且在此次練習中表現出色。開場的練習賽並不具代表性，這一點在第三次練習中也同樣適用。",
       "titleOrig": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -522,9 +422,9 @@
       "publishedAt": "2026-12-04T22:06:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8148-9393-fcf19a343aeb",
-      "titleZh": "紅牛對麥克拉倫在阿布達比GP練習賽的速度感到驚訝",
-      "summaryZh": "在四支頂尖車隊中，只有兩支車隊在阿布達比的最後週末仍有爭奪的機會。紅牛和麥克拉倫正在爭奪車隊錦標賽的第三名，獲勝者將獲得超過1000萬美元的額外獎金，而失利者則將受益於更多的風洞和計算流體力學（CFD）時間。兩支車隊在...的開局都相當強勁。",
+      "notionPageId": "42f6c3d3-6a7f-816e-8aa0-c43f748ae39d",
+      "titleZh": "紅牛對麥克拉倫在阿布達比GP練習賽中的速度感到驚訝",
+      "summaryZh": "在四支頂尖車隊中，只有兩支仍然有東西可以在阿布達比的最後一個週末中爭奪。紅牛和麥克拉倫正在爭奪車隊錦標賽的第三名，獲勝者將獲得超過1000萬美元的額外獎金，而失敗者則將獲得更多的風洞和CFD時間。兩支車隊在...的開局都相當強勁。",
       "titleOrig": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
       "sourceUrl": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -532,9 +432,9 @@
       "publishedAt": "2026-12-05T00:16:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8194-b52b-e484c2864565",
-      "titleZh": "斯特羅爾啟動進站限制器導致阿布達比GP練習賽與皮亞斯特里的「驚險時刻」",
-      "summaryZh": "在阿布達比大獎賽的第二次練習賽中，儘管整體情況平靜，但蘭斯·斯特羅爾在星期五下午卻帶來了一陣驚嚇。這位加拿大車手在隊伍無線電中抱怨油門踏板和本田動力單元出現問題，隨後奧斯卡·皮亞斯特里在第二彎道後僅僅避開了他。皮亞斯特里想要超越這輛極其緩慢的阿斯頓·馬丁...",
+      "notionPageId": "42f6c3d3-6a7f-81bc-bd64-c5d8f3b0c96b",
+      "titleZh": "斯特羅爾啟動進站限制器導致與皮亞斯特里在阿布達比GP練習賽中出現“驚險時刻”",
+      "summaryZh": "在阿布達比大獎賽的第二次練習賽中，儘管整體過程平淡無奇，但蘭斯·斯特羅爾在週五下午卻帶來了一陣驚嚇。這位加拿大車手在隊伍無線電上抱怨油門踏板和本田動力單元出現問題，隨後奧斯卡·皮亞斯特里在第二彎道後僅僅勉強避開了他。皮亞斯特里想要超越這輛極其緩慢的阿斯頓·馬丁...",
       "titleOrig": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
       "sourceUrl": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -542,9 +442,9 @@
       "publishedAt": "2026-12-05T00:46:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-810d-bd0a-c596a0ca996e",
+      "notionPageId": "42f6c3d3-6a7f-81b0-8642-f2a69f9fb2eb",
       "titleZh": "倍耐力將於2027年推出最軟的C6輪胎以提升F1策略",
-      "summaryZh": "F1輪胎製造商倍耐力宣布了2027年的完整輪胎配方，旨在透過增加進站次數來提升比賽的觀賞性。在經過詳細的測試和開發計畫後，倍耐力決定重新推出第六種乾地輪胎配方，將其範圍從C1擴展至C6。這使得倍耐力能夠更好地為各個賽道混合和搭配輪胎配方...持續關注",
+      "summaryZh": "F1輪胎製造商倍耐力宣布了2027年的完整輪胎配方，旨在透過增加進站次數來提升比賽的觀賞性。在經過詳細的測試和開發計畫後，倍耐力決定重新推出第六種乾地輪胎配方，將其範圍擴展至C1至C6。這使得倍耐力能夠更好地為各個賽道混合和搭配輪胎配方...持續關注",
       "titleOrig": "Pirelli to boost F1 strategy with softest C6 compound for 2027",
       "sourceUrl": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -552,9 +452,9 @@
       "publishedAt": "2026-12-05T16:13:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8174-a80e-c90ee9b40c6e",
-      "titleZh": "為什麼法拉利老闆覺得管理 F2 車手比 Hamilton 和 Leclerc 更困難",
-      "summaryZh": "最近幾週，F1 競技場內的討論主要集中在法拉利的內部緊張關係上。Charles Leclerc 和車隊負責人 Fred Vasseur 都正確指出，關於這個話題已經有太多的討論和報導，儘管在阿布達比的週五記者會上，這個問題再次引發了一波接一波的提問。Vasseur 承認...繼續閱讀",
+      "notionPageId": "42f6c3d3-6a7f-81da-835f-d5679f40c3dd",
+      "titleZh": "為什麼法拉利總裁認為管理 F2 車手比管理 Hamilton 和 Leclerc 更困難",
+      "summaryZh": "近幾週，F1 賽車圈內的討論主要集中在法拉利的內部緊張關係上。Charles Leclerc 和車隊總監 Fred Vasseur 都正確指出，這個話題已經被過度討論和書寫，儘管在阿布達比的新聞發布會上，仍然無法避免再次面對一連串的問題。Vasseur 承認...繼續閱讀",
       "titleOrig": "Why Ferrari boss finds F2 drivers harder to manage than Hamilton and Leclerc",
       "sourceUrl": "https://www.autosport.com/f1/news/why-ferraris-boss-finds-f2-drivers-harder-to-manage-than-lewis-hamilton-and-charles-leclerc/10880601/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -562,9 +462,9 @@
       "publishedAt": "2026-12-05T17:11:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81a3-8e77-cddb7667a8f6",
+      "notionPageId": "42f6c3d3-6a7f-81b6-b663-f4ab3ee720e2",
       "titleZh": "F1 阿布達比大獎賽：諾里斯在最後練習中為麥克拉倫奠定優勢",
-      "summaryZh": "蘭多·諾里斯在阿布達比大獎賽的排位賽前，於最後練習中以超過一秒五的優勢領先喬治·拉塞爾，而馬克斯·維斯塔潘則在第四名時遭遇了轉向不足的困擾。在週五的練習賽中，麥克拉倫和紅牛表現出色，團隊在進入封閉車庫條件前還有一小時的時間來調整他們的設置...",
+      "summaryZh": "蘭多·諾里斯在阿布達比大獎賽的排位賽前，於最後練習中以超過一秒五的優勢領先喬治·拉塞爾，而麥克斯·維斯塔潘則在第四名時面臨轉向不足的困境。在周五的練習賽中，麥克拉倫和紅牛表現出色，車隊在封閉賽道條件下還有一小時的時間來調整他們的賽車設置...繼續閱讀",
       "titleOrig": "F1 Abu Dhabi GP: Norris gives McLaren advantage by topping final practice",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-norris-gives-mclaren-advantage-by-topping-final-practice/10880639/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -572,9 +472,9 @@
       "publishedAt": "2026-12-05T19:39:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8142-bd62-c1ffbdea4228",
-      "titleZh": "F1 阿布達比大獎賽：Hadjar 驚艷首次奪桿位，壓過 Antonelli",
-      "summaryZh": "紅牛的 Isack Hadjar 在 F1 中首次奪得精彩的桿位，在阿布達比大獎賽的賽季總決賽中擊敗了 2026 年世界冠軍 Kimi Antonelli。Hadjar 在排位賽的每個階段都領先，並在最後的 Q3 決戰中以十分之一的優勢抵擋住了 Antonelli 的最後衝刺，成為 Max Verstappen 自 2023 年邁阿密賽事以來首位在紅牛車隊奪得桿位的隊友。",
+      "notionPageId": "42f6c3d3-6a7f-813d-9915-ea5a905ea8ae",
+      "titleZh": "F1 阿布達比大獎賽：Hadjar 以首度桿位震驚 Antonelli",
+      "summaryZh": "Red Bull 的 Isack Hadjar 在 F1 中取得了令人驚豔的首度桿位，擊敗了 2026 年世界冠軍 Kimi Antonelli，於阿布達比大獎賽賽季總決賽中脫穎而出。Hadjar 在排位賽的每個階段都領先，並在最後的 Q3 總決賽中以十分之一的優勢抵擋住了 Antonelli 的最後衝刺，成為 Max Verstappen 自 2023 年邁阿密賽事以來首位取得桿位的 Red Bull 車隊隊友。",
       "titleOrig": "F1 Abu Dhabi GP: Hadjar stuns with maiden pole ahead of Antonelli",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -582,9 +482,9 @@
       "publishedAt": "2026-12-05T23:15:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81e4-b44b-f454a6ed2d8c",
-      "titleZh": "漢密爾頓談哈賈爾的阿布達比GP桿位：紅牛不再在馬可的影響下「摧毀」年輕車手",
-      "summaryZh": "路易斯·漢密爾頓表示，他很高興看到伊薩克·哈賈爾在紅牛車隊取得他的首個F1桿位，但他也不忘對前車手顧問海爾穆特·馬可進行一番諷刺，表示自從「擺脫了那位老先生」以來，車隊有了「積極的變化」。馬可在去年冬天離開了車隊，結束了他長期擔任已故紅牛CEO迪特里希·馬泰希茨顧問的角色。",
+      "notionPageId": "42f6c3d3-6a7f-810c-9ada-dba0d53a0242",
+      "titleZh": "漢密爾頓談哈賈爾在阿布達比GP的桿位：紅牛不再「摧毀」年輕車手",
+      "summaryZh": "路易斯·漢密爾頓表示，他很高興看到伊薩克·哈賈爾與紅牛一起奪得他的首個F1桿位，但他也不忘對前車手顧問赫爾穆特·馬爾科進行一番諷刺，表示自從「他們擺脫了那位老先生」以來，已經出現了「積極的變化」。馬爾科在去年冬天離開了車隊，此前他長期擔任已故紅牛CEO迪特里希·馬特希茨的顧問並負責車隊的...",
       "titleOrig": "Hamilton on Hadjar's Abu Dhabi GP pole: Red Bull no longer 'destroying' young drivers without Marko ",
       "sourceUrl": "https://www.autosport.com/f1/news/hamilton-on-hadjars-abu-dhabi-gp-pole-red-bull-no-longer-destroying-young-drivers-without-marko-/10880765/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -592,9 +492,9 @@
       "publishedAt": "2026-12-06T00:22:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-818d-8c89-ca4a68173a9a",
-      "titleZh": "McLaren 解釋阿布達比 GP 排位賽速度落差",
-      "summaryZh": "McLaren 在阿布達比大獎賽的桿位資格可能受到練習速度的影響，因為該隊發現自己在與 Red Bull 競爭 F1 車隊錦標賽第三名的戰鬥中面臨挑戰。Lando Norris 在週五的第二次練習賽中表現最快，並在 FP3 中再次如此，但 McLaren 在排位賽中未能找到預期的進步...",
+      "notionPageId": "42f6c3d3-6a7f-8128-96e7-df861b07819e",
+      "titleZh": "McLaren 解釋阿布達比 GP 排位賽後的速度變化",
+      "summaryZh": "McLaren 在阿布達比大獎賽的桿位資格可能受到練習速度的影響，該車隊發現自己在與 Red Bull 競爭 F1 車隊錦標賽第三名的戰鬥中面臨挑戰。Lando Norris 在星期五的第二次練習賽中表現最快，並在 FP3 中再次創下佳績，但 McLaren 在排位賽中並未找到預期的進步...",
       "titleOrig": "McLaren explains pace swing after Abu Dhabi GP qualifying deficit",
       "sourceUrl": "https://www.autosport.com/f1/news/mclaren-explains-pace-swing-after-abu-dhabi-gp-qualifying-deficit/10880826/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -602,408 +502,418 @@
       "publishedAt": "2026-12-06T01:59:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-816c-b5ac-e88a6a56ae5c",
-      "titleZh": "Toto Wolff 在對卡迪拉克 F1 銷售評論後做出新承認",
-      "summaryZh": "Toto Wolff 對卡迪拉克 F1 銷售傳聞做出了新的誠實承認，但仍堅持他關切的基礎。",
-      "titleOrig": "Toto Wolff makes new admission after damning Cadillac F1 sale comments",
-      "sourceUrl": "https://www.planetf1.com/news/toto-wolff-cadillac-f1-sale-rumour-harsh",
+      "notionPageId": "42f6c3d3-6a7f-814a-a18e-f9b399cb3f67",
+      "titleZh": "Verstappen 會幫助 Hadjar 拿下首個 F1 勝利嗎？「擊敗 McLaren 是主要目標」",
+      "summaryZh": "自 2023 邁阿密大獎賽以來，除了 Max Verstappen 之外，Red Bull 車隊的另一位車手首次獲得桿位。當時，這位四屆 F1 世界冠軍從第九位起步，但在第 48 圈超越了 Perez 取得領先，最終獲勝。然而，在阿布達比的賽道上穿越賽場並非易事。在 Yas Marina Circuit 的最近 11 屆比賽中...持續閱讀",
+      "titleOrig": "Will Verstappen help Hadjar to his maiden F1 win? 'Beating McLaren is the main target'",
+      "sourceUrl": "https://www.autosport.com/f1/news/will-verstappen-help-hadjar-to-his-maiden-f1-win-beating-mclaren-is-the-main-target/10880878/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T16:19:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b3-b7dd-cc290b88dc11",
+      "titleZh": "布朗對凱迪拉克 F1 車隊擁有者發表尖銳批評：‘TWG 對這項運動並不好’",
+      "summaryZh": "TWG Global 擬出售凱迪拉克 F1 車隊的消息持續在賽道上引起不滿。就在梅賽德斯車隊負責人 Toto Wolff 批評該擁有權‘全是表面，沒有實質’的一週後，他的麥克拉倫同事 Zak Brown 在阿布達比大獎賽上對車隊擁有者發起猛烈攻擊。布朗一直在...",
+      "titleOrig": "Brown voices stinging criticism of Cadillac F1 owner: \"TWG isn't great for the sport\"",
+      "sourceUrl": "https://www.autosport.com/f1/news/brown-voices-stinging-criticism-of-cadillac-f1-owner-twg-isnt-great-for-the-sport/10880887/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T16:58:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81a5-acf8-d76ab118ce32",
+      "titleZh": "梅賽德斯在阿布達比的謎題將如何影響其2027 F1賽季",
+      "summaryZh": "在這個週末的阿布達比，唯一剩下的F1冠軍爭奪戰是為了次要名次，而車手和車隊獎杯的贏家已經開始規劃下一個賽季。但這讓梅賽德斯的表現更加引人注目，因為它在週末早些時候為了測試而犧牲了性能，且其兩位車手都被紅牛的Isack Hadjar搶走了桿位...繼續閱讀",
+      "titleOrig": "How Mercedes' Abu Dhabi puzzle could affect its 2027 F1 season",
+      "sourceUrl": "https://www.autosport.com/f1/news/how-mercedes-abu-dhabi-puzzle-could-affect-its-2027-f1-season/10880906/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T18:13:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-811d-9e71-fa3ab5134c93",
+      "titleZh": "阿布達比大獎賽與 F1 簽訂為期 10 年的合約延長至 2040 年",
+      "summaryZh": "F1 高層與阿布達比大獎賽的推廣方達成了一項為期 10 年的合約延長，將在 2040 年之前於雅斯瑪麗娜賽道舉辦系列賽的賽季總決賽。阿布達比於 2009 年首次加入賽程，成為中東地區的第二場比賽，自 2014 年起每年舉辦賽季總決賽，並在雅斯島進行黃昏賽事。",
+      "titleOrig": "Abu Dhabi GP lands 10-year contract extension with F1 until 2040",
+      "sourceUrl": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T18:17:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8161-a80e-e3f1a8a5a796",
+      "titleZh": "McLaren 詳細說明 Lambiase 在 F1 的未來角色及與 Red Bull 的協議",
+      "summaryZh": "阿布達比大獎賽標誌著一個時代的結束——這是過去幾十年來 F1 最成功的車手與賽車工程師合作之一。Max Verstappen 已經表示他會想念 Lambiase，但他補充說，這段友誼對他來說比他們在賽道上的所有成功更重要，並且這份友誼將會持續下去。當 Lambiase 的轉會消息宣布時，...繼續閱讀",
+      "titleOrig": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
+      "sourceUrl": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T18:53:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8154-a710-d0a4f1e57ab6",
+      "titleZh": "F1 阿布達比大獎賽：Verstappen 在倒數第二圈超越 Piastri 贏得驚心動魄的比賽",
+      "summaryZh": "Max Verstappen 在阿布達比以倒數第二圈的超車擊敗 Oscar Piastri，贏得 2026 年的第五場比賽，同時 McLaren 在車隊錦標賽中擊敗 Red Bull 獲得第三名，這一結果仍需經過賽後調查。Verstappen 在 58 輪比賽的第 57 輪超越 Piastri，不僅贏得本賽季的第五場勝利，也結束了與即將離開的車手的合作...繼續閱讀",
+      "titleOrig": "F1 Abu Dhabi GP: Verstappen overhauls Piastri on penultimate lap to win thriller",
+      "sourceUrl": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-race-report/10880977/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T22:46:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81e0-b85e-d38df6676903",
+      "titleZh": "Norris 調查威脅 McLaren 在 F1 車隊錦標賽的第三名",
+      "summaryZh": "儘管 Max Verstappen 獲得勝利，McLaren 暫時在 F1 車隊錦標賽中保持第三名。這要歸功於 Lando Norris 在最後一圈的超車，他成功重新超越 George Russell，獲得阿布達比大獎賽的第四名。再加上 Oscar Piastri 的第二名，這足以讓 McLaren 以一分領先於 Red Bull，但在此之後...",
+      "titleOrig": "Norris investigation threatens McLaren's third place in F1 constructors' championship",
+      "sourceUrl": "https://www.autosport.com/f1/news/norris-investigation-threatens-mclarens-third-place-in-f1-constructors-championship/10881017/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-06T23:07:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81bf-845a-eaa058b1ac56",
+      "titleZh": "Verstappen 回顧情感豐沛的阿布達比 GP 勝利：‘我以為 GP 在諷刺我！’",
+      "summaryZh": "Max Verstappen 第六次贏得 F1 阿布達比大獎賽，然而今年的勝利對他來說特別重要。這位荷蘭車手在比賽的最後階段重新回到前方，並在倒數第二圈超越 Oscar Piastri 取得勝利。賽後他的情感流露出來，這在 Verstappen 身上是少見的。他已經...",
+      "titleOrig": "Verstappen reflects on emotional Abu Dhabi GP win: \"I thought GP was being sarcastic!\"",
+      "sourceUrl": "https://www.autosport.com/f1/news/max-verstappen-reflects-on-emotional-abu-dhabi-win-i-thought-gp-was-being-sarcastic/10881054/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-07T00:09:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8198-911c-f8dc76daa4ac",
+      "titleZh": "McLaren 因 Norris 罰時失去 F1 車隊錦標賽第三名",
+      "summaryZh": "Lando Norris 在 F1 阿布達比大獎賽後被處以五秒罰時，這使得 McLaren 失去了世界車隊錦標賽的第三名，讓出給了 Red Bull。這位即將退役的世界冠軍在比賽倒數第二圈切過了形成第 6 和第 7 彎的 chicane，並決定不立即讓出位置，當時 George Russell 正在駕駛他的 Mercedes W17 ...繼續閱讀",
+      "titleOrig": "McLaren loses third place in F1 constructors' championship after Norris penalty",
+      "sourceUrl": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-07T01:51:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b6-a6ad-c90d0d24664f",
+      "titleZh": "McLaren 考慮提出檢討請求，因為 Lando Norris 的懲罰令人失望",
+      "summaryZh": "儘管 Max Verstappen 在阿布達比的表現令人印象深刻，McLaren 似乎已經勉強確保了在 F1 車隊錦標賽中獲得第三名。Lando Norris 的第四名，加上 Oscar Piastri 的第三次頒獎台，足以讓 McLaren 以一分領先 Red Bull，但這位即將退役的世界冠軍在比賽後被降級了一個名次。Norris ... 繼續閱讀",
+      "titleOrig": "McLaren considering right of review request after \"disappointing\" Lando Norris penalty",
+      "sourceUrl": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-07T04:36:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8124-836a-f8bca86bd5b1",
+      "titleZh": "「非常艱難」－Oscar Piastri 在阿布達比大獎賽中對 McLaren 做出關鍵承認",
+      "summaryZh": "McLaren 在車隊積分榜上因回合數落後於 Red Bull，Oscar Piastri 預計將在阿布達比排位賽中從第五位出發。",
+      "titleOrig": "‘Incredibly tough’ – Oscar Piastri makes key McLaren admission at Abu Dhabi Grand Prix",
+      "sourceUrl": "https://www.planetf1.com/news/oscar-piastri-abu-dhabi-grand-prix-2026-qualifying-reaction",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T13:26:00.000+08:00"
+      "publishedAt": "2026-12-06T08:02:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8102-82a9-cb33c17f7a66",
-      "titleZh": "法拉利應該罰款車手嗎？漢密爾頓不記得羅斯堡的梅賽德斯聲明",
-      "summaryZh": "「就像我們曾經有的罰款，但我不記得我有過這樣的經歷。我不認為我曾經被罰過。也許他只是被罰了！我不知道，也許兩個人都被罰了。」",
-      "titleOrig": "Should Ferrari fine drivers? Hamilton doesn’t recall Rosberg’s Mercedes claim",
-      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-charles-leclerc-ferrari-feud-nico-rosberg-solution",
+      "notionPageId": "42f6c3d3-6a7f-81f4-a1d4-f89a71d1598a",
+      "titleZh": "F1 積分歷史排名：Hamilton、Verstappen 和 Alonso 的位置如何？",
+      "summaryZh": "目前 22 位 F1 車手在 F1 積分歷史排名中位於何處？",
+      "titleOrig": "F1 points all-time rankings: Where do Hamilton, Verstappen and Alonso feature?",
+      "sourceUrl": "https://www.planetf1.com/news/f1-points-all-time-rankings",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T14:29:00.000+08:00"
+      "publishedAt": "2026-12-06T11:13:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8131-be72-e6fef6033405",
-      "titleZh": "梅賽德斯揭示阿布達比GP規格變更的重要原因",
-      "summaryZh": "梅賽德斯在阿布達比將車輛規格分配給兩位車手。",
-      "titleOrig": "Mercedes reveals significant reason for Abu Dhabi GP spec shift",
-      "sourceUrl": "https://www.planetf1.com/news/mercedes-significant-reason-abu-dhabi-gp-spec-shift",
+      "notionPageId": "42f6c3d3-6a7f-8170-8592-c007ec5290c7",
+      "titleZh": "最佳 F1 車手：哪位 F1 車手擁有最多的比賽勝利？",
+      "summaryZh": "Verstappen、Hamilton 和 Schumacher 都是 F1 最高的大獎賽勝利者，但他們的排名是什麼呢？",
+      "titleOrig": "Best F1 drivers: Which F1 driver has the most race wins?",
+      "sourceUrl": "https://www.planetf1.com/features/highest-f1-race-wins-totals",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T15:22:00.000+08:00"
+      "publishedAt": "2026-12-06T11:14:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81da-a7b8-f119e59ffc3c",
-      "titleZh": "Colton Herta 在意外的 2027 年挫折後做出重大的 Cadillac F1 決定",
-      "summaryZh": "Colton Herta 拒絕了 Cadillac 的預備車手邀請，並在錯失 2027 年 F1 升遷後與車隊分道揚鑣...",
-      "titleOrig": "Colton Herta makes major Cadillac F1 decision after unexpected 2027 setback",
-      "sourceUrl": "https://www.planetf1.com/news/colton-herta-rejects-cadillac-f1-reserve-role-2027",
+      "notionPageId": "42f6c3d3-6a7f-81d4-a833-d3b57499b1b3",
+      "titleZh": "前十名：F1 歷史上勝率最高的車手",
+      "summaryZh": "Hamilton？Schumacher？Fangio？誰是 F1 歷史上勝率最高的車手？",
+      "titleOrig": "Top 10: The drivers with the highest win percentages in F1 history",
+      "sourceUrl": "https://www.planetf1.com/features/top-10-highest-f1-win-percentages",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T16:38:00.000+08:00"
+      "publishedAt": "2026-12-06T11:15:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81c9-9fe7-d06364b078fd",
-      "titleZh": "Pirelli 公布 F1 2027 年重大變革",
-      "summaryZh": "F1 將在 2027 年引入第六種乾地輪胎配方，但這並不是 Pirelli 宣布的唯一變革。",
-      "titleOrig": "Pirelli reveals major change for F1 2027",
-      "sourceUrl": "https://www.planetf1.com/news/pirelli-f1-2027-tyre-compounds-new-c6-intermediate",
+      "notionPageId": "42f6c3d3-6a7f-81b3-9ad6-e99df9d42b20",
+      "titleZh": "F1 2026：車隊隊友之間的最終對決紀錄",
+      "summaryZh": "在F1賽車中，對於車手來說唯一的規則就是簡單明瞭：儘可能多地擊敗你的隊友。",
+      "titleOrig": "F1 2026: The final head-to-head race record between teammates",
+      "sourceUrl": "https://www.planetf1.com/news/f1-2026-race-head-to-head-teammates",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T16:49:00.000+08:00"
+      "publishedAt": "2026-12-06T11:17:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81ac-b8b3-fd3e9094667f",
-      "titleZh": "費爾南多·阿隆索對阿斯頓·馬丁黯淡賽季提出殘酷預測",
-      "summaryZh": "阿隆索並未隱藏他的感受。",
-      "titleOrig": "Fernando Alonso offers brutal prediction to end bleak Aston Martin campaign",
-      "sourceUrl": "https://www.planetf1.com/news/fernando-alonso-brutal-prediction-aston-martin",
+      "notionPageId": "42f6c3d3-6a7f-81ce-a5d4-c928fa3365ed",
+      "titleZh": "為何 GianPiero Lambiase 的 Red Bull 離職迫使 Williams 改變計畫",
+      "summaryZh": "這一變動在賽道的維修區引發了連鎖反應。",
+      "titleOrig": "Why GianPiero Lambiase’s Red Bull exit has forced a change of plan at Williams",
+      "sourceUrl": "https://www.planetf1.com/news/gianpiero-lambiase-tom-hart-alex-albon-race-engineer",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T17:20:00.000+08:00"
+      "publishedAt": "2026-12-06T12:09:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8181-99f0-c4f18217e781",
-      "titleZh": "阿布達比大獎賽直播：FP3 賽事回顧，諾里斯最快",
-      "summaryZh": "來自阿布達比大獎賽 FP3 的即時更新，賽事在雅斯瑪麗娜賽道舉行。",
-      "titleOrig": "Abu Dhabi Grand Prix Live: FP3 as it happened with Norris fastest",
-      "sourceUrl": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-fp3-live-updates",
+      "notionPageId": "42f6c3d3-6a7f-814a-82ba-c63fd344a33d",
+      "titleZh": "為什麼法拉利在阿布達比的排位賽表現比結果所顯示的更好",
+      "summaryZh": "數據顯示了什麼。",
+      "titleOrig": "Why Ferrari’s Abu Dhabi qualifying was better than the result suggests",
+      "sourceUrl": "https://www.planetf1.com/features/ferrari-abu-dhabi-qualifying-data",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-05T18:07:00.000+08:00"
+      "publishedAt": "2026-12-06T13:11:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8106-a765-d99d5a6cd8be",
-      "titleZh": "McLaren 把握優勢，9500 萬美元爭奪戰在阿布達比升溫",
-      "summaryZh": "一場價值 9500 萬美元的競爭即將展開...",
-      "titleOrig": "McLaren seizes the advantage as $95m fight for P3 heats up in Abu Dhabi",
-      "sourceUrl": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-fp3-report",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T19:35:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-812b-82a3-f8bf215c0ba8",
-      "titleZh": "F1 賽果：2026 年阿布達比大獎賽 – 第三次練習 (雅斯馬利納)",
-      "summaryZh": "以下是阿布達比第三次練習的完整賽果。",
-      "titleOrig": "F1 results: Abu Dhabi Grand Prix 2026 – FP3 (Yas Marina)",
-      "sourceUrl": "https://www.planetf1.com/news/f1-results-abu-dhabi-grand-prix-2026-fp3",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T19:37:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81b2-bc7c-c6f9f899a0e6",
-      "titleZh": "Lewis Hamilton 被 Elon Musk 指責為「偽君子」因為「兆富」理論",
-      "summaryZh": "法拉利車手 Lewis Hamilton 被 Elon Musk 指責為「偽君子」。",
-      "titleOrig": "Lewis Hamilton branded ‘hypocrite’ by Elon Musk over ‘trillionaire’ theory",
-      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-hypocrite-elon-musk-charity",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T19:49:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8189-a08a-d272e54ffaa5",
-      "titleZh": "Charles Leclerc 呼籲對法拉利展開新調查，警告 F1 2027",
-      "summaryZh": "Charles Leclerc 表示：'我們無法承受太多這樣的比賽。'",
-      "titleOrig": "Charles Leclerc calls for new Ferrari investigation in F1 2027 warning",
-      "sourceUrl": "https://www.planetf1.com/news/charles-leclerc-ferrari-investigation-qatar-grand-prix-issue",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T21:06:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81b7-b166-dc6821318752",
-      "titleZh": "‘他在開這台車嗎？’ – Lando Norris 回應 McLaren 對 F1 2026 改進的聲明",
-      "summaryZh": "Lando Norris 質疑了 McLaren 總裁 Andrea Stella 的一項聲明。",
-      "titleOrig": "‘Is he driving it?’ – Lando Norris addresses McLaren claim over F1 2026 improvements",
-      "sourceUrl": "https://www.planetf1.com/news/lando-norris-addresses-mclaren-f1-2026-claim",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T21:33:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8196-8239-f08ece0b43ee",
-      "titleZh": "阿布達比GP 直播：排位賽實況",
-      "summaryZh": "F1 2026 阿布達比大獎賽排位賽的即時更新。",
-      "titleOrig": "Abu Dhabi GP LIVE: Qualifying as it happened",
-      "sourceUrl": "https://www.planetf1.com/news/f1-abu-dhabi-gp-live-2026-qualifying-updates",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T21:33:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8168-9866-d629e6f0042c",
-      "titleZh": "F1 成績：2026 年阿布達比大獎賽 – 排位賽 (雅斯瑪麗娜)",
-      "summaryZh": "2026 年阿布達比大獎賽排位賽的 F1 成績完整報導。",
-      "titleOrig": "F1 results: Abu Dhabi Grand Prix 2026 – Qualifying (Yas Marina)",
-      "sourceUrl": "https://www.planetf1.com/news/f1-results-abu-dhabi-grand-prix-2026-qualifying",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T22:18:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81c4-9935-dff5d0f19b4e",
-      "titleZh": "F1 2026：車隊隊友之間的完整排位賽對決紀錄",
-      "summaryZh": "以下是每支車隊在 F1 2026 排位賽中隊友之間對決的詳細情況，至年末時的總結。",
-      "titleOrig": "F1 2026: Complete head-to-head qualifying records between teammates",
-      "sourceUrl": "https://www.planetf1.com/news/f1-2026-head-to-head-qualifying-statistics-teammates",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T23:12:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-818c-9913-fe4204271a58",
-      "titleZh": "Isack Hadjar 在阿布達比驚艷 F1 對手，首次獲得桿位",
-      "summaryZh": "Isack Hadjar 首次獲得桿位！",
-      "titleOrig": "Isack Hadjar stuns F1 rivals with sensational first career pole in Abu Dhabi",
-      "sourceUrl": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-qualifying-report",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T23:14:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8100-be4b-ce076fbfdd3e",
-      "titleZh": "F1 阿布達比排位：2026 年雅斯瑪麗娜的完整起跑順序",
-      "summaryZh": "2026 年 F1 阿布達比大獎賽在雅斯瑪麗娜賽道的完整起跑格局介紹。",
-      "titleOrig": "F1 Abu Dhabi grid: The full 2026 starting order at Yas Marina",
-      "sourceUrl": "https://www.planetf1.com/news/f1-starting-grid-2026-abu-dhabi-grand-prix",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T23:26:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8117-90fd-c22d085a4a98",
-      "titleZh": "FIA 在 Max Verstappen 阿布達比 GP 事件後啟動 Oliver Bearman 調查",
-      "summaryZh": "裁判已經介入調查。",
-      "titleOrig": "FIA launches Oliver Bearman investigation after Max Verstappen Abu Dhabi GP incident",
-      "sourceUrl": "https://www.planetf1.com/news/fia-max-verstappen-abu-dhabi-grand-prix-2026-investigation",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T23:31:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8191-9aea-d097413da4d3",
-      "titleZh": "阿布達比大獎賽：Isack Hadjar 揭示首次桿位後的額外動力",
-      "summaryZh": "Isack Hadjar 在阿布達比排位賽中擁有額外的動力。",
-      "titleOrig": "Abu Dhabi GP: Isack Hadjar reveals added motivation after taking maiden pole",
-      "sourceUrl": "https://www.planetf1.com/news/abu-dhabi-gp-isack-hadjar-red-bull-pole",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-05T23:48:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8184-8d77-ec12c541df80",
-      "titleZh": "FIA 在 Bearman 與 Verstappen 事件引發的阿布達比 GP 調查後做出決定",
-      "summaryZh": "裁判已經做出了決定。",
-      "titleOrig": "FIA reaches decision after Bearman, Verstappen incident sparks Abu Dhabi GP investigation",
-      "sourceUrl": "https://www.planetf1.com/news/fia-haas-max-verstappen-abu-dhabi-grand-prix-2026-verdict",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T00:20:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8165-9cf6-cd70026994b6",
-      "titleZh": "Lewis Hamilton 在全新的 Ferrari 挫折中釋放出最佳的「Mercedes 時代」",
-      "summaryZh": "Lewis Hamilton：‘這感覺就像是我在 Mercedes 時代的某一圈…’",
-      "titleOrig": "Lewis Hamilton unleashes prime ‘Mercedes days’ in fresh Ferrari frustration",
-      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-pole-laps-ferrari-2026-abu-dhabi-grand-prix-qualifying",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T00:33:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8126-bc60-cd4e5626b6e6",
-      "titleZh": "Max Verstappen 解釋 Red Bull 問題，Hadjar 拿下阿布達比桿位",
-      "summaryZh": "Max Verstappen 在阿布達比感到遺憾，因為他被 Isack Hadjar 超越。",
-      "titleOrig": "Max Verstappen explains Red Bull issues after Hadjar takes Abu Dhabi pole",
-      "sourceUrl": "https://www.planetf1.com/news/max-verstappen-red-bull-issues-abu-dhabi-pole",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T00:54:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8182-8737-f926bc336270",
-      "titleZh": "蘭多·諾里斯在艱難的阿布達比排位賽後坦承麥克拉倫的情況",
-      "summaryZh": "蘭多·諾里斯在阿布達比的排位賽後感到沮喪。",
-      "titleOrig": "Lando Norris makes McLaren confession after tough Abu Dhabi qualifying",
-      "sourceUrl": "https://www.planetf1.com/news/lando-norris-abu-dhabi-gp-2026-qualifying-mclaren",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T01:09:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8115-bb67-db62f84de323",
-      "titleZh": "梅賽德斯理論由 Kimi Antonelli 提出，卡塔爾優勢喪失",
-      "summaryZh": "梅賽德斯在卡塔爾表現優異，但挑戰者在阿布達比重返競爭...",
-      "titleOrig": "Mercedes theory presented by Kimi Antonelli as Qatar advantage lost",
-      "sourceUrl": "https://www.planetf1.com/news/mercedes-qatar-pace-tarmac-kimi-antonelli",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T01:29:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81e8-ab51-d7d04a0b4ec1",
-      "titleZh": "Isack Hadjar 的遙測數據受到關注，關鍵的 Red Bull 決策浮出水面",
-      "summaryZh": "大家都預期 Max Verstappen 和 Lando Norris 會爭奪阿布達比的桿位，但 Isack Hadjar 卻交出了驚人的表現。",
-      "titleOrig": "Isack Hadjar telemetry data under microscope as key Red Bull decision emerges",
-      "sourceUrl": "https://www.planetf1.com/f1-data/isack-hadjar-max-verstappen-red-bull-data-f1-2026-abu-dhabi-grand-prix",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T01:52:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-810f-a0fe-e6ad98dc3637",
-      "titleZh": "Helmut Marko 成為 Hamilton 毒舌攻擊的目標，因為 Red Bull「擺脫了老家伙」",
-      "summaryZh": "「你見過多少車手進入 Red Bull，然後精神上被摧毀，最後被吐出來？」",
-      "titleOrig": "Helmut Marko the target of brutal Hamilton dig after Red Bull ‘got rid of the old guy’",
-      "sourceUrl": "https://www.planetf1.com/news/helmut-marko-lewis-hamilton-red-bull-old-guy",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T02:34:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-812a-aac6-f95d1fb6218e",
-      "titleZh": "查爾斯·勒克萊爾在阿布達比GP中確認參賽，法拉利SF-26問題浮現",
-      "summaryZh": "查爾斯·勒克萊爾在阿布達比的排位賽中僅能取得令人失望的第八名。",
-      "titleOrig": "Charles Leclerc locked in as Ferrari SF-26 issue emerges at Abu Dhabi GP",
-      "sourceUrl": "https://www.planetf1.com/news/charles-leclerc-ferrari-abu-dhabi-grand-prix-2026-qualifying-reaction",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T03:27:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-810d-acb6-ebd516bc98fc",
-      "titleZh": "路易斯·漢密爾頓被馬斯克指責為「偽君子」，赫爾穆特·馬爾科成為尖銳攻擊的目標 – 新聞摘要",
-      "summaryZh": "週六的快速 F1 新聞摘要來了，快來看看！",
-      "titleOrig": "Lewis Hamilton branded ‘hypocrite’ by Musk as Helmut Marko the target of brutal dig – roundup",
-      "sourceUrl": "https://www.planetf1.com/news/fia-lewis-hamilton-hypocrite",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T03:49:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8150-94a5-d429407c160d",
-      "titleZh": "Liam Lawson 為阿布達比大獎賽設定明確目標",
-      "summaryZh": "一個可達成的目標？",
-      "titleOrig": "Liam Lawson sets clear target for Abu Dhabi Grand Prix",
-      "sourceUrl": "https://www.planetf1.com/news/liam-lawson-abu-dhabi-grand-prix-2026-qualifying-reaction",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-06T05:02:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81f6-9879-d438188a1275",
-      "titleZh": "Vandoorne 的 F1 之路為何失敗",
-      "summaryZh": "Stoffel Vandoorne 剛剛在八年內首次出現在 F1 賽事週末。這就是他當初的 F1 機會為何未能如願的原因與過程。",
-      "titleOrig": "How F1 went wrong for Vandoorne",
-      "sourceUrl": "https://www.the-race.com/formula-1/how-f1-went-wrong-for-vandoorne/",
-      "sourceName": "The Race",
-      "author": "Edd Straw",
-      "publishedAt": "2026-12-04T20:56:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81d4-b611-fbe8e0dfdafd",
-      "titleZh": "2026 F1 阿布達比 GP 第二次練習賽的所有事件",
-      "summaryZh": "Lando Norris 在 2026 賽季結束的阿布達比 GP 週末中，於第二次練習賽中表現出色，儘管面臨幾次驚險的阻擋近距離接觸。",
-      "titleOrig": "Everything that happened in 2026 F1 Abu Dhabi GP FP2",
-      "sourceUrl": "https://www.the-race.com/formula-1/2026-f1-abu-dhabi-gp-fp2-everything-that-happened/",
-      "sourceName": "The Race",
-      "author": "Josh Suttill",
-      "publishedAt": "2026-12-04T22:08:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-816a-89e4-da88555b2431",
-      "titleZh": "F1 2026 阿布達比 GP 週五練習的贏家與輸家",
-      "summaryZh": "我們從 F1 2026 最後一個週五的阿布達比賽中選出贏家與輸家。",
-      "titleOrig": "Winners and losers from F1 2026 Abu Dhabi GP Friday practice",
-      "sourceUrl": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-friday-practice-winners-losers/",
-      "sourceName": "The Race",
-      "author": "Ben Anderson",
-      "publishedAt": "2026-12-05T00:37:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-811a-8009-f0fd425ed7c9",
-      "titleZh": "梅賽德斯與法拉利為何落後於麥拉倫與紅牛",
-      "summaryZh": "目前看來，麥拉倫與紅牛將在阿布達比大獎賽中爭奪勝利。梅賽德斯與法拉利還有許多工作要做，才能追上他們。",
-      "titleOrig": "What's left Mercedes and Ferrari adrift of McLaren and Red Bull",
-      "sourceUrl": "https://www.the-race.com/formula-1/f1-abu-dhabi-gp-mercedes-ferrari-adrift-mclaren-red-bull-practice/",
-      "sourceName": "The Race",
-      "author": "Jon Noble",
-      "publishedAt": "2026-12-05T02:33:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81ef-8b78-fd61452f360c",
-      "titleZh": "2026 F1 車手在排位賽中的比較",
-      "summaryZh": "2026 年的 F1 賽季將允許每位車手在完整的排位賽狀態下，最多與隊友進行 30 次比較。",
-      "titleOrig": "How F1 2026 team-mates compared in qualifying",
-      "sourceUrl": "https://www.the-race.com/formula-1/how-f1-2026-team-mates-are-comparing-in-qualifying/",
-      "sourceName": "The Race",
-      "author": "The Race Team",
-      "publishedAt": "2026-12-05T16:49:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81c3-a03c-edf1d57e8259",
-      "titleZh": "Pirelli 2027 F1 輪胎系列將推出高磨損輪胎及兩款中性胎",
-      "summaryZh": "Pirelli 將在 2027 年 F1 中推出高磨損輪胎、新的 C6 軟胎配方以及兩款中性胎，這些是主要的變化。",
-      "titleOrig": "Higher-deg tyres and two intermediates in Pirelli's 2027 F1 range",
-      "sourceUrl": "https://www.the-race.com/formula-1/higher-degradation-tyres-two-intermediates-pirelli-f1-2027-range/",
-      "sourceName": "The Race",
-      "author": "Jon Noble",
-      "publishedAt": "2026-12-05T17:42:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-811a-887a-c63df4d94e1b",
-      "titleZh": "Gary Anderson 對 Mercedes 翻轉翼的評價",
-      "summaryZh": "Mercedes 終於擁有了自己的 'Macarena' 旋轉 F1 後翼版本。Gary Anderson 對其設計進行了檢視。",
-      "titleOrig": "Gary Anderson's verdict on Mercedes flip-flop wing",
-      "sourceUrl": "https://www.the-race.com/formula-1/mercedes-revolving-rear-wing-f1-gary-anderson-verdict/",
-      "sourceName": "The Race",
-      "author": "Gary Anderson",
-      "publishedAt": "2026-12-05T18:15:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-811f-8c2d-e41ad93c28de",
-      "titleZh": "F1 2026 阿布達比大獎賽練習賽結果",
-      "summaryZh": "Max Verstappen 和 Lando Norris 在 F1 賽季結束的阿布達比大獎賽的星期五練習賽中表現最快。",
-      "titleOrig": "F1 2026 Abu Dhabi Grand Prix practice results",
-      "sourceUrl": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-practice-results/",
-      "sourceName": "The Race",
-      "author": "The Race Team",
-      "publishedAt": "2026-12-05T19:35:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-8125-b492-e6f0ec7caa73",
-      "titleZh": "2026 年 F1 最後一次練習賽發生了什麼",
-      "summaryZh": "Lando Norris 在 2026 年 F1 賽季的最後一次練習賽中表現出色，讓 McLaren 在阿布達比大獎賽中保持領先。",
-      "titleOrig": "What happened in final F1 practice session of 2026",
-      "sourceUrl": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/",
-      "sourceName": "The Race",
-      "author": "Jack Cozens",
-      "publishedAt": "2026-12-05T19:48:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-815d-a3ea-c90b29131617",
-      "titleZh": "F1 阿布達比大獎賽排位賽結果",
-      "summaryZh": "Isack Hadjar 在阿布達比賽季總決賽中主宰排位賽，取得他在 F1 的首個桿位。",
-      "titleOrig": "F1 Abu Dhabi Grand Prix qualifying results",
-      "sourceUrl": "https://www.the-race.com/formula-1/f1-abu-dhabi-grand-prix-qualifying-results/",
-      "sourceName": "The Race",
-      "author": "Josh Suttill",
-      "publishedAt": "2026-12-05T23:10:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81fb-8e4f-e6662fdac13a",
-      "titleZh": "Hadjar 在阿布達比 GP 排位賽中取得主導的首個 F1 桿位",
-      "summaryZh": "Isack Hadjar 在阿布達比 GP 賽季決賽的排位賽中領先所有三個階段，取得了他在 F1 的首個桿位。",
-      "titleOrig": "Hadjar takes commanding first F1 pole in Abu Dhabi GP qualifying",
-      "sourceUrl": "https://www.the-race.com/formula-1/isack-hadjar-first-f1-pole-position-abu-dhabi-gp/",
-      "sourceName": "The Race",
-      "author": "Samarth Kanal",
-      "publishedAt": "2026-12-05T23:24:00.000+08:00"
-    },
-    {
-      "notionPageId": "42e6c3d3-6a7f-81c4-87a8-de3f2b8105a4",
+      "notionPageId": "42f6c3d3-6a7f-8189-b909-ee37ddb7e081",
       "titleZh": "2026 年阿布達比大獎賽排位賽的勝者與敗者",
+      "summaryZh": "Isack Hadjar 無疑是阿布達比大獎賽排位賽的勝者，但還有誰進入了勝者與敗者的名單呢？",
+      "titleOrig": "Winners and losers from the 2026 Abu Dhabi Grand Prix Qualifying",
+      "sourceUrl": "https://www.planetf1.com/features/winners-and-losers-2026-abu-dhabi-grand-prix-qualifying",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T14:17:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8124-97e1-ddf8eceb1aa3",
+      "titleZh": "Lewis Hamilton 法拉利「計畫」引發 Charles Leclerc 回應",
+      "summaryZh": "Charles Leclerc：‘我不是坐在這裡什麼都不說的。’",
+      "titleOrig": "Lewis Hamilton Ferrari ‘plan’ triggers Charles Leclerc response",
+      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-ferrari-plan-charles-leclerc-response",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T14:51:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8133-b6ab-ca6e483131c4",
+      "titleZh": "Isack Hadjar 對 Red Bull 阿布達比桿位速度感到困惑",
+      "summaryZh": "速度，但它來自何處？",
+      "titleOrig": "Isack Hadjar confused by Red Bull Abu Dhabi pole pace",
+      "sourceUrl": "https://www.planetf1.com/news/isack-hadjar-abu-dhabi-gp-qualifying",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T14:53:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8197-bd62-d7ccb8bb2929",
+      "titleZh": "Max Verstappen 拒絕承諾在阿布達比為 Isack Hadjar 擔任副駕駛",
+      "summaryZh": "「只要我們能在 McLaren 之前完成比賽，那就是主要目標。」",
+      "titleOrig": "Max Verstappen refuses to commit to ‘riding shotgun’ for Isack Hadjar in Abu Dhabi",
+      "sourceUrl": "https://www.planetf1.com/news/max-verstappen-response-helping-isack-hadjar-win-abu-dhabi-gp",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T15:59:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-818c-9198-e58e517a4e88",
+      "titleZh": "McLaren 關閉「假新聞」，GianPiero Lambiase 的質疑主導阿布達比的「聊天」",
+      "summaryZh": "「我聽到了各種有趣的故事，我想你可以將它們歸類為假新聞…」",
+      "titleOrig": "McLaren shuts down ‘fake news’ as GianPiero Lambiase questions dominate Abu Dhabi ‘chat’",
+      "sourceUrl": "https://www.planetf1.com/news/zak-brown-gianpiero-lambiase-mclaren-red-bull-rumours",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T17:01:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8169-88e7-f3f2867896eb",
+      "titleZh": "「你沒有買那輛車」－George Russell 衝動購買梅賽德斯",
+      "summaryZh": "George Russell 衝動購買了一輛極為稀有的梅賽德斯，然後不得不告訴他的未婚妻他所做的事。",
+      "titleOrig": "‘You did not buy that car’ – George Russell makes ‘impulse’ Mercedes purchase",
+      "sourceUrl": "https://www.planetf1.com/news/george-russell-buys-mercedes-purespeed-wife",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T18:01:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81dd-bb5a-fec42647ffac",
+      "titleZh": "F1 賽道合約：每條賽道的合約現況如何？",
+      "summaryZh": "在 F1 中確保長期的未來比以往任何時候都重要，因此我們來看看每條賽道目前合約的剩餘時間...",
+      "titleOrig": "F1 circuit contracts: What is the current contract status of every track?",
+      "sourceUrl": "https://www.planetf1.com/news/f1-circuit-contract-expiry-dates",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T19:30:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8137-a58a-c5111e804700",
+      "titleZh": "阿布達比大獎賽直播：賽事回顧，Verstappen 贏得 F1 最終戰",
+      "summaryZh": "最後的對決...",
+      "titleOrig": "Abu Dhabi GP LIVE: As it happened, Verstappen wins F1 finale",
+      "sourceUrl": "https://www.planetf1.com/news/f1-abu-dhabi-gp-live-2026-grand-prix-updates",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T20:23:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81a5-b7c2-c9016fa46be6",
+      "titleZh": "F1 賽程：下一場比賽何時舉行，地點在哪裡？",
+      "summaryZh": "深入了解 F1 賽程上的下一場比賽。",
+      "titleOrig": "F1 schedule: When is the next race and where is it being held?",
+      "sourceUrl": "https://www.planetf1.com/news/f1-schedule-next-race-calendar",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T20:29:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8192-9de9-f58451200e65",
+      "titleZh": "Max Verstappen 在阿布達比擊敗 Oscar Piastri，Red Bull 狀況不佳",
+      "summaryZh": "Red Bull 在阿布達比獲勝，但 McLaren 獲得車隊錦標賽第三名。",
+      "titleOrig": "Max Verstappen denies Oscar Piastri in Abu Dhabi with ‘falling apart’ Red Bull",
+      "sourceUrl": "https://www.planetf1.com/news/abu-dhabi-grand-prix-2026-race-report",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T22:40:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8113-b8e5-c83ca72958ab",
+      "titleZh": "F1 成績：2026 年阿布達比大獎賽 – 比賽（雅斯瑪利納）",
+      "summaryZh": "2026 年阿布達比大獎賽的 F1 成績完整報導。",
+      "titleOrig": "F1 results: Abu Dhabi Grand Prix 2026 – Race (Yas Marina)",
+      "sourceUrl": "https://www.planetf1.com/news/f1-results-abu-dhabi-grand-prix-2026",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T22:42:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8180-ada4-cd6acf9dda9b",
+      "titleZh": "FIA對Lando Norris展開調查，因George Russell在阿布達比GP事件",
+      "summaryZh": "Lando Norris正受到FIA裁判的調查。這可能帶來高達9500萬美元的影響。",
+      "titleOrig": "FIA launches Lando Norris investigation after George Russell Abu Dhabi GP incident",
+      "sourceUrl": "https://www.planetf1.com/news/fia-investigation-lando-norris-george-russell-f1-2026-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T23:22:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-818c-adf3-e8ac08c16b9d",
+      "titleZh": "阿布達比大獎賽：Max Verstappen 在感性勝利後透露勝利承諾",
+      "summaryZh": "Verstappen 解釋了他賽後的情感",
+      "titleOrig": "Abu Dhabi GP: Max Verstappen reveals victory promise after emotional win",
+      "sourceUrl": "https://www.planetf1.com/news/abu-dhabi-gp-max-verstappen-emotional-win",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-06T23:23:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81cb-be22-f5dd4c606ca5",
+      "titleZh": "FIA 在阿布達比大獎賽事件後啟動調查",
+      "summaryZh": "FIA 裁判正在調查可能的賽前違規行為。",
+      "titleOrig": "FIA launches investigation after Abu Dhabi Grand Prix incident",
+      "sourceUrl": "https://www.planetf1.com/news/fia-investigation-rafael-camara-2026-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T00:09:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b7-a12c-e6e9e5be9cc9",
+      "titleZh": "「可怕」－Max Verstappen 揭露阿布達比退賽的想法",
+      "summaryZh": "一次驚險的逃脫",
+      "titleOrig": "‘Horrendous’ – Max Verstappen reveals Abu Dhabi retirement thoughts",
+      "sourceUrl": "https://www.planetf1.com/news/max-verstappen-abu-dhabi-gp-2026-retirement",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T01:04:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8193-b8dc-e8637951ba49",
+      "titleZh": "Lewis Hamilton 回應阿布達比大獎賽的法拉利車隊指令‘實驗’",
+      "summaryZh": "Lewis Hamilton 對法拉利涉及他和 Charles Leclerc 的‘實驗’發表了看法。",
+      "titleOrig": "Lewis Hamilton responds to Ferrari team orders ‘experiment’ at Abu Dhabi GP",
+      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-ferrari-team-orders-2026-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T01:17:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b7-9f22-e5654704d9cb",
+      "titleZh": "更新 – F1 2026 冠軍積分榜最終排名，因 $95M 的 Norris 罰款",
+      "summaryZh": "在亞斯碼頭舉行的阿布達比大獎賽後，完整呈現 F1 2026 車手及車隊冠軍積分榜的最終排名。",
+      "titleOrig": "UPDATED – Final F1 2026 championship standings after $95m Norris penalty",
+      "sourceUrl": "https://www.planetf1.com/news/f1-championship-standings-2026-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T01:38:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81e6-8b52-ce887378eece",
+      "titleZh": "FIA 確認 Lando Norris 在阿布達比 GP 事件中的處罰",
+      "summaryZh": "Lando Norris 的處罰對 McLaren 來說具有重大影響。",
+      "titleOrig": "FIA confirms Lando Norris punishment after George Russell Abu Dhabi GP incident",
+      "sourceUrl": "https://www.planetf1.com/news/lando-norris-punishment-fia-investigation-2026-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T01:50:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b6-b729-e16f2187c97c",
+      "titleZh": "Oscar Piastri 在爭議的阿布達比策略後對 McLaren 發表聲明",
+      "summaryZh": "這是 McLaren 大膽的策略決策。",
+      "titleOrig": "Oscar Piastri makes McLaren claim after controversial Abu Dhabi strategy",
+      "sourceUrl": "https://www.planetf1.com/news/oscar-piastri-mclaren-abu-dhabi-pit-strategy",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T02:27:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b4-bc1c-ea28ba834b3b",
+      "titleZh": "McLaren 考慮在代價高昂的 Lando Norris 阿布達比 GP 處罰後的下一步",
+      "summaryZh": "McLaren 面臨一個重大的決策...",
+      "titleOrig": "McLaren considers next step after costly Lando Norris Abu Dhabi GP penalty",
+      "sourceUrl": "https://www.planetf1.com/news/mclaren-lando-norris-abu-dhabi-gp-penalty-options",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T02:54:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81d1-8ac3-ce09b96d0ff5",
+      "titleZh": "FIA 解釋 Lando Norris 在阿布達比 GP 事件中的處罰",
+      "summaryZh": "Lando Norris 的處罰對 McLaren 和 Red Bull 產生了重大影響。",
+      "titleOrig": "FIA explains Lando Norris punishment after George Russell Abu Dhabi GP incident",
+      "sourceUrl": "https://www.planetf1.com/news/fia-explains-lando-norris-penalty-george-russell-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T02:59:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81f9-b21f-f5147f3a0b38",
+      "titleZh": "蘭多·諾里斯罰款：麥克拉倫在9500萬美元罰款後的選擇",
+      "summaryZh": "以下是麥克拉倫可用的選擇。",
+      "titleOrig": "Lando Norris penalty: McLaren options revealed after $95m penalty",
+      "sourceUrl": "https://www.planetf1.com/news/lando-norris-abu-dhabi-penalty-mclaren-options",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T04:02:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8191-887a-cbdaef891e54",
+      "titleZh": "紅牛對阿布達比大獎賽中代價高昂的Lando Norris懲罰作出回應",
+      "summaryZh": "紅牛在因Lando Norris的懲罰而以一分之差獲得車隊排名第三後作出了回應。",
+      "titleOrig": "Red Bull responds to costly Lando Norris penalty at Abu Dhabi GP",
+      "sourceUrl": "https://www.planetf1.com/news/red-bull-lando-norris-fia-penalty-2026-abu-dhabi-grand-prix",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T04:04:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b1-b205-ca4f605f3c0e",
+      "titleZh": "FIA 確認 9500 萬美元罰款決定後 Lando Norris 的首次反應",
+      "summaryZh": "Lando Norris 對於在 F1 2026 車隊錦標賽中收到重要罰款做出了回應。",
+      "titleOrig": "First Lando Norris reaction after FIA confirms $95m penalty decision",
+      "sourceUrl": "https://www.planetf1.com/news/lando-norris-responds-fia-abu-dhabi-gp-penalty",
+      "sourceName": "PlanetF1",
+      "author": "",
+      "publishedAt": "2026-12-07T04:38:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-814e-8512-efdcf7859cca",
+      "titleZh": "F1 2026 阿布達比大獎賽排位賽的勝者與敗者",
       "summaryZh": "F1 最新的首次桿位得主不出所料地成為我們選出的阿布達比 GP 排位賽勝者與敗者之一。但還有誰與他一同入選呢？",
       "titleOrig": "Winners and losers from F1 2026 Abu Dhabi Grand Prix qualifying",
       "sourceUrl": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-qualifying-winners-losers/",
@@ -1012,9 +922,9 @@
       "publishedAt": "2026-12-06T00:33:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-8115-ab36-eee65b802140",
+      "notionPageId": "42f6c3d3-6a7f-8153-a890-fc3320b47878",
       "titleZh": "F1 2026 阿布達比大獎賽起跑名單",
-      "summaryZh": "看看每位車手將在2026 F1賽季的最後一輪——阿布達比GP中從何處起跑。",
+      "summaryZh": "看看每位車手將在2026 F1賽季的最後一輪阿布達比大獎賽中從何處起跑。",
       "titleOrig": "F1 2026 Abu Dhabi Grand Prix starting grid",
       "sourceUrl": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-starting-grid/",
       "sourceName": "The Race",
@@ -1022,9 +932,9 @@
       "publishedAt": "2026-12-06T00:52:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81cb-b797-cd8d4d90eac7",
-      "titleZh": "Hadjar 在阿布達比桿位圈的關鍵細節擊敗 Verstappen",
-      "summaryZh": "自 2023 年初以來，Max Verstappen 首次被他的 Red Bull 車隊隊友擊敗，失去桿位 - 那麼 Isack Hadjar 到底是如何做到的呢？",
+      "notionPageId": "42f6c3d3-6a7f-81cb-924a-f93493068de5",
+      "titleZh": "Hadjar 在阿布達比桿位圈的關鍵細節，擊敗了 Verstappen",
+      "summaryZh": "自 2023 年初以來，Max Verstappen 首次被他的 Red Bull 隊友擊敗，無緣桿位——那麼 Isack Hadjar 到底是怎麼做到的呢？",
       "titleOrig": "The key details in Hadjar's Verstappen-beating Abu Dhabi pole lap",
       "sourceUrl": "https://www.the-race.com/formula-1/the-key-details-behind-hadjars-verstappen-beating-abu-dhabi-pole-lap/",
       "sourceName": "The Race",
@@ -1032,14 +942,124 @@
       "publishedAt": "2026-12-06T01:53:00.000+08:00"
     },
     {
-      "notionPageId": "42e6c3d3-6a7f-81c0-9dae-ec94c7b3476b",
+      "notionPageId": "42f6c3d3-6a7f-8176-9137-f09cd95bb535",
       "titleZh": "F1 阿布達比排名變動的三個因素",
-      "summaryZh": "為什麼 McLaren 在阿布達比的強勢星期五後表現下滑？Mercedes 是如何改善的，而 Ferrari 是否有低調的進步？",
+      "summaryZh": "為什麼 McLaren 在阿布達比的強勢星期五後表現下滑？Mercedes 如何改善表現，而 Ferrari 是否有低調的進步？",
       "titleOrig": "Three factors behind F1's Abu Dhabi pecking order shake-up",
       "sourceUrl": "https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/",
       "sourceName": "The Race",
       "author": "Jon Noble",
       "publishedAt": "2026-12-06T03:39:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8104-a4d5-de979eda3664",
+      "titleZh": "「髒錢」- McLaren 參與批評 Cadillac F1 銷售談判",
+      "summaryZh": "McLaren 已經與 Mercedes 一同批評有關 Cadillac F1 車隊大部分股權出售的傳聞。",
+      "titleOrig": "'Dirty money' - McLaren joins Cadillac F1 sale talk criticism",
+      "sourceUrl": "https://www.the-race.com/formula-1/mclaren-joins-mercedes-in-criticising-rumoured-cadillac-f1-sale/",
+      "sourceName": "The Race",
+      "author": "Josh Suttill",
+      "publishedAt": "2026-12-06T16:07:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-815c-b18b-e69d3a39be15",
+      "titleZh": "Dunne 在 Tsolov 的首圈噩夢後奪得 F2 冠軍",
+      "summaryZh": "Alpine Formula 1 青年車手 Alex Dunne 成為 2026 年 Formula 2 冠軍，因為 Red Bull 青年車手 Nikola Tsolov 在阿布達比決賽的首圈退賽。",
+      "titleOrig": "Dunne wins F2 title after Tsolov's first-lap nightmare",
+      "sourceUrl": "https://www.the-race.com/junior/dunne-wins-f2-title-after-tsolovs-first-lap-nightmare/",
+      "sourceName": "The Race",
+      "author": "Josh Suttill",
+      "publishedAt": "2026-12-06T17:40:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81b8-b9a1-f932fbc88758",
+      "titleZh": "F1 2026 阿布達比大獎賽賽果",
+      "summaryZh": "2026 F1 賽季的第 23 屆也是最後一場阿布達比大獎賽的完整賽果",
+      "titleOrig": "F1 2026 Abu Dhabi Grand Prix race result",
+      "sourceUrl": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-grand-prix-race-result/",
+      "sourceName": "The Race",
+      "author": "The Race Team",
+      "publishedAt": "2026-12-06T22:37:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8145-99b1-dc92958313c1",
+      "titleZh": "Verstappen 贏得阿布達比大獎賽，裁判決定 McLaren 與 Red Bull 的爭鬥",
+      "summaryZh": "Red Bull F1 車手 Max Verstappen 在阿布達比大獎賽的賽季總決賽中，以超越在倒數第二圈的方式贏得了一場過山車般的比賽。",
+      "titleOrig": "Verstappen wins Abu Dhabi GP, stewards decide McLaren-Red Bull fight",
+      "sourceUrl": "https://www.the-race.com/formula-1/max-verstappen-wins-f1-abu-dhabi-gp-stewards-deciding-mclaren-vs-red-bull-fight/",
+      "sourceName": "The Race",
+      "author": "Valentin Khorounzhiy",
+      "publishedAt": "2026-12-06T22:56:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81bd-b48d-f0b0eee59e86",
+      "titleZh": "Verstappen 將阿布達比 GP 勝利獻給已故的叔叔",
+      "summaryZh": "這位 Red Bull 車手透露，他曾向家人承諾，會在已故叔叔的記憶中贏得比賽，因為叔叔在本週早些時候突然去世。",
+      "titleOrig": "Verstappen dedicates Abu Dhabi GP victory to his late uncle",
+      "sourceUrl": "https://www.the-race.com/extra/max-verstappen-dedicates-abu-dhabi-gp-f1-win-late-uncle/",
+      "sourceName": "The Race",
+      "author": "Fleur Mealing",
+      "publishedAt": "2026-12-07T00:01:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8147-b873-fda9fb2f2b57",
+      "titleZh": "阿隆索：今年在 Aston Martin 賽車「邊緣不安全」",
+      "summaryZh": "費爾南多·阿隆索表示，他很高興能擺脫搭載本田引擎的 2026 年 Aston Martin F1 賽車，因為他發現與其他車輛競爭「邊緣不安全」。",
+      "titleOrig": "Racing in Aston Martin 'borderline unsafe' this year - Alonso",
+      "sourceUrl": "https://www.the-race.com/formula-1/alonso-says-racing-in-aston-martin-borderline-unsafe-in-2026/",
+      "sourceName": "The Race",
+      "author": "Valentin Khorounzhiy",
+      "publishedAt": "2026-12-07T00:08:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-81e1-a29f-f36947a47c26",
+      "titleZh": "為何 Hadjar 從桿位跌至第八",
+      "summaryZh": "「所有的努力都白費了」- Isack Hadjar 無法掩飾他在阿布達比大獎賽中從 F1 桿位滑落至第八的失落感。",
+      "titleOrig": "Why Hadjar fell from pole to eighth",
+      "sourceUrl": "https://www.the-race.com/formula-1/isack-hadjar-abu-dhabi-gp-f1-slump-explained/",
+      "sourceName": "The Race",
+      "author": "Samarth Kanal",
+      "publishedAt": "2026-12-07T01:29:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8120-b633-c77bd79514f1",
+      "titleZh": "麥克拉倫因諾里斯罰款失去 F1 車隊錦標賽第三名",
+      "summaryZh": "麥克拉倫在阿布達比大獎賽後，因為賽會對蘭多·諾里斯的賽後處罰，失去了 F1 車隊錦標賽的第三名，讓位給了紅牛。",
+      "titleOrig": "McLaren loses third in F1 constructors' battle after Norris penalty",
+      "sourceUrl": "https://www.the-race.com/formula-1/mclaren-loses-third-in-f1-constructors-battle-after-norris-penalty/",
+      "sourceName": "The Race",
+      "author": "Josh Suttill",
+      "publishedAt": "2026-12-07T01:48:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8124-86ac-d15e0611abf9",
+      "titleZh": "F1 2026 阿布達比大獎賽的贏家與輸家",
+      "summaryZh": "從英雄到零的表現到電視轉播，這裡是我們對 F1 賽季結束的阿布達比大獎賽中最大的贏家與輸家的評析。",
+      "titleOrig": "Winners and losers from F1's 2026 Abu Dhabi Grand Prix",
+      "sourceUrl": "https://www.the-race.com/formula-1/winners-losers-f1-2026-abu-dhabi-grand-prix/",
+      "sourceName": "The Race",
+      "author": "Samarth Kanal",
+      "publishedAt": "2026-12-07T03:06:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8137-b462-fb7c10034e75",
+      "titleZh": "McLaren 考慮挑戰昂貴的 Norris 處罰",
+      "summaryZh": "McLaren 將探討請求重新審查這一決定的可能性，該決定使他們在 F1 車隊錦標賽中失去了第三名。",
+      "titleOrig": "McLaren weighing up challenging costly Norris penalty",
+      "sourceUrl": "https://www.the-race.com/formula-1/mclaren-weighs-up-challenging-lando-norris-f1-abu-dhabi-penalty/",
+      "sourceName": "The Race",
+      "author": "Josh Suttill",
+      "publishedAt": "2026-12-07T04:10:00.000+08:00"
+    },
+    {
+      "notionPageId": "42f6c3d3-6a7f-8106-adb3-eec62fe23c52",
+      "titleZh": "我們對 McLaren 1000 萬美元罰款的看法",
+      "summaryZh": "Lando Norris 在阿布達比賽後的罰款可能會使 McLaren 損失約 1000 萬美元的獎金給 Red Bull。這項罰款是否公平？",
+      "titleOrig": "Our verdict on McLaren's $10million-losing penalty",
+      "sourceUrl": "https://www.the-race.com/formula-1/our-verdict-on-mclaren-10-million-losing-penalty/",
+      "sourceName": "The Race",
+      "author": "Scott Mitchell-Malm",
+      "publishedAt": "2026-12-07T04:43:00.000+08:00"
     }
   ]
 }
