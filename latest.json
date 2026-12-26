@@ -1,130 +1,110 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "articles": [
     {
-      "notionPageId": "4416c3d3-6a7f-8136-bbdd-d2ae3881de6d",
-      "titleZh": "凱迪拉克 2026 年的最佳與最差時刻",
-      "summaryZh": "凱迪拉克在 F1 的首個賽季帶來了許多高峰與低谷，還有幾個未來的學習經驗。",
-      "titleOrig": "Cadillac’s best and worst moments from 2026",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/end-of-year-report-cadillacs-best-and-worst-moments-from-2026-and-driver-head-to-heads.3b1czPNnNKFfEt6tWtxZC3",
-      "sourceName": "Formula1.com",
-      "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-81d0-8702-d8576565c3d3",
-      "titleZh": "2026 年的排名變化",
-      "summaryZh": "F1.com 深入數據分析，探討在引人入勝的 2026 賽季中，各車隊的排名如何變化。",
-      "titleOrig": "How the pecking order changed throughout 2026",
-      "sourceUrl": "https://www.formula1.com/en/latest/article/in-numbers-how-the-pecking-order-changed-throughout-2026.4fnxM1Val3mqI2T9sOUMDf",
-      "sourceName": "Formula1.com",
-      "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-81df-8173-ff6f747e3323",
-      "titleZh": "阿斯頓馬丁 2026 年的最佳與最差時刻",
-      "summaryZh": "這支位於銀STONE的車隊在2026賽季面臨挑戰，最終在車隊錦標賽中排名第十。",
+      "notionPageId": "4426c3d3-6a7f-8178-a2c8-eaf20b5b9949",
+      "titleZh": "阿斯頓馬丁在2026年的最佳與最差時刻",
+      "summaryZh": "這支位於銀石的車隊本賽季面臨挑戰，最終在2026年車隊錦標賽中排名第十。",
       "titleOrig": "Aston Martin’s best and worst moments from 2026",
       "sourceUrl": "https://www.formula1.com/en/latest/article/end-of-year-report-aston-martins-best-and-worst-moments-from-2026-and-driver-head-to-heads.0Di7U9yAXgoFIqQ2UjvU6",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81e7-a36c-fcbb0c7f01b6",
-      "titleZh": "我們的撰稿人談談2026年的最佳車手與故事",
-      "summaryZh": "隨著年末的到來，我們請撰稿人分享他們對2026賽季的看法——從哪些名字表現最佳到誰需要在2027年提升表現。",
+      "notionPageId": "4426c3d3-6a7f-81c2-b6b5-e7afc0d0fbba",
+      "titleZh": "我們的撰稿人談談2026年最佳車手與故事",
+      "summaryZh": "隨著年末的來臨，我們請撰稿人分享他們對2026賽季的看法——從哪些名字表現最佳到誰需要在2027年提升表現。",
       "titleOrig": "Our writers on the best drivers and stories from 2026",
       "sourceUrl": "https://www.formula1.com/en/latest/article/our-writers-pick-their-best-drivers-and-favourite-stories-from-2026-and-who-needs-to-improve-in-2027.PFzIkzHKi5GIa7DLVpumZ",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8145-b24b-cee7cbbf94fd",
+      "notionPageId": "4426c3d3-6a7f-81a6-b81c-dc4e0293174b",
       "titleZh": "Alpine 宣布 2027 賽季發佈日期",
-      "summaryZh": "Alpine 已經與 Ferrari 和 Williams 等車隊一起宣布了他們在 2027 賽季之前的發佈日期。",
+      "summaryZh": "Alpine 已經與 Ferrari 和 Williams 等車隊一起宣布了他們在 2027 賽季前的發佈日期。",
       "titleOrig": "Alpine announce 2027 season launch date",
       "sourceUrl": "https://www.formula1.com/en/latest/article/alpine-announce-2027-season-launch-date-as-they-welcome-gucci-as-title-partner.4L2GWWhQCgY6lv0jqrvBZB",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8144-a28c-cb3081c96d27",
-      "titleZh": "2026 年五大最戲劇性的車隊內鬥時刻",
-      "summaryZh": "F1.com 回顧了 2026 賽季中車隊隊友之間發生的一些最緊張刺激的時刻。",
+      "notionPageId": "4426c3d3-6a7f-81a3-bd1c-f869deb489f4",
+      "titleZh": "2026 年五大驚心動魄的車隊內部對決時刻",
+      "summaryZh": "F1.com 回顧了 2026 賽季中車手之間發生的一些最緊張刺激的時刻。",
       "titleOrig": "5 of the most dramatic intra-team battle moments of 2026",
       "sourceUrl": "https://www.formula1.com/en/latest/article/from-mercedes-duel-for-the-lead-to-ferraris-tense-clashes-5-of-the-most-dramatic-intra-team-battle-moments-of-2026.6eFzFb5OaL3udzRlaLlzNA",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81c9-95b4-d5aeddf4d6fc",
+      "notionPageId": "4426c3d3-6a7f-8147-8b22-dd26b0ac5339",
       "titleZh": "桿位在 2026 年是否為投注者帶來利潤？",
-      "summaryZh": "我們來看看那些在起跑線前方發揮出色的車手，以及那些未能利用這個優勢的車手。",
+      "summaryZh": "我們來看看那些在起跑線前方發揮最佳表現的車手，以及那些未能利用這一優勢的車手。",
       "titleOrig": "Did pole position prove profitable for bettors in 2026?",
       "sourceUrl": "https://www.formula1.com/en/latest/article/did-f1-bettors-make-a-profit-on-the-drivers-who-started-on-pole-this-season.3byPLP41CMPtQTDfQGS5ej",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81aa-88e8-c99c32805323",
-      "titleZh": "威廉姆斯在2026年的最佳與最差時刻",
-      "summaryZh": "威廉姆斯在2026年經歷了一個充滿挑戰的賽季，前一年還有著令人期待的第五名完賽。但這只是一次小插曲嗎？",
+      "notionPageId": "4426c3d3-6a7f-811e-9878-fea39432f5e9",
+      "titleZh": "威廉姆斯在2026年的最佳與最糟時刻",
+      "summaryZh": "威廉姆斯在2026年經歷了一個充滿挑戰的賽季，去年還有著令人期待的第五名成績。但這只是一次小插曲嗎？",
       "titleOrig": "Williams’ best and worst moments from 2026",
       "sourceUrl": "https://www.formula1.com/en/latest/article/end-of-year-report-williams-best-and-worst-moments-from-2026-and-driver-head-to-heads.5xfWGZSoNgG52luNcwFZdu",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81c2-9226-fb001929936d",
-      "titleZh": "Jolyon Palmer 在戲劇性的 2026 賽季後頒發獎項",
-      "summaryZh": "前 Renault F1 車手及 F1 TV 專家分析師 Jolyon Palmer 觀賞了 2026 賽季。隨著塵埃落定，Jolyon 選出了他心目中的最佳表現者和表現。",
+      "notionPageId": "4426c3d3-6a7f-81ec-b137-f7397189e548",
+      "titleZh": "喬利昂·帕默在戲劇性的2026賽季後頒發獎項",
+      "summaryZh": "前雷諾 F1 車手及專家 F1 TV 分析師喬利昂·帕默觀賞了2026賽季。隨著賽季的塵埃落定，喬利昂選出了他認為最佳的車手和表現。",
       "titleOrig": "Jolyon Palmer hands out his awards after a dramatic 2026 season",
       "sourceUrl": "https://www.formula1.com/en/latest/article/the-palmers-jolyon-palmer-hands-out-his-awards-after-a-dramatic-2026-season.3AwnQfFr5isXPIt6a05BRr",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8126-bd0e-dc9f0cdebda8",
-      "titleZh": "奧迪 2026 年的最佳與最差時刻",
-      "summaryZh": "奧迪在他們的首個賽季中迅速展開，僅以微弱差距錯失車隊錦標賽第七名，開始為未來的冠軍挑戰奠定基礎。",
+      "notionPageId": "4426c3d3-6a7f-818c-9374-fc91b23cb1d1",
+      "titleZh": "Audi 2026 年的最佳與最糟時刻",
+      "summaryZh": "Audi 在他們的首個賽季中迅速展開，僅以微弱差距錯失車隊錦標賽第七名，開始為未來的冠軍挑戰奠定基礎。",
       "titleOrig": "Audi’s best and worst moments from 2026",
       "sourceUrl": "https://www.formula1.com/en/latest/article/end-of-year-report-audis-best-and-worst-moments-from-2026-and-driver-head-to-heads.4wcdQXgtXld3ht8hgIfJb6",
       "sourceName": "Formula1.com",
       "author": " Formula 1 ",
-      "publishedAt": "2026-12-25T08:00:00.000+08:00"
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8157-bc76-fdcd62ffbb2c",
-      "titleZh": "邁阿密大獎賽如何透過擴展的Hard Rock Beach Club 突顯其身份",
-      "summaryZh": "隨著F1賽季日程擴增至24場，對於推廣者來說，從眾多賽事中脫穎而出已成為一個重要的優先事項。這對於邁阿密大獎賽尤為重要，自2022年成為美國第二場比賽後，隨著拉斯維加斯在隨後的一年大聲登場，競爭愈發激烈。奧斯丁被譽為F1的Coachella，是一個擁有主題公園氛圍的大型音樂節，並新增了...繼續閱讀",
-      "titleOrig": "How the Miami GP leans into its identity with expanded Hard Rock Beach Club",
-      "sourceUrl": "https://www.autosport.com/f1/news/how-miami-gp-leans-into-its-identity-with-expanded-hard-rock-beach-club/10881551/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-12-08T22:15:00.000+08:00"
+      "notionPageId": "4426c3d3-6a7f-81ea-99ef-f40b17b1ebe7",
+      "titleZh": "F1 最佳秘密聖誕老人的 10 大禮物",
+      "summaryZh": "回顧過去幾年一些最佳的 F1 秘密聖誕老人的禮物，包括 Max Verstappen、Charles Leclerc 和 Lando Norris 的難忘贈禮。",
+      "titleOrig": "10 of the best F1 Secret Santa gifts",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/norris-verstappen-alonso-and-more-10-of-the-best-f1-secret-santa-gifts.59rJiMO85ZywEUCQsvMfsf",
+      "sourceName": "Formula1.com",
+      "author": " Formula 1 ",
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-812b-8be4-d5c271b07822",
-      "titleZh": "阿布達比賽季後F1測試：Red Bull最快，Ferrari遭遇引擎問題",
-      "summaryZh": "儘管2026年F1賽季在週日晚上正式結束，但各隊在亞斯碼頭賽道還有一天的賽道活動：Isack Hadjar在週二以1分24.870秒創下最快時間，領先Lando Norris和Frederik Vesti。Ferrari的常規車手遇到了技術問題，不過Dino Beganovic是當天在另一輛SF-26中表現最為出色的車手...持續關注",
-      "titleOrig": "Abu Dhabi post-season F1 test: Red Bull quickest while Ferrari suffers engine issue",
-      "sourceUrl": "https://www.autosport.com/f1/news/abu-dhabi-post-season-f1-test-red-bull-quickest-while-ferrari-suffers-engine-issue/10881568/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "sourceName": "Autosport",
-      "author": "",
-      "publishedAt": "2026-12-08T22:36:00.000+08:00"
+      "notionPageId": "4426c3d3-6a7f-8110-9ded-c7245eb9cc32",
+      "titleZh": "Haas 在 2026 年的最佳與最差時刻",
+      "summaryZh": "2026 年對 Haas 來說是一個起伏不定的賽季。",
+      "titleOrig": "Haas’ best and worst moments from 2026 ",
+      "sourceUrl": "https://www.formula1.com/en/latest/article/end-of-year-report-haas-best-and-worst-moments-from-2026-and-driver-head-to-heads.4hszpYZAH0ulQJtu9GrCgU",
+      "sourceName": "Formula1.com",
+      "author": " Formula 1 ",
+      "publishedAt": "2026-12-26T08:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8119-ab2a-eb4d15b9a98b",
+      "notionPageId": "4426c3d3-6a7f-81de-a317-e09a49ba2718",
       "titleZh": "McLaren 發起申請推翻 F1 阿布達比大獎賽結果",
-      "summaryZh": "McLaren 正式要求對裁判的決定進行審查，該決定對 Lando Norris 處以五秒的時間罰款，這使得車隊在 F1 車隊錦標賽中失去了第三名。車隊在週日晚上已表示考慮挑戰該決定，並現在確認了其申請。一份聲明中寫道：'McLaren Racing ...繼續閱讀",
+      "summaryZh": "McLaren 正式要求對裁判的決定進行審查，該決定對 Lando Norris 在阿布達比大獎賽中處以五秒的時間罰款，這使得車隊失去了在 F1 車隊錦標賽中獲得第三名的機會。車隊在週日晚上已表示考慮挑戰該決定，並現在確認了其申請。聲明中寫道：'McLaren Racing ...繼續閱讀",
       "titleOrig": "McLaren launches bid to overturn F1 Abu Dhabi GP result",
       "sourceUrl": "https://www.autosport.com/f1/news/mclaren-launches-bid-to-overturn-abu-dhabi-gp-result-and-reclaim-third-in-f1-standings/10881654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -132,9 +112,9 @@
       "publishedAt": "2026-12-09T04:18:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-814b-b8fb-c877b26bf48c",
-      "titleZh": "漢密爾頓：阿布達比大獎賽顯示了勒克萊爾和我能夠乾淨競爭",
-      "summaryZh": "路易斯·漢密爾頓認為，阿布達比大獎賽清楚顯示了他能夠與他的法拉利F1隊友查爾斯·勒克萊爾公平競爭，此前在2026年發生了幾次衝突。這位七屆世界冠軍在雅斯瑪麗娜賽道以第六名完賽，並且比勒克萊爾高出一位，兩人在比賽的第47圈到第57圈結束期間成功遵守了車隊指令。比賽開始時，勒克萊爾...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8123-b67e-fa4d0ebd3fc2",
+      "titleZh": "漢密爾頓：阿布達比大獎賽顯示了我和勒克萊爾能夠乾淨競爭",
+      "summaryZh": "路易斯·漢密爾頓認為，阿布達比大獎賽清楚地顯示了他能夠與他的法拉利F1隊友查爾斯·勒克萊爾公平競爭，此前在2026年發生了幾次碰撞。這位七屆世界冠軍在雅斯瑪麗娜賽道以第六名完賽，並且比勒克萊爾高出一位，兩人在比賽第47圈至57圈的比賽結束前成功遵守了車隊指令。比賽從勒克萊爾開始...",
       "titleOrig": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
       "sourceUrl": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -142,9 +122,9 @@
       "publishedAt": "2026-12-09T18:06:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8112-a9a9-fea076175141",
+      "notionPageId": "4426c3d3-6a7f-8174-9920-deb20c696525",
       "titleZh": "FIA 確定 McLaren 對 Norris 阿布達比 GP 處罰的審查日期",
-      "summaryZh": "FIA 已確認收到 McLaren 針對 Lando Norris 在阿布達比大獎賽中五秒處罰的審查請求，並將於 12 月 11 日（星期五）舉行聽證會。Norris 在 Yas Marina 賽道上以第四名完賽，但因為在與 Mercedes 車手 George Russell 的交鋒中切出賽道而被處以五秒的罰款。因此，Russell 在最終結果中超越了他。",
+      "summaryZh": "FIA 已確認收到 McLaren 針對 Lando Norris 在阿布達比大獎賽中五秒處罰的審查請求，並將於 12 月 11 日（星期五）舉行聽證會。Norris 在 Yas Marina 賽道上完成比賽時名列第四，但因為在與 Mercedes 車手 George Russell 的較量中切出賽道而被處以五秒處罰。結果，Russell 在最終名次中超越了他。",
       "titleOrig": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
       "sourceUrl": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -152,9 +132,9 @@
       "publishedAt": "2026-12-10T01:25:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8184-a440-ffc8b96e618a",
-      "titleZh": "法拉利在 F1 2027 年必須改進的地方「相當明顯」 - Vasseur",
-      "summaryZh": "Fred Vasseur 表示，法拉利在 2027 年 F1 賽季需要改進的弱點「相當明顯」，因為這次轉變比 2026 年容易得多。今年 F1 引入了最新的規則改革，對底盤和動力單元進行了重大變更，這意味著各隊在開發 2026 年的賽車時相當盲目。但 2027 年的過程則是...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8180-a48a-f390b6b0aef6",
+      "titleZh": "法拉利在 F1 2027 年必須改善的地方「相當明顯」 - Vasseur",
+      "summaryZh": "Fred Vasseur 表示，法拉利在 2027 年 F1 賽季需要改善的弱點「相當明顯」，因為這次過渡比 2026 年容易得多。今年 F1 引入了最新的規則改革，對底盤和動力單元進行了重大變更，這意味著車隊在開發 2026 年的賽車時相當盲目。但 2027 年的過程則是...",
       "titleOrig": "\"Quite obvious\" where Ferrari must improve for F1 2027 - Vasseur",
       "sourceUrl": "https://www.autosport.com/f1/news/quite-obvious-where-ferrari-must-improve-for-f1-2027-vasseur/10881931/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -162,9 +142,9 @@
       "publishedAt": "2026-12-10T17:13:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-819b-b759-f22803a73c47",
-      "titleZh": "FIA 世界汽車運動理事會批准 F1 於 2030 年回歸 V8 引擎",
-      "summaryZh": "隨著 FIA 的世界汽車運動理事會批准了一系列本月早些時候各方利益相關者達成的提案，V8 引擎重返 F1 的最後理論障礙已被清除。雖然今年引入的賽制原本預定將持續到 2030 年底現行的 Concorde 協議到期，但對於這一賽制的普遍不滿...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-817d-abdc-d412d1a65029",
+      "titleZh": "FIA WMSC 批准 F1 於 2030 年回歸 V8 引擎",
+      "summaryZh": "隨著 FIA 世界汽車運動委員會批准了一系列本月早些時候利益相關者達成的提案，V8 引擎重返 F1 的最後理論障礙已被清除。儘管今年引入的賽制原本預計將持續到 2030 年底現行 Concorde 協議到期，但對於...的廣泛不滿情緒使得這一變化成為可能。",
       "titleOrig": "FIA WMSC approves F1's return to V8s in 2030",
       "sourceUrl": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -172,9 +152,9 @@
       "publishedAt": "2026-12-10T20:09:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8186-b059-ffbf3decb2c2",
+      "notionPageId": "4426c3d3-6a7f-8119-83e2-e427f4258c90",
       "titleZh": "佩雷茲將於2029年結束F1生涯：‘這是我的最後一章’",
-      "summaryZh": "與許多車手試圖在第四個十年繼續參賽的趨勢相反，Cadillac 車手 Sergio Perez 不會尋求在目前合約結束後繼續留在F1。在今年的墨西哥大獎賽前，佩雷茲宣布延長合約，將持續到2029賽季結束。但之後他將非常確定地‘三年夠了’，正如佩雷茲在與選定媒體的圓桌訪談中透露的那樣。",
+      "summaryZh": "與許多車手試圖在第四個十年繼續留在賽場的趨勢相反，Cadillac 車手 Sergio Perez 不會尋求在目前合約結束後繼續參加F1。在今年的墨西哥大獎賽前，佩雷茲宣布延長合約，將持續到2029賽季結束。但之後他將非常確定地選擇‘三年夠了’，正如佩雷茲在與選定媒體的圓桌訪談中透露的那樣。",
       "titleOrig": "Perez to end F1 career in 2029: \"This is my last chapter\"",
       "sourceUrl": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -182,9 +162,9 @@
       "publishedAt": "2026-12-10T21:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81cb-99c1-f777bd2a2c8a",
-      "titleZh": "阿斯頓馬丁確認 Wheatley 擔任新 F1 車隊負責人",
-      "summaryZh": "這在 F1 競技場中已經醞釀了很長一段時間，但在週四正式確認：Jonathan Wheatley 是阿斯頓馬丁的新車隊負責人。Autosport 在三月時透露，Adrian Newey 將卸任阿斯頓的車隊負責人一職，以專注於技術事務，而 Wheatley 將接替他。Wheatley 的奧迪離職在接下來的...持續關注。",
+      "notionPageId": "4426c3d3-6a7f-81cf-aa27-e2c6f3b11c93",
+      "titleZh": "阿斯頓馬丁確認Wheatley為新F1車隊負責人",
+      "summaryZh": "這在F1賽車圈內已經醞釀了很長一段時間，但在星期四正式確認：Jonathan Wheatley成為阿斯頓馬丁的新車隊負責人。Autosport在三月份報導，Adrian Newey將卸任阿斯頓的車隊負責人職位，以專注於技術事務，Wheatley將接替他的職位。Wheatley的Audi離職在接下來的...繼續閱讀",
       "titleOrig": "Aston Martin confirms Wheatley as new F1 team principal",
       "sourceUrl": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -192,9 +172,9 @@
       "publishedAt": "2026-12-11T00:31:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81e6-83de-c0dff731e8da",
-      "titleZh": "McLaren 全力以赴留在 Mercedes 以應對 F1 客戶限制",
-      "summaryZh": "McLaren F1 執行長 Zak Brown 表示對於他的車隊在 2030 年仍將使用 Mercedes 引擎充滿信心，因為德國品牌將至少削減一支客戶車隊。週四，FIA 世界汽車運動委員會在上海批准了 2030 年動力單元規範的框架，確認將提前一年回歸 V8 引擎。F1 將實施 2.1 升渦輪增壓引擎...",
+      "notionPageId": "4426c3d3-6a7f-8162-87e5-f4e3fac95b98",
+      "titleZh": "McLaren 全力以赴留在 Mercedes 以應對 F1 客戶隊伍限制",
+      "summaryZh": "McLaren F1 首席執行官 Zak Brown 表示對於他的團隊在 2030 年仍將使用 Mercedes 引擎充滿信心，因為這家德國品牌將至少削減一支客戶隊伍。週四，FIA 的世界汽車運動委員會在上海批准了 2030 年動力單元規範的框架，確認提前一年回歸 V8 引擎。F1 將實施 2.1 升渦輪增壓引擎...",
       "titleOrig": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
       "sourceUrl": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -202,9 +182,9 @@
       "publishedAt": "2026-12-11T17:31:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8166-ad0c-deca4452abd7",
-      "titleZh": "紅牛保持 F1 排名第三，麥克拉倫的審查權利被拒絕",
-      "summaryZh": "麥克拉倫失去了推翻蘭多·諾里斯在阿布達比大獎賽中五秒罰款的機會，因此紅牛在 2026 年 F1 車隊錦標賽中保持第三名。諾里斯上週日在雅斯瑪麗娜賽道以第四名完賽，但因為在防守喬治·拉塞爾時切過 6-7 虎口而受到處罰。因此，梅賽德斯車手因此上升到...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8155-b8c6-ce1aeeb5da76",
+      "titleZh": "紅牛保住F1積分榜第三名 麥克拉倫的申訴被駁回",
+      "summaryZh": "麥克拉倫未能推翻蘭多·諾里斯在阿布達比大獎賽的五秒罰時，因此紅牛在2026年F1車隊錦標賽中保住了第三名。諾里斯上週日在雅斯瑪麗娜賽道以第四名完賽，但因為在防守喬治·拉塞爾時切過第6-7彎而受到懲罰。因此，梅賽德斯車手順利上升到...繼續閱讀",
       "titleOrig": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
       "sourceUrl": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -212,9 +192,9 @@
       "publishedAt": "2026-12-12T17:03:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81cd-8e7c-c9b298e7a17f",
+      "notionPageId": "4426c3d3-6a7f-8162-b7d3-dda9303dcd3d",
       "titleZh": "McLaren 質疑對於駁回檢討權的回應一致性",
-      "summaryZh": "McLaren 已確認 FIA 駁回其對 Lando Norris 在阿布達比大獎賽中五秒罰時的檢討權，但對於裁判的一致性提出了兩個持續的疑問。上週五，FIA 裁判處理了 McLaren 對這位英國車手罰則的檢討請求，這使他失去了第四名，讓 George Russell 超越，並使 McLaren 失去足夠的積分而滑落至...",
+      "summaryZh": "McLaren 已確認 FIA 駁回其對 Lando Norris 在阿布達比大獎賽五秒罰款的檢討權，但對於裁判的一致性提出了兩個持續存在的問題。上週五，FIA 裁判處理了 McLaren 對這位英國車手罰款的檢討請求，這使他失去了第四名，讓 George Russell 超越，並使 McLaren 失去了足夠的積分，滑落至...繼續閱讀",
       "titleOrig": "McLaren questions consistency in response to rejected right of review",
       "sourceUrl": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -222,9 +202,9 @@
       "publishedAt": "2026-12-12T19:40:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-812c-ab74-ff4cdbe708ce",
+      "notionPageId": "4426c3d3-6a7f-816c-b762-d37f69b86af6",
       "titleZh": "漢密爾頓暫時排除跟隨阿隆索和維斯塔潘參加非F1賽事的可能性",
-      "summaryZh": "目前的F1賽季特別漫長，許多車手認為實在太長了，但這並未阻止他們探索賽車運動的其他領域。費爾南多·阿隆索將於一月參加他職業生涯中的第二次達卡拉力賽，而馬克斯·維斯塔潘則將參加在戴通納舉行的羅萊克斯24小時賽，這將是繼紐柏林24小時賽之後的另一項挑戰。",
+      "summaryZh": "目前的F1賽季特別漫長，許多車手認為實在太長了，但這並不妨礙他們在賽車界的巔峰之外尋求挑戰。費爾南多·阿隆索將在一月中參加他職業生涯中的第二次達卡拉力賽，而馬克斯·維斯塔潘則將參加在代托納舉行的勞力士24小時賽，這將是他在紐博格林24小時賽之後的又一次挑戰。",
       "titleOrig": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
       "sourceUrl": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -232,9 +212,9 @@
       "publishedAt": "2026-12-12T22:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81fc-b430-de6cceb986ec",
-      "titleZh": "哈斯 F1 車隊早期賽季首秀採用顛倒式後翼原型",
-      "summaryZh": "Oliver Bearman 在阿布達比以第十名完賽，為哈斯的 2026 年 F1 賽季畫下了正面的句點，並成功抵擋了 Audi，獲得車隊錦標賽第七名。然而，較少人注意到的是，Bearman 是使用一個原本不打算參賽的顛倒式後翼原型完成比賽的。這是一個有趣的細節，因為這個翼...",
+      "notionPageId": "4426c3d3-6a7f-8158-bca0-c08646a7a135",
+      "titleZh": "哈斯 F1 車隊早期賽季首秀搭載顛倒後翼原型",
+      "summaryZh": "Oliver Bearman 在阿布達比以第十名完賽，為哈斯的 2026 年 F1 賽季畫下正面的句點，並成功守住第七名的車隊排名，擊退 Audi 的挑戰。然而，較少人注意到的是，Bearman 使用的是車隊新款顛倒後翼的原型，這款翼本來並不打算參賽。這是一個有趣的細節，因為這個翼...",
       "titleOrig": "Early race debut made for upside-down rear wing prototype on Haas F1 car",
       "sourceUrl": "https://www.autosport.com/f1/news/early-race-debut-for-haas-f1-upside-down-rear-wing/10882488/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -242,9 +222,9 @@
       "publishedAt": "2026-12-13T01:04:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8163-b402-ffc2de70b7f8",
-      "titleZh": "F1 V8 框架的真正意義 – 以及未公開的關鍵因素",
-      "summaryZh": "在上海舉行的 FIA 頒獎典禮之前，V8 引擎重返 F1 的計畫已由 FIA 世界汽車運動委員會正式通過。這一框架之前已獲得 F1 委員會及動力單元製造商的一致批准。該框架確立了從 2030 年起的基本技術原則，這一點已廣為人知 – 一 ... 繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-81df-9467-e3c0b2b6faa1",
+      "titleZh": "F1 V8 框架的真正意義 – 以及未公開宣布的關鍵因素",
+      "summaryZh": "在上海的 FIA 頒獎典禮之前，V8 引擎重返 F1 的計畫已由 FIA 世界汽車運動委員會正式批准。該框架之前已獲得 F1 委員會和動力單元製造商的一致通過。該框架建立了從 2030 年起的基本技術原則這一事實已廣為人知 – ...繼續閱讀",
       "titleOrig": "What F1's V8 framework really means – and the key factor that wasn't publicly announced",
       "sourceUrl": "https://www.autosport.com/f1/news/what-f1s-v8-framework-really-means-and-the-key-factor-that-wasnt-publicly-announced/10882553/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -252,9 +232,9 @@
       "publishedAt": "2026-12-13T17:15:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81ea-9876-ccc1a3cfdafc",
+      "notionPageId": "4426c3d3-6a7f-8116-8ef1-ee82438dac07",
       "titleZh": "F1 世界冠軍獎盃背後的故事",
-      "summaryZh": "贏得一個 Formula 1 世界冠軍的榮耀不僅確保了在歷史上的一席之地，獲得世界冠軍獎盃更意味著將這段歷史握在手中。這不僅是 F1 中最終成就的象徵，更是世代冠軍之間的連結。獎盃表面刻有那些塑造了冠軍歷史的車手名字，創造了過去、現在與未來之間的聯繫。",
+      "summaryZh": "贏得一個 Formula 1 世界冠軍不僅確保了在歷史上的一席之地，獲得世界冠軍獎盃則意味著將這段歷史握在手中。這不僅是 F1 中最終成就的象徵，更是世代冠軍之間的聯繫。獎盃表面刻有那些塑造冠軍賽的車手名字，創造了過去、現在與未來的連結。",
       "titleOrig": "The story behind F1's world championship trophy",
       "sourceUrl": "https://www.autosport.com/f1/news/the-story-behind-f1s-world-championship-trophy/10882573/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -262,9 +242,9 @@
       "publishedAt": "2026-12-14T00:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8159-a213-caa5bc186adc",
-      "titleZh": "Aston Martin 終止具爭議的 Ondas F1 贊助協議",
-      "summaryZh": "Aston Martin F1 車隊已終止與美國軍事承包商 Ondas 的具爭議性合作，原因是該公司向以色列供應軍事無人機引發的反彈。Aston Martin 在 11 月 18 日悄然宣布與 Ondas 的協議，這家位於佛羅里達的公司曾出現在 Fernando Alonso 和 Lance Stroll 在拉斯維加斯、卡塔爾和阿布達比駕駛的 AMR26 車頭上。",
+      "notionPageId": "4426c3d3-6a7f-8113-80b1-c4b2b4a11ca5",
+      "titleZh": "阿斯頓馬丁終止具爭議的Ondas F1贊助協議",
+      "summaryZh": "阿斯頓馬丁F1車隊已終止與美國軍事承包商Ondas的具爭議性合作，原因是該公司向以色列供應軍事無人機引發的反彈。阿斯頓馬丁於11月18日悄然宣布與Ondas的協議，這家位於佛羅里達的公司曾在拉斯維加斯、卡塔爾和阿布達比的AMR26賽車鼻翼上出現，由Fernando Alonso和Lance Stroll駕駛。",
       "titleOrig": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
       "sourceUrl": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -272,9 +252,9 @@
       "publishedAt": "2026-12-14T03:33:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81b7-8aef-ffe6aea9cd18",
-      "titleZh": "Antonelli 突破紀錄的 F1 賽季數據",
-      "summaryZh": "最年輕的桿位得主 之前紀錄：Sebastian Vettel – 21歲、2個月、11天 – 2008年義大利大獎賽 新紀錄：Kimi Antonelli – 19歲、6個月、18天 – 2026年中國大獎賽 Kimi Antonelli 在他首個 F1 冠軍的旅程中打破了多項與年齡有關的紀錄，首先是他在中國大獎賽的桿位。這位義大利車手以 0.222 秒的優勢超越隊友 George Russell 獲得上海的桿位 ... 繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-816a-b6c0-f6f2e413c8fe",
+      "titleZh": "Antonelli 破紀錄的 F1 賽季數據",
+      "summaryZh": "最年輕的桿位得主 先前紀錄：Sebastian Vettel – 21歲，2個月，11天 – 2008年義大利大獎賽 新紀錄：Kimi Antonelli – 19歲，6個月，18天 – 2026年中國大獎賽 Kimi Antonelli 在他首個 F1 冠軍的旅程中打破了多項與年齡相關的紀錄，首先是他在中國大獎賽的桿位。這位義大利車手以 0.222 秒的優勢超越隊友 George Russell 獲得上海的桿位...繼續閱讀",
       "titleOrig": "Antonelli’s record-breaking F1 campaign in numbers",
       "sourceUrl": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -282,9 +262,9 @@
       "publishedAt": "2026-12-14T16:11:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-813c-af0f-c7cd7a38b129",
-      "titleZh": "Vasseur 辭去 Ferrari F1 車隊負責人職位",
-      "summaryZh": "Fred Vasseur 已立即辭去 Ferrari 車隊負責人職位，結束他在這支 F1 車隊四年的任期。Ferrari 於週一早上宣布接受 Vasseur 的辭呈，並將尋找這位法國人的接替者。CEO Benedetto Vigna 將暫時接任其職務，並在評估候選人以備 2027 賽季。Vasseur 加入 ...持續閱讀",
+      "notionPageId": "4426c3d3-6a7f-812b-acd4-f0ef2aabacfa",
+      "titleZh": "Vasseur 辭去 Ferrari F1 車隊負責人職務",
+      "summaryZh": "Fred Vasseur 在擔任 Ferrari 車隊負責人四年後，立即辭職。Ferrari 於週一上午宣布已接受 Vasseur 的辭呈，並將尋找這位法國人的接替者。CEO Benedetto Vigna 將暫時接任其職務，並在評估候選人以迎接 2027 賽季。Vasseur 加入 ...繼續閱讀",
       "titleOrig": "Vasseur resigns as Ferrari F1 team principal",
       "sourceUrl": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -292,9 +272,9 @@
       "publishedAt": "2026-12-14T17:26:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81ca-9cab-e91a59e7b3d4",
-      "titleZh": "當沃夫相信安東內利會成為 F1 世界冠軍：'2018'",
-      "summaryZh": "回到2018年，基米·安東內利是一名11歲的卡丁車手，但梅賽德斯車隊總監托托·沃夫表示，他已經相信這位意大利小將能夠成為 F1 世界冠軍。在與德國品牌簽約後——這在一年後正式公布——安東內利在每個級別的成功證明了他值得這份支持。他贏得了 WSK 歐洲系列賽和...",
+      "notionPageId": "4426c3d3-6a7f-8151-864f-ed3eadc43029",
+      "titleZh": "沃夫相信安東內利會成為 F1 世界冠軍的時刻：'2018'",
+      "summaryZh": "回到 2018 年，基米·安東內利是一名 11 歲的卡丁車手，但梅賽德斯車隊總監托托·沃夫表示，他已經相信這位意大利年輕人能夠成為 F1 世界冠軍。在與德國品牌簽約後——這一消息在一年後正式公布——安東內利在各個層級的成功證明了他值得這份支持。他贏得了 WSK 歐洲系列賽以及...",
       "titleOrig": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
       "sourceUrl": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -302,9 +282,9 @@
       "publishedAt": "2026-12-15T20:01:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8150-9270-f552adcec4ca",
+      "notionPageId": "4426c3d3-6a7f-816e-bbe0-fbc6a45cd4f4",
       "titleZh": "沃爾夫：安東內利成為 F1 冠軍應有助於拉塞爾在 2027 年的心態",
-      "summaryZh": "梅賽德斯車隊負責人托托·沃爾夫全力支持喬治·拉塞爾克服艱辛的 2026 年 F1 賽季，並聲稱現在 Kimi Antonelli 成為冠軍後，這將變得「容易得多」。這位 20 歲的車手在 2026 年的主導表現中成為 F1 有史以來最年輕的世界冠軍，並在比賽還剩四輪時奪冠，而排名第三的拉塞爾則落後 148 分。梅賽德斯掌握了規則...繼續閱讀",
+      "summaryZh": "梅賽德斯車隊老闆托托·沃爾夫全力支持喬治·拉塞爾克服艱難的 2026 年 F1 賽季，並表示現在 Kimi Antonelli 成為冠軍，這將“容易得多”。這位 20 歲的車手在 2026 年的主導表現下成為 F1 有史以來最年輕的世界冠軍，在比賽還剩四輪時就奪冠，而排名第三的拉塞爾則落後 148 分。梅賽德斯掌握了規則...",
       "titleOrig": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
       "sourceUrl": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -312,9 +292,9 @@
       "publishedAt": "2026-12-15T22:13:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81cf-a225-d39a56bde46c",
-      "titleZh": "Williams 將在成立 50 週年之際揭曉 F1 2027 車身設計",
-      "summaryZh": "Williams 將於 2 月 8 日在倫敦的賽季啟動活動中揭曉其 2027 年的 F1 車身設計，這一天正好是 Williams Grand Prix Engineering 正式成立 50 週年。隨後，車隊將於 2 月 11 日至 28 日在滑鐵盧舉辦為期兩週的「沉浸式粉絲體驗」，展示車隊歷史上的幾輛展示車，包括一輛帶有 2027 車身設計的展示車。",
+      "notionPageId": "4426c3d3-6a7f-8122-a862-f259814242ad",
+      "titleZh": "Williams 將於成立 50 週年當天揭曉 F1 2027 車身設計",
+      "summaryZh": "Williams 將於 2 月 8 日在倫敦的賽季啟動活動中揭曉其 2027 年的 F1 車身設計，這一天正好是 Williams Grand Prix Engineering 正式成立 50 週年。隨後，車隊將於 2 月 11 日至 28 日在滑鐵盧舉辦為期兩週的「沉浸式粉絲體驗」，展出數輛車隊歷史上的展示車，包括一輛帶有 2027 車身設計的展示車。",
       "titleOrig": "Williams to unveil F1 2027 livery on date of 50th anniversary",
       "sourceUrl": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -322,9 +302,9 @@
       "publishedAt": "2026-12-15T23:36:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-812f-b676-f168e84abc1c",
+      "notionPageId": "4426c3d3-6a7f-8194-9143-ef4fbfe60dd4",
       "titleZh": "Lambiase 將於 2027 F1 賽季七月正式加入 McLaren",
-      "summaryZh": "Gianpiero Lambiase 將於 2027 年 7 月 1 日開始擔任 McLaren F1 車隊的首席賽車官，屆時他在 Red Bull 的休假將結束。Lambiase 在 2026 年阿布達比賽季末賽事中結束了他與 Red Bull 的最後一場比賽，並與 Max Verstappen 一同獲得勝利，自 2016 年荷蘭車手加入車隊以來，Lambiase 一直是他的工程師。",
+      "summaryZh": "Gianpiero Lambiase 將於 2027 年 7 月 1 日開始擔任 McLaren F1 車隊的首席賽車官，屆時他在 Red Bull 的休假將結束。Lambiase 在 2026 年阿布達比賽季總決賽中結束了他與 Red Bull 的最後一場比賽，並與 Max Verstappen 一同獲得勝利，自 2016 年荷蘭車手加入車隊以來，Lambiase 一直是他的工程師。",
       "titleOrig": "Lambiase to officially join McLaren in July during 2027 F1 season",
       "sourceUrl": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -332,9 +312,9 @@
       "publishedAt": "2026-12-16T00:42:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-813e-9234-e4d316b5c8c2",
-      "titleZh": "法拉利車手對瓦瑟的離職做出回應",
-      "summaryZh": "Lewis Hamilton 對 Fred Vasseur 辭去法拉利 F1 車隊負責人的職位發表了聲明。Hamilton 對 Vasseur 表示感謝，因為他在吸引這位七冠世界冠軍加盟法拉利方面發揮了重要作用，同時也在 Hamilton 的青少年方程式賽事中扮演了關鍵角色。在麥克拉倫的支持下，Hamilton 贏得了 F3 歐洲系列賽和 GP2 冠軍...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-81f7-bda5-fe4e18c252bf",
+      "titleZh": "法拉利車手對瓦瑟的離職作出回應",
+      "summaryZh": "Lewis Hamilton 發表聲明，對 Fred Vasseur 辭去法拉利 F1 車隊負責人的職位表示感謝。Hamilton 感謝 Vasseur 的貢獻，因為他在吸引這位七次世界冠軍加盟法拉利方面發揮了重要作用，同時也在 Hamilton 的青少年賽車生涯中扮演了關鍵角色。當時在 McLaren 的支持下，Hamilton 贏得了 F3 歐洲系列賽和 GP2 冠軍……繼續閱讀",
       "titleOrig": "Ferrari drivers react to Vasseur's exit",
       "sourceUrl": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -342,9 +322,9 @@
       "publishedAt": "2026-12-16T00:59:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-813b-9114-f31fc9af731f",
-      "titleZh": "Cadillac F1 改革持續，Hynes 和 Symonds 離開",
-      "summaryZh": "Cadillac Formula 1 的高層 Marc Hynes 和 Pat Symonds 已經離開這支美國車隊，車隊負責人 Marcin Budkowski 正在持續進行團隊的改革。Hynes 曾是 Lewis Hamilton 的得力助手，也是創始車隊負責人 Graeme Lowdon 的長期商業夥伴，他在 2026 年首戰前全職加入 Cadillac 擔任首席賽車官。但根據 Racer 首先報導的消息，...持續關注。",
+      "notionPageId": "4426c3d3-6a7f-8101-b92c-d10235f183ee",
+      "titleZh": "Cadillac F1 進行人事改革 Hynes 和 Symonds 離職",
+      "summaryZh": "Cadillac Formula 1 的高層 Marc Hynes 和 Pat Symonds 已經離開這家美國車隊，車隊負責人 Marcin Budkowski 繼續對團隊進行改革。Hynes 是 Lewis Hamilton 的前助手，也是創始車隊負責人 Graeme Lowdon 的長期商業夥伴，於 2026 年首秀賽季前全職加入 Cadillac 擔任首席賽車官。但根據 Racer 首次報導，...持續關注",
       "titleOrig": "Cadillac F1 overhaul continues as  Hynes and Symonds leave",
       "sourceUrl": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -352,9 +332,9 @@
       "publishedAt": "2026-12-16T16:13:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81c9-a94a-ec6e81fcdf8f",
-      "titleZh": "Wolff 解釋為何不喜歡 F1 車隊指令：‘這會為冠軍蒙上陰影’",
-      "summaryZh": "“夠了，這是賽車。”梅賽德斯 F1 車隊負責人 Toto Wolff 如此處理在卡塔爾大獎賽開賽前幾圈中，銀箭車隊的激烈競爭。George Russell 和 Kimi Antonelli 在盧賽爾鎖定了前排，新的世界冠軍在 Wolff 介入之前，拼命推進他的隊友，直到第四圈 Wolff 介入以確保 1-2 的成績，儘管 Russell 最終還是以第二名完賽。...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-815d-8ca6-df90bf529cee",
+      "titleZh": "Wolff 說明為何不喜歡 F1 車隊指令：‘這讓冠軍蒙上陰影’",
+      "summaryZh": "“夠了，該停止這場比賽了。”這是梅賽德斯 F1 車隊負責人 Toto Wolff 在卡塔爾大獎賽開賽前幾圈處理銀箭之間的競爭時所說的。George Russell 和 Kimi Antonelli 在盧賽爾鎖定了前排，新的世界冠軍在 Wolff 介入之前，強力推進他的隊友，直到第四圈 Wolff 介入以確保 1-2 的成績，雖然 Russell 最終還是排在第二名。",
       "titleOrig": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
       "sourceUrl": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -362,9 +342,9 @@
       "publishedAt": "2026-12-16T19:15:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8183-9b2f-daec233e6ceb",
-      "titleZh": "Cadillac F1 擁有者在美國的刑事調查中獲得清白",
-      "summaryZh": "Cadillac Formula 1 的股東 Mark Walter 不再是針對其保險公司潛在詐欺的調查對象。這位 66 歲的美國人在九月面臨了一宗在佛羅里達州南區地區法院提出的集體訴訟。該訴訟指控 Walter 利用他的組織 - TWG Global 及 Delaware Life Insurance 等進行不當行為。",
+      "notionPageId": "4426c3d3-6a7f-817c-91d6-d3f5d0af0cf5",
+      "titleZh": "凱迪拉克 F1 擁有者在美國的刑事調查中獲得清白",
+      "summaryZh": "凱迪拉克 F1 股東 Mark Walter 不再是針對其保險公司潛在詐欺的調查對象。這位 66 歲的美國人在九月面臨了一宗在佛羅里達州南區地區法院提出的集體訴訟。該訴訟指控 Walter 利用其組織 - TWG Global 及 Delaware Life Insurance 等進行不當行為。",
       "titleOrig": "Cadillac F1 owners cleared from criminal investigation in United States",
       "sourceUrl": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -372,9 +352,9 @@
       "publishedAt": "2026-12-17T00:49:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-813d-b63a-e2b752c3fa46",
-      "titleZh": "法拉利公布2027 F1 車型名稱及發表日期",
-      "summaryZh": "法拉利將其2027年F1挑戰者命名為SF-27，延續今年車型的命名傳統，發表會定於2月17日在馬拉內羅舉行。這家意大利品牌的執行長Benedetto Vigna在法拉利年度聖誕午餐上向選定媒體（包括Autosport）透露了名稱和發表日期，該午餐在法拉利位於馬拉內羅的總部舉行。",
+      "notionPageId": "4426c3d3-6a7f-8122-a881-ffaab6de169d",
+      "titleZh": "法拉利公布 2027 F1 車型名稱及發表日期",
+      "summaryZh": "法拉利將其 2027 年的 F1 挑戰者命名為 SF-27，延續今年車型的命名傳統，發表會定於 2 月 17 日在馬拉內羅舉行。這家義大利品牌的 CEO Benedetto Vigna 在法拉利的年度聖誕午餐上向選定媒體（包括 Autosport）透露了這個名稱和發表日期，該午餐在法拉利的總部馬拉內羅舉行。",
       "titleOrig": "Ferrari reveals name and launch date for 2027 F1 car",
       "sourceUrl": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -382,9 +362,9 @@
       "publishedAt": "2026-12-17T01:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81f9-aeeb-c5bf9c093a87",
-      "titleZh": "法拉利對下一任車隊負責人的期望：‘我們需要的是領導力，而非大名氣’",
-      "summaryZh": "雖然 Benedetto Vigna 目前只是法拉利 F1 車隊的臨時負責人，但他在 Fred Vasseur 上任至上週一的座位上看起來非常自在。在法拉利傳統的聖誕媒體午餐上，Vigna 想要向這位法國人表達感謝，然後進入一場長時間的媒體會議。新的車隊負責人將會被任命，但給人的印象是，Vigna 似乎...",
+      "notionPageId": "4426c3d3-6a7f-8197-9725-d69eb0d2b45e",
+      "titleZh": "法拉利對下一任車隊負責人的期望：‘我們需要領導力，而不是大名氣’",
+      "summaryZh": "Benedetto Vigna 雖然只是法拉利 F1 團隊的臨時負責人，但他在 Fred Vasseur 上週一之前所佔據的座位上看起來非常自在。在法拉利傳統的聖誕媒體午餐上，Vigna 希望在進入一場長時間的媒體會議之前，表達對這位法國人的感謝。新的車隊負責人將會被任命，但給人的印象是，Vigna 似乎...",
       "titleOrig": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
       "sourceUrl": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -392,9 +372,9 @@
       "publishedAt": "2026-12-17T01:03:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81ae-84ab-ff4fb1421b43",
-      "titleZh": "2026 Autosport 前50名：#10 Charles Leclerc",
-      "summaryZh": "Ferrari 的招牌車手在地面效應賽車的最後一個賽季中擊敗了 Lewis Hamilton，但到了 2026 年，情勢發生了轉變，Hamilton 發現最新的賽車更符合他的喜好。Leclerc 在早期的煞車表現上遇到困難，但在採用 Carbone Industrie 的零件後恢復了狀態。他依然是一位驚艷的車手，在排位賽和比賽中全力以赴。他在某些方面的能力讓人印象深刻...持續閱讀",
+      "notionPageId": "4426c3d3-6a7f-81eb-b61a-df1c6f4b8145",
+      "titleZh": "2026 年 Autosport 前 50 名：#10 Charles Leclerc",
+      "summaryZh": "Ferrari 的招牌車手在地面效應賽車的最後一季中擊敗了 Lewis Hamilton，但到了 2026 年，Hamilton 發現最新的賽車更符合他的喜好，局勢發生了轉變。Leclerc 在早期對於煞車感到困難，但在採用 Carbone Industrie 的零件後恢復了狀態。他依然是一位驚艷的車手，在排位賽和比賽中全力以赴。",
       "titleOrig": "Autosport Top 50 of 2026: #10 Charles Leclerc",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -402,9 +382,9 @@
       "publishedAt": "2026-12-17T16:15:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8160-b89f-ee310a5a82cf",
+      "notionPageId": "4426c3d3-6a7f-811a-a04f-c7ee1aa4ef12",
       "titleZh": "2026 年 Autosport 前 50 名：第 11 名 Liam Lawson",
-      "summaryZh": "這是一個真正的職業復興。在去年僅參加兩場比賽後被 Red Bull 淘汰，Liam Lawson 看似已經跌入谷底，但他深挖潛力，成為 2026 年的頂尖表現者之一。Lawson 經常在前方競爭者與中游車手之間擔任守門員，整個賽季表現穩定出色，甚至成功迫使 Racing Bulls 重新考慮是否要將 Nikola ... 繼續閱讀",
+      "summaryZh": "這是一個真正的職業復興。在去年僅參加兩場比賽後被 Red Bull 除名的情況下，Lawson 深入挖掘潛力，成為 2026 年的頂尖表現者之一。Lawson 經常是前方競爭者與中游車隊之間的關鍵，整個賽季表現穩定出色，甚至成功迫使 Racing Bulls 重新考慮是否要讓 Nikola ... 繼續閱讀",
       "titleOrig": "Autosport Top 50 of 2026: #11 Liam Lawson",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -412,9 +392,9 @@
       "publishedAt": "2026-12-17T16:15:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-811b-b903-d9a2c808c0c9",
-      "titleZh": "2026 年 Autosport 前 50 名：第 13 名 George Russell",
-      "summaryZh": "Russell 在 2026 年初被看作是贏得車手冠軍的熱門人選，但賽季很快就出現了問題。部分原因是運氣不佳——在日本他進站後不久就出現了安全車出動、在巴塞隆納和雪邦的引擎故障、比利時和墨西哥的開賽圈出動故障。由於規則似乎不太適合他的風格，Russell 有時能在困境中找到解決辦法……繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8129-ae91-dd594967f61d",
+      "titleZh": "2026 年 Autosport 前 50 名：#13 George Russell",
+      "summaryZh": "Russell 以奪冠熱門的身份開始了 2026 賽季，但賽季很快就出現了問題。其中一些是運氣不佳——在日本他剛進站後出現安全車出動、在巴塞隆納和雪邦的引擎故障、比利時和墨西哥的首圈出動故障。隨著規則似乎不適合他的風格，Russell 有時能在困境中找到解決辦法……繼續閱讀",
       "titleOrig": "Autosport Top 50 of 2026: #13 George Russell",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -422,9 +402,9 @@
       "publishedAt": "2026-12-17T16:16:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8156-a3d5-c3e9c6816d93",
+      "notionPageId": "4426c3d3-6a7f-8112-82f5-e830340b334b",
       "titleZh": "2026 年 Autosport 前 50 名：第 19 名 Isack Hadjar",
-      "summaryZh": "在他的第二年晉升至 Red Bull 車隊後，這位法國車手在過去幾個賽季中，或許比大多數隊友更能與 Max Verstappen 競爭。憑藉著卓越的排位賽速度，Hadjar 在 Red Bull 的第一年表現強勁，儘管因傷缺席了三場比賽。在摩納哥獲得的頒獎台位置雖然被取消後又重新頒發...繼續閱讀",
+      "summaryZh": "在他第二年升上 Red Bull 車隊後，這位法國車手在過去幾個賽季中或許比大多數隊友更能與 Max Verstappen 媲美。憑藉出色的排位賽速度，Hadjar 在 Red Bull 的第一年表現強勁，儘管因傷缺席了三場比賽。在摩納哥獲得了一個頒獎台位置——儘管這個名次曾被取消後又重新頒發……繼續閱讀",
       "titleOrig": "Autosport Top 50 of 2026: #19 Isack Hadjar",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -432,9 +412,9 @@
       "publishedAt": "2026-12-17T16:18:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-813f-97a4-d5d1f5f915de",
+      "notionPageId": "4426c3d3-6a7f-8180-b4b0-f015983127c7",
       "titleZh": "2026 年 Autosport 前 50 名：#22 Pierre Gasly",
-      "summaryZh": "Gasly 在一輛通常排位賽表現優於比賽的車輛下度過了起伏不定的賽季。可以說 A526 擁有卓越的直線效率，而他在賽季初的最佳成績之一是在鈴鹿，這是一個考驗車手流暢度的絕佳賽道。觀看 Gasly 在鈴鹿的 Esses 走過，彷彿在觀賞一位藝術家的創作。",
+      "summaryZh": "Gasly 在一輛通常排位表現優於比賽的車上度過了一個過山車般的賽季。A526 的一個特點是其卓越的直線效率，而他在賽季初的最佳成績之一是在鈴鹿，這是一個考驗車手流暢度的絕佳賽道。觀看 Gasly 在那裡穿越 Esses，就像欣賞一位藝術家在創作。",
       "titleOrig": "Autosport Top 50 of 2026: #22 Pierre Gasly",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -442,9 +422,9 @@
       "publishedAt": "2026-12-17T16:19:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-817e-8c41-d8760ddd53f8",
+      "notionPageId": "4426c3d3-6a7f-814e-925f-f2c366be8373",
       "titleZh": "2026 年 Autosport 前 50 名：第 24 名 Arvid Lindblad",
-      "summaryZh": "作為 F1 年初唯一的新秀，這位英國車手在澳洲的首圈表現立刻引起關注，他一度衝上第三名，最終在首場比賽結束時以第八名完成，這場比賽是根據 2026 規則進行的，最終回歸正常。在排位賽的速度上，他立即與 Liam Lawson 平起平坐，並在賽季中段持續為車隊貢獻積分，然而...繼續閱讀",
+      "summaryZh": "作為 F1 年初唯一的新秀，這位英國車手在澳洲的首圈表現立即引起關注，他曾短暫上升至第三名，最終在 2026 年新規則下的首場比賽中以第八名完賽。就排位賽速度而言，他立即與 Liam Lawson 媲美，並在賽季中期持續穩定地得分，但...繼續閱讀",
       "titleOrig": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -452,9 +432,9 @@
       "publishedAt": "2026-12-17T16:20:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81b6-9eee-c9475eae7945",
+      "notionPageId": "4426c3d3-6a7f-8167-9bd3-c1ae33ac1926",
       "titleZh": "2026 年 Autosport 前 50 名：第 25 名 Ollie Bearman",
-      "summaryZh": "當 F1 車隊在 2026 年初努力尋找立足之地時，Bearman 在混亂中盡情享受，並成為開幕賽中最耀眼的明星之一。他在阿爾伯特公園的首戰中奪得第七名，隨後在上海的比賽中以驚人的表現獲得第五名，並在直線競爭中擊敗了 Pierre Gasly。隨著賽季的推進，Haas 在發展上走了幾個錯誤的方向，並與...繼續閱讀",
+      "summaryZh": "當 F1 賽場在 2026 年初努力尋找方向時，Bearman 在混亂中盡情享受，並成為開幕賽中最耀眼的明星之一。他在阿爾伯特公園的首場比賽中獲得第七名，隨後在上海的比賽中以驚人的表現奪得第五名，並在直接對決中擊敗了 Pierre Gasly。隨著賽季的推進，Haas 在開發上走了幾個錯誤的方向，並與...繼續閱讀",
       "titleOrig": "Autosport Top 50 of 2026: #25 Ollie Bearman",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -462,9 +442,9 @@
       "publishedAt": "2026-12-17T16:20:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81b0-80a3-ee671c6a0c62",
-      "titleZh": "2026 年 Autosport 前 50 名：第 29 名 Oscar Piastri",
-      "summaryZh": "他度過了一個相當匿名的賽季，彷彿在澳洲發生的事情是一種預兆：在前往起跑格的過程中，意外的扭矩激增讓他失控撞上護欄，導致他甚至無法參加主場賽事。他的情況也未能得到 McLaren 的幫助，因為 MCL40 的操控性相當挑剔。這輛車在賽季初的表現不佳，部分原因是車隊不得不將資源重新分配到車輛上……繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8124-b65d-f2541b31dcf9",
+      "titleZh": "2026 Autosport 前50名：第29名 Oscar Piastri",
+      "summaryZh": "他度過了一個相當低調的賽季，彷彿在澳洲發生的事情是一種預兆：在前往起跑格的途中，意外的扭矩激增讓他失控撞上護欄，結果連家鄉賽事都沒能參賽。McLaren 的敏感操控也未能幫助他的情況。MCL40 賽季初的低迷表現部分是因為車隊需要重新調配資源來應對車輛問題。",
       "titleOrig": "Autosport Top 50 of 2026: #29 Oscar Piastri",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -472,9 +452,9 @@
       "publishedAt": "2026-12-17T16:22:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81b6-9901-c15dc803e1e3",
+      "notionPageId": "4426c3d3-6a7f-81ce-976e-e4a0620997fb",
       "titleZh": "2026 年 Autosport 前 50 名：第 31 名 Rafael Camara",
-      "summaryZh": "繼 Gabriel Bortoleto 和 Leonardo Fornaroli 在成功的 Trident-to-Invicta、F3 到 F2 的管道之後，Camara 展現了他的純粹天賦，取得了五次桿位；他從未在排位賽中落到第六名以外。在蒙特利爾、摩納哥和馬德林的正賽中，車輪對車輪的戰鬥失誤代價高昂，但他在其他比賽中始終是穩定的領跑者；他在斯帕的勝利是一場突出的表現，...持續閱讀",
+      "summaryZh": "在成功的 Trident 到 Invicta 的 F3 到 F2 管道中，繼 Gabriel Bortoleto 和 Leonardo Fornaroli 之後，Camara 展現了他的純粹天賦，獲得五個桿位；他從未在排位賽中落在前六名之外。在蒙特利爾、摩納哥和馬德林的比賽中，車輪對車輪的戰鬥失誤代價高昂，但他在其他比賽中始終是穩定的領跑者；他在斯帕的勝利是一場突出的表現，...繼續閱讀",
       "titleOrig": "Autosport Top 50 of 2026: #31 Rafael Camara",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -482,9 +462,9 @@
       "publishedAt": "2026-12-17T16:23:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-817c-8e5d-e55bee552342",
-      "titleZh": "2026 Autosport 前50名：第40名 Gabriel Bortoleto",
-      "summaryZh": "在墨爾本以第九名結束了 Audi 的賽季開幕，但整個賽季大部分時間都令人沮喪地無法進入前10名，因為 Audi 面臨著來自中游對手的激烈競爭。他在 Silverstone 和 Spa 連續取得兩個第八名的表現，展現了他在兩個真正的‘車手’賽道上的能力，並在與 Arvid Lindblad 的賽事長期對抗中獲勝。",
+      "notionPageId": "4426c3d3-6a7f-8168-bccd-d96d071d328d",
+      "titleZh": "2026 年 Autosport 前 50 名：第 40 名 Gabriel Bortoleto",
+      "summaryZh": "在墨爾本以第九名結束了 Audi 的賽季開幕，但整個賽季大部分時間都令人沮喪地無法進入前十名，因為 Audi 面臨著來自中游對手的激烈競爭。他在 Silverstone 和 Spa 連續取得兩個第八名的表現，展示了他在兩個真正的‘車手’賽道上的能力，並在與 Arvid Lindblad 的長時間比賽中獲勝。",
       "titleOrig": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -492,9 +472,9 @@
       "publishedAt": "2026-12-17T16:27:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-818a-9a57-dc30cf44c0fa",
-      "titleZh": "2026 年 Autosport 前 50 名：第 49 名 Nico Hulkenberg",
-      "summaryZh": "他似乎一直在積分邊緣徘徊卻未能進入前十名，這位德國車手終於在匈牙利大獎賽（第 11 輪）打破了本賽季的得分荒，因為賽季初受到不穩定的可靠性和比賽起步緩慢的影響。一旦 Audi 開始解決這些問題，他終於開始獲得應有的回報，展現出他一貫的精明表現。",
+      "notionPageId": "4426c3d3-6a7f-814f-91c2-f021a63e9a9f",
+      "titleZh": "2026 年 Autosport 前 50 名：#49 Nico Hulkenberg",
+      "summaryZh": "他似乎一直在積分邊緣徘徊卻未能進入前 10 名，這位德國車手終於在匈牙利大獎賽（第 11 輪）中打破了本年度的得分荒，因為賽季初受到不穩定的可靠性和比賽起步緩慢的影響。當 Audi 開始解決這些問題後，他終於開始獲得他應得的回報，展現了他一貫的精明風格。",
       "titleOrig": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
       "sourceUrl": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -502,9 +482,9 @@
       "publishedAt": "2026-12-17T16:30:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81c1-a3c6-cf59ede4e182",
-      "titleZh": "梅賽德斯在地面效應掙扎中強調 F1 2026 是「我們的年份」",
-      "summaryZh": "托托·沃爾夫透露，梅賽德斯在地面效應時代的冠軍荒期間，將 2026 年的 F1 賽季視為「我們的年份」。銀箭隊本賽季以基米·安東內利的表現主導，奪得第九座車隊冠軍和第十座車手冠軍，結束了自 2021 年以來的冠軍荒。這是因為梅賽德斯未能掌握轉型的關鍵...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8187-bb91-c33007d48fb6",
+      "titleZh": "梅賽德斯在地效困境中強調 F1 2026 是「我們的年份」",
+      "summaryZh": "托托·沃爾夫透露，梅賽德斯在地效時代的冠軍荒期間，將 2026 年的 F1 賽季視為「我們的年份」。銀箭車隊本季透過基米·安東內利主宰賽事，贏得第九座車隊冠軍和第十座車手冠軍，結束了自 2021 年以來的冠軍荒。這是因為梅賽德斯未能掌握轉換到...繼續閱讀",
       "titleOrig": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
       "sourceUrl": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -512,9 +492,9 @@
       "publishedAt": "2026-12-18T01:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81b3-8e76-d614bc0467c1",
-      "titleZh": "法拉利 F1 重要工程師 Togninalli 離開馬拉內羅",
-      "summaryZh": "法拉利長期的賽道工程負責人 Matteo Togninalli 已經離開這支 F1 車隊，這是繼車隊負責人 Fred Vasseur 退出後的第二次重大人事變動。Togninalli 在法拉利工作了數十年，2003 年剛從大學畢業便加入斯庫德利亞。從車輛動態開始，這位 49 歲的工程師逐漸成長為賽事表現的關鍵角色。",
+      "notionPageId": "4426c3d3-6a7f-814d-87cc-c3d361cd5f66",
+      "titleZh": "法拉利關鍵工程師Togninalli離開馬拉內羅",
+      "summaryZh": "法拉利長期的賽道工程負責人Matteo Togninalli已離開這支F1車隊，這是繼車隊負責人Fred Vasseur離開後的第二次重大人事變動。Togninalli在法拉利工作了數十年，自2003年大學畢業後便加入斯庫德利亞，最初專注於車輛動態，這位49歲的工程師逐漸擔任賽事表現等多個重要角色。",
       "titleOrig": "Key Ferrari F1 engineer Togninalli departs Maranello",
       "sourceUrl": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -522,9 +502,9 @@
       "publishedAt": "2026-12-18T17:20:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8182-a397-ee127da7444b",
-      "titleZh": "凱迪拉克為 F1 2030 V8 引擎開設工廠",
-      "summaryZh": "通用汽車揭示了 GM Performance Power Units，這是一個由製造商與其 F1 車隊的主要股東 TWG 共同成立的合資企業，將為 2030 年的規範建造其自家引擎。該工廠位於北卡羅來納州的康科德，毗鄰通用汽車的夏洛特技術中心，佔地 238,000 平方英尺，'匯聚了人員、工具以及先進的測試和製造...'",
+      "notionPageId": "4426c3d3-6a7f-8180-8972-e28c72fb1e90",
+      "titleZh": "凱迪拉克開設 F1 2030 V8 引擎工廠",
+      "summaryZh": "通用汽車揭示了 GM Performance Power Units，這是該製造商與其 F1 車隊的主要股東 TWG 之間的合資企業，將為 2030 規範生產其自家引擎。這座位於北卡羅來納州康科德的 238,000 平方英尺設施，毗鄰通用汽車的夏洛特技術中心，'聚集了人員、工具以及先進的測試和製造...'",
       "titleOrig": "Cadillac opens factory for F1 2030 V8 engines",
       "sourceUrl": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -532,9 +512,9 @@
       "publishedAt": "2026-12-19T16:18:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81f8-af09-c89491148c15",
+      "notionPageId": "4426c3d3-6a7f-81ac-875f-ed683d2330a7",
       "titleZh": "F1 2027 賽季前測試：所有日期、細節及關鍵資訊",
-      "summaryZh": "這是賽車新賽季的傳統開幕活動：官方的 2027 年 F1 賽季前測試將首次讓新車一起上場。車手和車隊將利用有限的測試時間，盡快熟悉賽車並為即將到來的賽季做好充分準備。在這個概覽中，我們整理了所有必要的資訊...繼續閱讀",
+      "summaryZh": "這是賽車新賽季的傳統開幕活動：官方的 2027 年 F1 賽季前測試將首次讓新車一起上場。車手和車隊將利用有限的測試時間，盡可能全面地準備他們的賽車，以迎接即將到來的賽季。在這個概覽中，我們整理了所有重要資訊...持續閱讀",
       "titleOrig": "F1 2027 pre-season testing: All dates, details and key information",
       "sourceUrl": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -542,9 +522,9 @@
       "publishedAt": "2026-12-20T21:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81fc-9b07-d49d2c828ad7",
-      "titleZh": "Red Bull 解釋其 2026 F1 轉變的關鍵因素",
-      "summaryZh": "Red Bull 從在開幕賽中勉強擊敗 F1 中游車隊，到在世界車隊錦標賽中擊敗 McLaren 獲得第三名，這一轉變歸因於多個因素，Pierre Wache 解釋道。這支位於米爾頓凱恩斯的車隊在進入新規則時就知道自己會處於劣勢，因為他們在 2025 年深度開發以支持 Max Verstappen 的世界冠軍之戰...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-81c7-b0d9-d91c37d659ab",
+      "titleZh": "紅牛解釋其 2026 F1 轉型的關鍵因素",
+      "summaryZh": "紅牛從在開幕賽中勉強擊敗 F1 中游車隊，到在世界車隊錦標賽中擊敗 McLaren 獲得第三名的轉變，涉及多個因素，Pierre Wache 解釋道。這支位於米爾頓凱恩斯的車隊在進入新規則時，知道自己將處於劣勢，因為他們在 2025 年深度開發以支持 Max Verstappen 的世界冠軍之戰...繼續閱讀",
       "titleOrig": "Red Bull explains the key factors to its 2026 F1 turnaround",
       "sourceUrl": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -552,9 +532,9 @@
       "publishedAt": "2026-12-21T17:24:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81a0-933a-ff7ae0e14edd",
-      "titleZh": "Cowell 離開 Aston Martin，前 Honda 工程師加入",
-      "summaryZh": "Aston Martin 聘請前 Honda F1 工程師 David George 以強化其動力單元整合，前車隊負責人 Andy Cowell 離開了這支位於 Silverstone 的車隊。自 2024 年加入 Aston Martin 以來，前 Mercedes HPP 負責人 Cowell 擔任了多個職位，最初擔任集團 CEO。在 2025 年初進行重組後，Cowell 接管了 Mike Krack 的團隊...持續閱讀",
+      "notionPageId": "4426c3d3-6a7f-814d-ae5a-e6d261aaf2a0",
+      "titleZh": "Cowell 離開 Aston Martin 前 Honda 工程師加入",
+      "summaryZh": "Aston Martin 聘請前 Honda F1 工程師 David George 來強化其動力單元整合，前車隊負責人 Andy Cowell 離開了銀石車隊。自 2024 年加入 Aston Martin 以來，前 Mercedes HPP 負責人 Cowell 擔任了多個職位，最初擔任集團 CEO。隨著 2025 年初的重組，Cowell 接手了 Mike Krack 的團隊...持續閱讀",
       "titleOrig": "Cowell leaves Aston Martin as former Honda engineer joins",
       "sourceUrl": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -562,9 +542,9 @@
       "publishedAt": "2026-12-21T21:38:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8158-905a-d83956183f9a",
-      "titleZh": "為何邁阿密是 Piastri 需要改變駕駛風格的第一個信號，為 F1 2026 做準備",
-      "summaryZh": "在前一年爭奪 F1 世界冠軍的情況下，Oscar Piastri 在 2026 年遭遇了他的第一次真正挫折，因為這位澳洲車手發現自己難以適應 McLaren MCL40 及其在極限駕駛下的需求。事實上，在這個問題真正浮現之前，Piastri 已經因為缺席前兩場大獎賽而處於劣勢。Piastri 失控撞車...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-8132-8cdf-cf4376e85b24",
+      "titleZh": "為何邁阿密是 Piastri 需要改變駕駛風格的第一個徵兆，面對 F1 2026",
+      "summaryZh": "在前一年爭奪 F1 世界冠軍的情況下，Oscar Piastri 在 2026 年遭遇了他的第一次真正挫折，因為這位澳洲車手發現自己難以適應 McLaren MCL40 及其在極限駕駛下的需求。事實上，在這個問題真正浮現之前，Piastri 已經因缺席前兩場大獎賽而處於劣勢。Piastri 撞車了...繼續閱讀",
       "titleOrig": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
       "sourceUrl": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -572,9 +552,9 @@
       "publishedAt": "2026-12-22T17:25:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81e5-bd91-e9e8027ea0db",
-      "titleZh": "為什麼 Horner 應該是 Ferrari 替換 Vasseur 的首選",
-      "summaryZh": "在接替 Fred Vasseur 的候選人中，目前負責 Aprilia MotoGP 項目的 Massimo Rivola 仍然是最有力的競爭者。Ferrari GT 和 Hypercar 項目的負責人 Antonello Coletta 也被提及，儘管據說他已經拒絕了這個機會，這在過去也曾發生過。與此同時，Andrea Stella 似乎因為長期合約而無法接觸。",
+      "notionPageId": "4426c3d3-6a7f-8194-81cf-c0930e2a53c9",
+      "titleZh": "為什麼 Horner 應該是 Ferrari 更換 Vasseur 的首選",
+      "summaryZh": "在接替 Fred Vasseur 的候選人中，目前負責 Aprilia MotoGP 項目的 Massimo Rivola 仍然是最有力的競爭者。Ferrari GT 和 Hypercar 項目的負責人 Antonello Coletta 也被提及，儘管據說他已經拒絕了這個機會，這在過去也曾發生過。另一方面，Andrea Stella 似乎難以觸及，因為他有長期的合約...繼續閱讀",
       "titleOrig": "Why Horner should be Ferrari's first choice to replace Vasseur",
       "sourceUrl": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -582,9 +562,9 @@
       "publishedAt": "2026-12-22T19:48:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-810c-8995-fcd7d8566b46",
-      "titleZh": "Alpine 宣布 2027 F1 Gucci 車身設計揭曉日期",
-      "summaryZh": "Alpine 定於 2 月 17 日舉行 2027 年 F1 賽季的發佈會，預計將揭曉其全新車身設計，因為時尚品牌 Gucci 成為其冠名贊助商。該車隊預計將脫離以往的藍色調，轉而採用 Gucci 的品牌色，A527 底盤將預期呈現金色、綠色和紅色的混合設計。新車身設計將在米蘭揭曉，恰逢其時...",
+      "notionPageId": "4426c3d3-6a7f-816c-b991-ecb0ddec7af0",
+      "titleZh": "Alpine 公布 2027 F1 Gucci 新車塗裝揭曉日期",
+      "summaryZh": "Alpine 設定了 2 月 17 日為其 2027 年 F1 賽季的發佈日期，預計將揭曉其新塗裝，因為時尚品牌 Gucci 成為其主要贊助商。該車隊預計將脫離以往的藍色調，轉而採用 Gucci 品牌，A527 底盤預期將呈現金色、綠色和紅色的混合色。新塗裝將在米蘭揭曉，恰如其分...",
       "titleOrig": "Alpine sets date to reveal new 2027 F1 Gucci livery",
       "sourceUrl": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -592,9 +572,9 @@
       "publishedAt": "2026-12-22T23:18:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-811f-b38f-f2a195572814",
-      "titleZh": "為什麼 Mekies 永遠不會後悔 Red Bull 在 2025 年的推進導致 2026 年的妥協",
-      "summaryZh": "2026 賽季最大的故事之一是 Red Bull 作為動力單元製造商的非凡首秀，從第一天起就能與 Mercedes 抗衡，並生產出比 Ferrari 和 Audi 更強大的引擎。但儘管這令人印象深刻，Red Bull 在 2026 年的第二個奇蹟是其卓越的賽季內開發計劃。RB22 開始了...繼續閱讀",
+      "notionPageId": "4426c3d3-6a7f-81ce-a6f2-f074ff920f37",
+      "titleZh": "為什麼 Mekies 永遠不會後悔 Red Bull 在 2025 年的推動，導致 2026 年的妥協",
+      "summaryZh": "2026 賽季最大的故事之一是 Red Bull 作為動力單元製造商的非凡首秀，從第一天起就能與 Mercedes 抗衡，並生產出比 Ferrari 和 Audi 更強大的引擎。但儘管這令人印象深刻，Red Bull 在 2026 年的第二個奇蹟是其卓越的賽季內開發計畫。RB22 開始了 ...繼續閱讀",
       "titleOrig": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
       "sourceUrl": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "sourceName": "Autosport",
@@ -602,99 +582,79 @@
       "publishedAt": "2026-12-23T17:26:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8152-97c8-f63cb03b6be6",
-      "titleZh": "Fred Vasseur 揭露傷害法拉利最後一季的關鍵錯誤",
-      "summaryZh": "Fred Vasseur 表示，法拉利在 2027 年有很多改進的空間。",
-      "titleOrig": "Fred Vasseur reveals critical mistake that harmed final Ferrari season",
-      "sourceUrl": "https://www.planetf1.com/news/fred-vasseur-reveals-critical-ferrari-mistake",
+      "notionPageId": "4426c3d3-6a7f-812e-aa7c-e36a6a1a49c4",
+      "titleZh": "FIA 反思 F1 2026 規則：‘比我們希望的要複雜得多’",
+      "summaryZh": "2026 年的 F1 賽季無疑讓車手和車迷們熱議，不僅因為它產生了系列歷史上最年輕的世界冠軍。年初，全新的技術規則引發了激烈的意見分歧，車手和死忠車迷認為這些規則過於人為，Max Verstappen 甚至形容它們為‘類似於加強版的 Formula E’。",
+      "titleOrig": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+      "sourceUrl": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-25T17:00:00.000+08:00"
+    },
+    {
+      "notionPageId": "4426c3d3-6a7f-81cd-917b-f56741897f5f",
+      "titleZh": "Oscar Piastri：職業生涯中第一次需要如此適應",
+      "summaryZh": "Oscar Piastri 表示，2026 年的 F1 賽車需要在駕駛風格上進行「根本性的改變」，他感覺在自己的賽車生涯中，從未像這次一樣需要如此努力地適應新車。2026 年的強勁結尾反映在 Piastri 的三次頒獎台成績上，兩次在拉斯維加斯和卡塔爾獲得第三名，接著在阿布達比獲得第二名——這場比賽本有可能獲得勝利，若不是...繼續閱讀",
+      "titleOrig": "Oscar Piastri: First time in my career I had to adapt so much",
+      "sourceUrl": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "sourceName": "Autosport",
+      "author": "",
+      "publishedAt": "2026-12-25T23:30:00.000+08:00"
+    },
+    {
+      "notionPageId": "4426c3d3-6a7f-81d8-ae07-c53668073caa",
+      "titleZh": "終極 F1 2026 測驗：你能答對所有 20 題嗎？",
+      "summaryZh": "來自 PlanetF1.com 的聖誕祝福！我們知道你喜歡聖誕測驗，畢竟...",
+      "titleOrig": "The ultimate F1 2026 quiz: Can you get all 20 questions right?",
+      "sourceUrl": "https://www.planetf1.com/quizzes/f1-2026-quiz",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-24T14:02:00.000+08:00"
+      "publishedAt": "2026-12-25T14:01:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81af-8e9e-c585eb7e3379",
-      "titleZh": "Max Verstappen 的「三級方程式」駕駛風格被指責，Hamilton 和 Russell 獲讚",
-      "summaryZh": "「Verstappen 就是把每個人都擋住，更像是在三級方程式的比賽...」",
-      "titleOrig": "Max Verstappen ‘Formula 3’ driving called out as Hamilton, Russell praised",
-      "sourceUrl": "https://www.planetf1.com/news/max-verstappen-formula-3-racing-jody-scheckter-george-russell",
+      "notionPageId": "4426c3d3-6a7f-8137-978e-e9d931a192b1",
+      "titleZh": "Lewis Hamilton、梅賽德斯標誌與9500萬美元罰款 – 你不能忽視的 F1 故事",
+      "summaryZh": "2026 年間你最常閱讀的故事。",
+      "titleOrig": "Lewis Hamilton, a Mercedes logo and a $95million penalty – the F1 stories you couldn’t ignore",
+      "sourceUrl": "https://www.planetf1.com/news/most-read-f1-articles-2026",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-24T15:52:00.000+08:00"
+      "publishedAt": "2026-12-25T17:02:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8192-a115-c5730571dfeb",
-      "titleZh": "Lewis Hamilton 逆轉年齡，Rosberg 的「不如」評論成焦點",
-      "summaryZh": "Lewis Hamilton：‘我現在就像比實際年齡年輕兩年半…’",
-      "titleOrig": "Lewis Hamilton reversed age as Rosberg ‘not as good’ comment in spotlight",
-      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-reversed-metabolic-age-nico-rosberg",
+      "notionPageId": "4426c3d3-6a7f-8125-b88b-c6d360192657",
+      "titleZh": "尼科·羅斯堡解釋為何他和路易斯·漢密爾頓將「永遠不會再成為朋友」",
+      "summaryZh": "尼科·羅斯堡對他失去的路易斯·漢密爾頓友誼做出了令人心碎的坦白。",
+      "titleOrig": "Nico Rosberg explains why he and Lewis Hamilton will ‘never be friends again’",
+      "sourceUrl": "https://www.planetf1.com/news/nico-rosberg-lewis-hamilton-never-friends-again",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-24T17:30:00.000+08:00"
+      "publishedAt": "2026-12-25T19:59:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-819e-8a1a-cc7d311feb80",
-      "titleZh": "Christian Horner 接獲加入 Ferrari 的嚴峻警告，需付出‘代價’",
-      "summaryZh": "Christian Horner 似乎再次出現在 Ferrari 車隊負責人的名單中，但他已被警告需付出‘代價’。",
-      "titleOrig": "Christian Horner given stark Ferrari job warning with ‘price to pay’ for joining",
-      "sourceUrl": "https://www.planetf1.com/news/christian-horner-ferrari-demands-jacques-villeneuve",
+      "notionPageId": "4426c3d3-6a7f-8158-b2db-f600face135f",
+      "titleZh": "Lewis Hamilton 在與 Mercedes 比較中向 Ferrari 提出冬季要求",
+      "summaryZh": "Lewis Hamilton 在冬季向 Ferrari 發出挑戰。",
+      "titleOrig": "Lewis Hamilton makes winter Ferrari request amid Mercedes comparison",
+      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-makes-ferrari-request-mercedes-comparison",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-24T19:03:00.000+08:00"
+      "publishedAt": "2026-12-25T21:45:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8138-8884-cde4d718b274",
-      "titleZh": "Toto Wolff 詳細說明梅賽德斯在 Lewis Hamilton 時代後的重要過程",
-      "summaryZh": "這支梅賽德斯在 2026 年首次在沒有 Lewis Hamilton 的情況下贏得冠軍。",
-      "titleOrig": "Toto Wolff details instrumental Mercedes process after Lewis Hamilton era",
-      "sourceUrl": "https://www.planetf1.com/news/toto-wolff-details-mercedes-process-lewis-hamilton-era",
+      "notionPageId": "4426c3d3-6a7f-81a8-871f-f5ebde9515da",
+      "titleZh": "費爾南多·阿隆索放棄印地500的暗示，真實的達卡2027意圖浮現",
+      "summaryZh": "費爾南多·阿隆索對於再次參加印地500的想法表達了明確的看法，同時也澄清了他重返達卡拉力賽的意圖。",
+      "titleOrig": "Fernando Alonso drops Indy 500 tease as true Dakar 2027 intentions emerge",
+      "sourceUrl": "https://www.planetf1.com/news/fernando-alonso-indy-500-return",
       "sourceName": "PlanetF1",
       "author": "",
-      "publishedAt": "2026-12-24T20:57:00.000+08:00"
+      "publishedAt": "2026-12-26T01:01:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-811c-b6f3-d74af3f4be8e",
-      "titleZh": "Lando Norris 透露對於失敗的 F1 2026 冠軍衛冕的真實想法",
-      "summaryZh": "Lando Norris 對他在 2026 年的冠軍衛冕失敗坦承了自己的想法。",
-      "titleOrig": "Lando Norris airs true thoughts on failed F1 2026 title defence",
-      "sourceUrl": "https://www.planetf1.com/news/lando-norris-failed-f1-2026-title-defence-thoughts",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-24T22:41:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-81ab-832c-fee6af34bb7e",
-      "titleZh": "Lewis Hamilton 設定明確的 F1 V8 目標，新的時代已確認",
-      "summaryZh": "Lewis Hamilton 表示回到 V8 引擎是「一切都很好」，但強調了需要達成的關鍵目標。",
-      "titleOrig": "Lewis Hamilton sets clear F1 V8 objectives as new era confirmed",
-      "sourceUrl": "https://www.planetf1.com/news/lewis-hamilton-f1-v8-engine-sound-power",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-24T23:50:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-816e-a7ae-e78f20b8c77a",
-      "titleZh": "林德布拉德對利亞姆·勞森留在 Racing Bulls 的真實感受浮現",
-      "summaryZh": "利亞姆·勞森被 Racing Bulls 保留至 F1 2027。隊友阿爾維德·林德布拉德分享了他對該公告的真實感受。",
-      "titleOrig": "Lindblad’s true feelings emerge on Liam Lawson Racing Bulls stay",
-      "sourceUrl": "https://www.planetf1.com/news/liam-lawson-racing-bulls-arvid-lindblad-reaction",
-      "sourceName": "PlanetF1",
-      "author": "",
-      "publishedAt": "2026-12-25T03:05:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-817e-b3f0-ee3d551c0d52",
-      "titleZh": "另一位法拉利領導者在漢密爾頓摩擦的猜測中離開",
-      "summaryZh": "法拉利的冬季變革仍在持續，這支 F1 車隊於週五宣布，長期擔任賽道工程負責人的 Matteo Togninalli 將離開。",
-      "titleOrig": "Another Ferrari leader leaves amid speculation of Hamilton friction",
-      "sourceUrl": "https://www.the-race.com/formula-1/another-ferrari-leader-leaves-amid-speculation-of-hamilton-friction/",
-      "sourceName": "The Race",
-      "author": "Jon Noble",
-      "publishedAt": "2026-12-18T18:34:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-81bc-9f3d-d161cdae0432",
-      "titleZh": "Cadillac F1 2030 引擎工廠在美國開幕",
-      "summaryZh": "將為 Cadillac 車隊打造 2030 年 F1 引擎的通用汽車新總部已正式開幕。",
+      "notionPageId": "4426c3d3-6a7f-81ba-8d45-de1895472bf3",
+      "titleZh": "Cadillac F1 2030 引擎工廠在美國啟用",
+      "summaryZh": "將為 Cadillac 車隊打造 2030 年 F1 引擎的通用汽車新總部已正式啟用。",
       "titleOrig": "Cadillac F1 2030 engine factory opens in US",
       "sourceUrl": "https://www.the-race.com/formula-1/cadillac-f1-2030-engine-factory-opens-in-us/",
       "sourceName": "The Race",
@@ -702,9 +662,9 @@
       "publishedAt": "2026-12-19T03:00:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8135-bc4c-c8b18a53abc9",
-      "titleZh": "Norris 的車隊是否在完美時機進入 F2？",
-      "summaryZh": "Lando Norris 與自己車隊重返 F2 似乎有著個人情感。但這也可能標誌著一場黃金熱潮的開始，因為初級賽車主管告訴 The Race。",
+      "notionPageId": "4426c3d3-6a7f-816c-be79-f17b1d7b7d1e",
+      "titleZh": "Norris 的團隊是否在完美時機進入 F2？",
+      "summaryZh": "Lando Norris 以自己的團隊回歸 F2，這其中有著個人的情感。但這也可能標誌著一場黃金潮的開始，因為年輕賽車主管告訴 The Race。",
       "titleOrig": "Has Norris's team entered F2 at the perfect time?",
       "sourceUrl": "https://www.the-race.com/business/has-lando-norris-team-entered-f2-at-perfect-time/",
       "sourceName": "The Race",
@@ -712,9 +672,9 @@
       "publishedAt": "2026-12-19T17:59:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81ae-8005-c9b05eb859ea",
-      "titleZh": "2026 MotoGP 車手從最差到最佳的排名",
-      "summaryZh": "原本有二十二位車手將參加 2026 MotoGP 賽季，最終卻有三十三位車手至少參賽一次。以下是我們對他們的最終排名。",
+      "notionPageId": "4426c3d3-6a7f-8184-bb32-cf6fd5c38386",
+      "titleZh": "2026 MotoGP 車手排名：從最差到最佳",
+      "summaryZh": "原本有二十二位車手將參加 2026 MotoGP 賽季，最終卻有三十三位車手至少參賽一次。以下是我們對所有車手的最終排名。",
       "titleOrig": "Every 2026 MotoGP rider ranked from worst to best",
       "sourceUrl": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
       "sourceName": "The Race",
@@ -722,8 +682,8 @@
       "publishedAt": "2026-12-19T19:32:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81ae-a3f1-f6afb381a492",
-      "titleZh": "為何 Colton Herta 無法進入 F1",
+      "notionPageId": "4426c3d3-6a7f-8138-b0e8-c261f99efac2",
+      "titleZh": "為什麼 Colton Herta 無法進入 F1",
       "summaryZh": "Colton Herta 在追求 F1 的過程中經歷了許多，但始終無法成功。",
       "titleOrig": "Why Colton Herta failed to crack F1",
       "sourceUrl": "https://www.the-race.com/formula-1/why-colton-herta-failed-to-crack-f1/",
@@ -732,9 +692,9 @@
       "publishedAt": "2026-12-20T17:33:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8185-ad81-deb3b52e6dd4",
+      "notionPageId": "4426c3d3-6a7f-81a8-91c5-e9f333083c51",
       "titleZh": "我們對 F1 2026 最大驚喜的評價",
-      "summaryZh": "F1 2026 充滿了驚喜。以下是我們團隊對其中最大驚喜的看法。",
+      "summaryZh": "F1 2026 充滿了驚喜。以下是我們團隊對最大驚喜的看法。",
       "titleOrig": "Our verdict on the biggest surprise of F1 2026",
       "sourceUrl": "https://www.the-race.com/formula-1/our-verdict-biggest-surprise-of-f1-2026/",
       "sourceName": "The Race",
@@ -742,8 +702,8 @@
       "publishedAt": "2026-12-21T17:28:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-817a-bb28-ed9256e5b428",
-      "titleZh": "另一波 Aston Martin 人事調整，前執行長/車隊負責人離職",
+      "notionPageId": "4426c3d3-6a7f-81cd-84f0-f1d2768d7606",
+      "titleZh": "另一波 Aston Martin 人事調整，前 CEO/車隊負責人離職",
       "summaryZh": "Aston Martin 在 F1 的人事調整再度進行，首席策略官 Andy Cowell 宣布離職。",
       "titleOrig": "Another Aston Martin reshuffle as ex-CEO/team boss leaves",
       "sourceUrl": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/",
@@ -752,9 +712,9 @@
       "publishedAt": "2026-12-21T21:26:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8128-a90b-fb5e3bb1c93d",
-      "titleZh": "F1 發布 2026 年最終觀眾數據 - 你需要知道的事",
-      "summaryZh": "F1 的賽季結束報告指出，粉絲似乎比 2025 年更喜歡 2026 年的賽季，「每場比賽」都售罄，並且整體賽事的觀眾人數創下新紀錄。",
+      "notionPageId": "4426c3d3-6a7f-8171-b5f7-d0257ae9ed41",
+      "titleZh": "F1 公布 2026 年最終觀眾人數 - 你需要知道的事",
+      "summaryZh": "F1 的賽季結束報告指出，粉絲似乎比 2025 年更喜歡 2026 賽季，「每場比賽」都售罄，並且整體賽事的觀眾人數創下新高。",
       "titleOrig": "F1 releases final 2026 audience figures - What you need to know",
       "sourceUrl": "https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/",
       "sourceName": "The Race",
@@ -762,9 +722,9 @@
       "publishedAt": "2026-12-21T23:23:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8116-9d94-eaa7b49ab2db",
+      "notionPageId": "4426c3d3-6a7f-8197-ab8b-f3868644c1e7",
       "titleZh": "Gary Anderson 的 F1 2026 車隊評析",
-      "summaryZh": "Gary Anderson 透過數據分析，檢視 F1 車隊的最終成績是否符合其純粹的性能潛力，並對他在 2026 年所見的情況給予評價。",
+      "summaryZh": "Gary Anderson 分析數據，檢視 F1 車隊的最終成績是否與其純粹的表現潛力相符，並對他在 2026 年所見的情況給出評價。",
       "titleOrig": "Gary Anderson's team-by-team F1 2026 review",
       "sourceUrl": "https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/",
       "sourceName": "The Race",
@@ -772,9 +732,9 @@
       "publishedAt": "2026-12-22T16:24:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-8143-aca4-d05ebc58d08c",
-      "titleZh": "馬丁·布朗德想要找出哪支 F1 車隊在雙腿上最快",
-      "summaryZh": "馬丁·布朗德將召集所有 11 支 F1 車隊參加 2027 倫敦馬拉松，挑戰中融入了一點友好的競爭和兩個重要的慈善機構。",
+      "notionPageId": "4426c3d3-6a7f-814b-9407-ec1fcfefe437",
+      "titleZh": "馬丁·布朗德想知道哪支 F1 車隊在兩條腿上最快",
+      "summaryZh": "馬丁·布朗德正在召集所有 11 支 F1 車隊參加 2027 倫敦馬拉松，這場挑戰中融入了一點友好的競爭和兩個重要的慈善機構。",
       "titleOrig": "Martin Brundle wants to find out which F1 team is fastest on two legs",
       "sourceUrl": "https://www.the-race.com/extra/martin-brundle-wants-to-find-out-which-f1-team-is-fastest-on-two-legs/",
       "sourceName": "The Race",
@@ -782,9 +742,9 @@
       "publishedAt": "2026-12-22T22:06:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81fd-a6b3-e1e465373a3a",
-      "titleZh": "Oscar Piastri 發生了什麼問題 - 他正在做什麼應對",
-      "summaryZh": "為什麼 Oscar Piastri 從 2025 年的冠軍挑戰者變成 2026 年遠遠落後於隊友的情況？",
+      "notionPageId": "4426c3d3-6a7f-8106-a12f-fb9ce82f6c1a",
+      "titleZh": "Oscar Piastri 發生了什麼問題 - 他正在怎麼應對",
+      "summaryZh": "為什麼 Oscar Piastri 從 2025 年的冠軍挑戰者變成了 2026 年遠遠落後於隊友的車手？",
       "titleOrig": "What went wrong for Oscar Piastri - and what he's doing about it",
       "sourceUrl": "https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it/",
       "sourceName": "The Race",
@@ -792,17 +752,7 @@
       "publishedAt": "2026-12-23T17:52:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-81b4-b9a2-d85f42e5a4c1",
-      "titleZh": "GP2/F2 冠軍排名：從最差到最佳",
-      "summaryZh": "F2 最近的冠軍是 Alex Dunne，但他在 GP2/F2 22 年歷史中的 22 位冠軍中排名如何？",
-      "titleOrig": "Every GP2/F2 champion ranked from worst to best",
-      "sourceUrl": "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/",
-      "sourceName": "The Race",
-      "author": "The Race Team",
-      "publishedAt": "2026-12-23T18:17:00.000+08:00"
-    },
-    {
-      "notionPageId": "4416c3d3-6a7f-81e6-9b88-ca2882bbd420",
+      "notionPageId": "4426c3d3-6a7f-81fe-ad90-c7824d8d2757",
       "titleZh": "最不被理解的賽車運動？MotoGP 中的數學",
       "summaryZh": "不要忽視數學在 MotoGP 中的重要性...",
       "titleOrig": "The least-understood motorsport? Maths in MotoGP",
@@ -812,9 +762,9 @@
       "publishedAt": "2026-12-23T21:54:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-818d-b22c-d221353a5420",
+      "notionPageId": "4426c3d3-6a7f-8103-ac8e-f5a293c127cd",
       "titleZh": "Moto2 冠軍終於獲得期待已久的 MotoGP 轉會",
-      "summaryZh": "Manu Gonzalez 終於將升上 MotoGP，接手 2027 年空出的 Trackhouse Aprilia 車位。",
+      "summaryZh": "Manu Gonzalez 終於將升上 MotoGP，接替 2027 年空出的 Trackhouse Aprilia 車手位置。",
       "titleOrig": "Moto2 champion secures long-awaited MotoGP move",
       "sourceUrl": "https://www.the-race.com/motogp/moto2-champion-secures-long-awaited-motogp-move/",
       "sourceName": "The Race",
@@ -822,14 +772,34 @@
       "publishedAt": "2026-12-23T23:25:00.000+08:00"
     },
     {
-      "notionPageId": "4416c3d3-6a7f-814c-8690-d08d443312a7",
-      "titleZh": "終結第二支 Red Bull 車隊歷史性低迷的原因",
-      "summaryZh": "自從加入 F1 以來，沒有任何車隊的表現比應有的更差於 Red Bull 的次級車隊。某個關鍵人物在 2026 年防止了這種情況的發生。",
+      "notionPageId": "4426c3d3-6a7f-818a-b3fb-d21723c44470",
+      "titleZh": "GP2/F2 歷屆冠軍排名：從最差到最好",
+      "summaryZh": "F2 最新冠軍是 Alex Dunne，但他在 GP2/F2 22 年歷史中的 22 位冠軍中排名如何？",
+      "titleOrig": "Every GP2/F2 champion ranked from worst to best",
+      "sourceUrl": "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/",
+      "sourceName": "The Race",
+      "author": "The Race Team",
+      "publishedAt": "2026-12-24T18:17:00.000+08:00"
+    },
+    {
+      "notionPageId": "4426c3d3-6a7f-8190-8040-f0c5c6643527",
+      "titleZh": "終結第二支 Red Bull 車隊歷史性表現不佳的原因",
+      "summaryZh": "自從加入 F1 以來，沒有哪支車隊的表現比應該達到的成績更低於 Red Bull 的小型車隊。某個關鍵人物在 2026 年防止了這種情況的發生。",
       "titleOrig": "What finally ended second Red Bull team's historic underachievement",
       "sourceUrl": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement/",
       "sourceName": "The Race",
       "author": "Edd Straw",
       "publishedAt": "2026-12-24T19:03:00.000+08:00"
+    },
+    {
+      "notionPageId": "4426c3d3-6a7f-8159-bccc-c83717c70c1e",
+      "titleZh": "我們對 F1 2026 最佳時刻的評價",
+      "summaryZh": "我們詢問了團隊成員他們心目中 F1 2026 的最佳時刻。以下是他們的看法。",
+      "titleOrig": "Our verdict on the best moment of F1 2026",
+      "sourceUrl": "https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment/",
+      "sourceName": "The Race",
+      "author": "The Race Team",
+      "publishedAt": "2026-12-25T15:59:00.000+08:00"
     }
   ]
 }
